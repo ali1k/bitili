@@ -1,7 +1,145 @@
 {
-  "generatedAt": "2026-11-28T07:41:27Z",
+  "generatedAt": "2026-11-28T19:57:21Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Fast Company explains why Nvidia's GPUs became central to generative AI and the modern economy.",
+      "link": "https://www.fastcompany.com/91649144/ai-chips-and-whats-so-special-about-nvidias?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "The article, written by a high-performance computing researcher, explains how GPUs evolved from gaming add-on cards to powering generative AI, citing software, a research breakthrough, and a global race to build larger AI models.",
+      "pubDate": "Sat, 28 Nov 2026 09:30:00 GMT",
+      "categories": [
+        "AI",
+        "Generative AI",
+        "AI Chip",
+        "GPU",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Fast Company commentary questions Anthropic's valuation given its own warnings of catastrophic AI risk.",
+      "link": "https://www.fastcompany.com/91647665/anthropic-who-puts-a-price-on-the-risk?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "The opinion piece notes Anthropic's IPO, with shares closing at $97.17 and a fully diluted valuation the author puts at $1.76 trillion, and criticizes the company's stated probabilities of catastrophic outcomes.",
+      "pubDate": "Sat, 28 Nov 2026 09:00:00 GMT",
+      "categories": [
+        "AI",
+        "AI Risk",
+        "Valuation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI booking bots frustrate UK restaurants as Meta launches Muse assistant",
+      "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreck-havoc-uk-restaurant-bookings-meta-muse",
+      "description": "The Guardian reports that UK restaurant owners say AI bots are disrupting online bookings, with some returning to the telephone. Meta launched its Muse AI assistant in the UK, encouraging users to let it shop and make reservations, with email access if permitted.",
+      "pubDate": "Sat, 28 Nov 2026 08:00:34 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Interaction design",
+        "AI Assistant",
+        "AI Agents",
+        "Online Booking",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "FT examines mathematicians living through an AI revolution",
+      "link": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+      "description": "The Financial Times profiles mathematicians amid an AI revolution, noting that startling digitally assisted discoveries have raised questions about the future of human experts in the field.",
+      "pubDate": "Sat, 28 Nov 2026 05:00:32 GMT",
+      "categories": [
+        "AI",
+        "Mathematics",
+        "Human Expertise",
+        "AI Revolution",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Experts warn AI labs hold 'bombshell' revelations that could disrupt encryption security",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "description": "The Guardian reports, exclusively, that experts believe AI companies may be sitting on revelations about AI cracking decades-old maths problems underpinning encryption used by banks and governments, potentially within months. Scott Aaronson cites 'well-attested rumours' about powerful models breaking ground on such problems.",
+      "pubDate": "Sat, 28 Nov 2026 05:00:30 GMT",
+      "categories": [
+        "AI",
+        "Encryption",
+        "AI Model",
+        "Cybersecurity",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Guardian explores whether AI breakthroughs could threaten encryption",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+      "description": "The Guardian reports that leading experts and the Bank of England governor have suggested top AI companies might hold a 'bombshell' revelation about encryption, following recent startling mathematical advances by AI models that are still being understood.",
+      "pubDate": "Sat, 28 Nov 2026 05:00:30 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "Cybersecurity",
+        "Encryption",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "FT: AI agents are coming for big business, promising competition but raising user wariness",
+      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+      "description": "The Financial Times describes AI agents as a technology that could unleash much greater competition for big business, while noting that users are wary of giving away too much.",
+      "pubDate": "Sat, 28 Nov 2026 05:00:14 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "User Trust",
+        "Competition",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post outlines an AI engineering stack spanning LLMs, agentic AI, RAG, embeddings, evaluation and memory",
+      "link": "https://www.linkedin.com/posts/harishkumar-sh_aiengineering-artificialintelligence-aiagents-activity-7532280356348067840-Fjh_",
+      "description": "The uploader describes a broad AI engineering landscape, listing model providers, agentic frameworks such as LangGraph and CrewAI, RAG tooling including GraphRAG, embedding models, evaluation tools, and memory and context management. A commenter highlights memory and context management as a real engineering challenge.",
+      "pubDate": "Sat, 28 Nov 2026 03:12:59 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Retrieval-Augmented Generation",
+        "Agentic AI",
+        "Embedding Model",
+        "AI Engineering",
+        "Evaluation",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "datasette-charts 0.4a0 improves plugin hook ergonomics and adds a plugin website",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "description": "Simon Willison announces datasette-charts 0.4a0, addressing friction points found when Claude Opus 5.5 built an experimental chart plugin, and launching charts.datasette.io with a plugin-author tutorial and a gallery linking to interactive demos on Datasette Lite.",
+      "pubDate": "Fri, 27 Nov 2026 23:57:17 GMT",
+      "categories": [
+        "Data management",
+        "Analytic layer",
+        "AI",
+        "Plugin Hook",
+        "AI Agents",
+        "Charting Plugin",
+        "Data Visualization",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "OpenAI countersues Apple alleging trade-secret theft and supplier pressure",
+      "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+      "description": "The Guardian reports OpenAI sued Apple in northern California federal court, accusing it of stealing trade secrets and discouraging hardware suppliers from working on future OpenAI devices, after Apple sued OpenAI for allegedly poaching employees.",
+      "pubDate": "Fri, 27 Nov 2026 23:28:50 GMT",
+      "categories": [
+        "AI",
+        "Litigation",
+        "AI Device",
+        "Trade Secret",
+        "POLICY_REGULATION"
+      ]
+    },
     {
       "title": "LA school district blocks Google's AI search features, per Engadget",
       "link": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
@@ -13,6 +151,34 @@
         "AI Search",
         "AI Overviews",
         "EVENT"
+      ]
+    },
+    {
+      "title": "Post frames an early 'context wars' era as agents seek data and data stewards weigh costs",
+      "link": "https://www.linkedin.com/posts/scottbelsky_the-era-of-contextual-computing-activity-7532159581481877504-mrv8",
+      "description": "The publisher argues that the field is in the very early innings of 'context wars', with agents seeking to be hydrated by data while data stewards weigh the costs. The excerpt is a short fragment of a longer argument.",
+      "pubDate": "Fri, 27 Nov 2026 19:13:04 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Data Stewardship",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Publisher announces a research paper index bringing scholar search to Context.dev for AI agents",
+      "link": "https://www.linkedin.com/posts/yahia-bakour_your-agent-just-got-30-million-papers-smarter-activity-7532153582226219009-lrI7",
+      "description": "The publisher announces the Context Research Index, claiming tens of millions of research papers indexed for scholar search within Context.dev, aimed at research assistants and literature-review automation, with claimed results on NEEDLE Scholar. Claims are the publisher's own.",
+      "pubDate": "Fri, 27 Nov 2026 18:49:14 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "Literature Review",
+        "Scholar Search",
+        "Research Assistant",
+        "NEW_TOOL"
       ]
     },
     {
@@ -39,167 +205,6 @@
         "E-Commerce",
         "AI Shopping Agent",
         "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "L.A. school officials block Google's AI features on school-issued devices",
-      "link": "https://www.fastcompany.com/91649464/it-was-talk-playground-googles-ai-features-blocked-la-school-officials?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "description": "Fast Company reports that Los Angeles Unified School District has disabled Google's AI Overview summaries in searches on school devices, and districts may drop Google products unless a permanent AI workaround is offered.",
-      "pubDate": "Fri, 27 Nov 2026 15:31:06 GMT",
-      "categories": [
-        "AI",
-        "AI Policy",
-        "AI In Education",
-        "Content Filtering",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "LinkedIn post says ontologies and knowledge graphs ground AI but need visual approaches",
-      "link": "https://www.linkedin.com/posts/emanuelelaurenzi_nest-knowledgegraphs-ontologies-activity-7532101149382868992-2zFl",
-      "description": "A LinkedIn post by Emanuele Laurenzi states that ontologies and knowledge graphs provide grounding but cannot remain the exclusive domain of ontology engineers, pointing to visual approaches. The snippet is short and does not describe a specific method or evaluation.",
-      "pubDate": "Fri, 27 Nov 2026 15:20:53 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "Ontologies",
-        "Knowledge Graph",
-        "Grounding",
-        "Visual Approach",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post shares a recording of a monthly chat with Shane Gibson on ontologies and semantics.",
-      "link": "https://www.linkedin.com/posts/jkorpela_watch-now-recording-of-aura-juha-korpela-activity-7532086800388128768-Z5Eb",
-      "description": "The LinkedIn post by Juha Korpela announces a watchable recording of a monthly chat with Shane Gibson, described as covering ontologies, semantics, and the semantics of ontologies. The excerpt is promotional and offers no further detail on the discussion content.",
-      "pubDate": "Fri, 27 Nov 2026 14:23:52 GMT",
-      "categories": [
-        "Ontologies",
-        "Semantics",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "The Register: Birmingham's Oracle debacle bill reaches £128M",
-      "link": "https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563",
-      "description": "The Register reports the cost of Birmingham's delayed Oracle implementation, a replacement for SAP that the outlet says helped bankrupt the city, has reached £128M, with the true cost possibly much higher.",
-      "pubDate": "Fri, 27 Nov 2026 14:03:00 GMT",
-      "categories": [
-        "Data management",
-        "Enterprise Software",
-        "Public Sector IT",
-        "Project Cost Overrun",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Apache Data Lakehouse weekly covers cardinality proposals, compliance suites and 0.3.0 release",
-      "link": "https://www.linkedin.com/pulse/apache-data-lakehouse-weekly-november-18-25-2026-alex-merced-nsjhe",
-      "description": "The LinkedIn Pulse roundup describes proposals on explicit relationship cardinality, a period-keyed join returning a wrong result, and merged PR #803 bringing composable query interfaces with compliance suites. It notes a suggestion to include the work in a coming 0.3.0-incubating release.",
-      "pubDate": "Fri, 27 Nov 2026 14:02:01 GMT",
-      "categories": [
-        "Data management",
-        "Analytic layer",
-        "Software Release",
-        "Query Interface",
-        "Relationship Cardinality",
-        "Compliance Suite",
-        "Semantic Layer",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "IEEE Spectrum profiles an emergency physician who became Boston Children's Hospital's first clinical AI engineer",
-      "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "description": "IEEE Spectrum profiles Dinesh Rai, an emergency physician with a clinical informatics fellowship who took a 2023 prompt engineer role at Boston Children's Hospital and became its first clinical AI engineer. The piece describes his unusual path combining medicine and self-taught coding.",
-      "pubDate": "Fri, 27 Nov 2026 14:00:01 GMT",
-      "categories": [
-        "AI",
-        "Prompt Engineering",
-        "Clinical AI Engineer",
-        "Generative AI",
-        "Clinical Informatics",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "FT argues Delaware's proposed law would gut human accountability for agentic AI",
-      "link": "https://www.ft.com/content/8b989597-c00b-4839-af3d-a37c1bb14e7e?syn-25a6b1a6=1",
-      "description": "The Financial Times reports on a Delaware proposed law that, per the outlet, would gut human accountability for agentic AI companies, calling it a dangerous plan.",
-      "pubDate": "Fri, 27 Nov 2026 12:00:05 GMT",
-      "categories": [
-        "AI",
-        "Human Accountability",
-        "AI Policy",
-        "Agentic AI",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Europe's AI sovereignty push: cloud spending booms but models and chips stay abroad",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
-      "description": "The Register examines Europe's AI sovereignty push, arguing that while datacenter spending is booming, the models, chips, and clout largely remain in the US and Asia.",
-      "pubDate": "Fri, 27 Nov 2026 11:32:00 GMT",
-      "categories": [
-        "AI",
-        "Cloud Computing",
-        "AI Model",
-        "AI Sovereignty",
-        "AI Chip",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn essay asks whether AI adoption has changed how organisations think",
-      "link": "https://www.linkedin.com/pulse/your-organisation-has-adopted-ai-changed-how-thinks-andre-yf2lc",
-      "description": "The LinkedIn Pulse excerpt describes generic AI capabilities: machine learning identifying patterns at scale, NLP extracting signal from unstructured text, predictive modelling extending decision horizons, and graph analytics revealing relational structures. It frames these as ways AI could reshape organisational infrastructure.",
-      "pubDate": "Fri, 27 Nov 2026 11:31:05 GMT",
-      "categories": [
-        "AI",
-        "Predictive Modelling",
-        "Graph Analytics",
-        "Machine Learning",
-        "Natural Language Processing",
-        "Organizational Infrastructure",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Hard Fork podcast explores how AI is transforming mathematics",
-      "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
-      "description": "The New York Times' Hard Fork podcast episode covers how AI is transforming mathematics, quoting Terence Tao: \"One thing that A.I. has done is that it's given us answers without insight, without understanding.\"",
-      "pubDate": "Fri, 27 Nov 2026 11:00:20 GMT",
-      "categories": [
-        "AI",
-        "AI for Mathematics",
-        "Human-AI Interaction",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Guardian reports first UK purchase by an AI agent using cardless payment in FCA sandbox trial",
-      "link": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-      "description": "The Guardian reports that a Papa John's order became the first UK purchase made by an AI agent using cardless payment technology, tested in the FCA's regulated sandbox with Lloyds Bank and TrueLayer.",
-      "pubDate": "Fri, 27 Nov 2026 09:53:11 GMT",
-      "categories": [
-        "AI",
-        "Cardless Payment",
-        "Regulatory Sandbox",
-        "AI Agents",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post promotes a Power BI technique for faster semantic models using run-length encoding.",
-      "link": "https://www.linkedin.com/posts/dotykier_power-bi-faster-semantic-models-with-run-length-activity-7531988846318620672-vhb8",
-      "description": "The LinkedIn post by dotykier promotes guidance for improving performance in large Power BI semantic models using run-length encoding. The excerpt is promotional and does not detail the technique's implementation or measured results.",
-      "pubDate": "Fri, 27 Nov 2026 07:54:38 GMT",
-      "categories": [
-        "Analytic layer",
-        "Performance Optimization",
-        "Run-Length Encoding",
-        "Semantic Models",
-        "HYPE"
       ]
     }
   ]
