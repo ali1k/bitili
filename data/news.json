@@ -1,7 +1,105 @@
 {
-  "generatedAt": "2026-11-29T07:18:59Z",
+  "generatedAt": "2026-11-29T20:27:18Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Fast Company interviews Reflection AI CEO on open-source AI competition with China",
+      "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "The excerpt presents an abridged Rapid Response interview with Reflection AI CEO Misha Laskin following the release of Beam, the company's first open-weight model, in which he argues open models let firms own rather than rent intelligence and makes a national security case for American open models.",
+      "pubDate": "Sun, 29 Nov 2026 10:24:00 GMT",
+      "categories": [
+        "AI",
+        "AI Competition",
+        "Open Source AI",
+        "AI Model",
+        "National Security",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Mathematicians grapple to find meaning after flurry of AI solutions",
+      "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "description": "The Guardian reports that a Royal Society meeting of mathematicians discussed the impact of AI-assisted solutions to long-standing problems, including OpenAI's claimed solutions to hundreds of open problems, and how professors see value in maths beyond finding solutions.",
+      "pubDate": "Sun, 29 Nov 2026 06:00:03 GMT",
+      "categories": [
+        "AI",
+        "Open Problem",
+        "AI-Assisted Solution",
+        "Mathematics",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI is tackling one of healthcare's least glamorous problems: The staff rota",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "description": "CNBC reports that health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "categories": [
+        "AI",
+        "Healthcare",
+        "AI Scheduling",
+        "Paperwork Reduction",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that AI disruption has prompted US law firms to delay private equity deals, with investors seeking assurance that firms will adapt to the technology with new billing practices.",
+      "pubDate": "Sun, 29 Nov 2026 05:01:08 GMT",
+      "categories": [
+        "AI",
+        "Private Equity",
+        "AI Disruption",
+        "Law Firms",
+        "Billing Practices",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Google DeepMind chief attributes recent AI capability leap to self-improvement",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that Google DeepMind's Demis Hassabis-linked leadership, per Kavukcuoglu, says recent gains in AI capabilities stem from self-improvement, with the group's latest models restoring its standing as a frontier AI leader.",
+      "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "categories": [
+        "AI",
+        "AI Capability",
+        "Frontier AI",
+        "Self-Improvement",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "UK businesses embrace AI as corporate investment jump wrongfoots economists",
+      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that UK business spending on software and research, part of broader AI adoption, has driven a corporate investment surge that surprised economists and raised hopes of a productivity revival.",
+      "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "categories": [
+        "AI",
+        "Artificial Intelligence",
+        "Productivity",
+        "Software Spending",
+        "Corporate Investment",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post examines semantic layer versus ontology for AI agents, citing Gartner accuracy claim",
+      "link": "https://www.linkedin.com/posts/alindnbrg_semantic-layer-or-ontology-activity-7532555960859402240-cJIA",
+      "description": "André Lindenberg's post says it reads code to clarify what a semantic layer is, citing a Gartner prediction that semantics can lift agent accuracy by up to 80 percent. The claim is attributed to Gartner via the post.",
+      "pubDate": "Sat, 28 Nov 2026 21:28:09 GMT",
+      "categories": [
+        "Ontologies",
+        "Analytic layer",
+        "Context layer",
+        "AI",
+        "Data management",
+        "Semantic Layer",
+        "Model Accuracy",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Anthropic denies accusations that its Claude chatbot is trained to sabotage work.",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -42,6 +140,22 @@
       ]
     },
     {
+      "title": "Post argues enterprise AI may need ontology-driven knowledge alongside RAG",
+      "link": "https://www.linkedin.com/posts/mayank-kumar01_generativeai-rag-knowledgegraphs-activity-7532498961497190401-8DQ7",
+      "description": "Mayank Kumar's post contrasts RAG document retrieval with an Ontology Knowledge Framework, arguing enterprise AI may need combined knowledge representation and retrieval techniques. It poses the question of whether traditional RAG suffices for enterprise AI.",
+      "pubDate": "Sat, 28 Nov 2026 17:41:39 GMT",
+      "categories": [
+        "Context layer",
+        "Ontologies",
+        "Knowledge graphs",
+        "AI",
+        "Retrieval-Augmented Generation",
+        "Enterprise AI",
+        "Knowledge Representation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "LinkedIn post argues context graphs make AI agent governance practical through owned, versioned rules.",
       "link": "https://www.linkedin.com/posts/kiranpasavedala_aiagents-agenticai-aigovernance-activity-7532480574746378240-QtiR",
       "description": "The author describes a context graph where governance rules live as explicit, owned nodes linked to decisions, policies, people and data, with versioned changes that agents can propose but humans approve, trace and roll back.",
@@ -55,6 +169,20 @@
         "AI Agents",
         "AI Governance",
         "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Voice AI weekly roundup covers Sierra funding, Amazon Transcribe Turbo, and ElevenAgents updates",
+      "link": "https://www.linkedin.com/posts/sidhantkabra_sierra-is-raising-175-billion-at-a-30-activity-7532476093103230976-eYpu",
+      "description": "Sidhant Kabra's roundup reports Sierra raising $1.75 billion at a $30 billion valuation, Amazon's Transcribe Turbo in public preview with semantic turn detection, and ElevenLabs adding OpenAI's GPT-6.2 models to ElevenAgents. Figures are as stated by the poster.",
+      "pubDate": "Sat, 28 Nov 2026 16:10:47 GMT",
+      "categories": [
+        "AI",
+        "Automatic Speech Recognition",
+        "AI Agents",
+        "Funding",
+        "Voice AI",
+        "EVENT"
       ]
     },
     {
@@ -72,140 +200,18 @@
       ]
     },
     {
-      "title": "Sakana AI CEO frames homegrown models as beyond national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "TechCrunch reports that Sakana AI's CEO says the company aims to strengthen Japan's industrial competitiveness with homegrown AI models, beyond national security framing.",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 GMT",
-      "categories": [
-        "AI",
-        "National Security",
-        "AI Model",
-        "Industrial Competitiveness",
-        "Sovereign AI",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post asserts RDF is not the same as an ontology.",
-      "link": "https://www.linkedin.com/posts/lundln_rdf-ontology-ill-leave-it-at-that-a-activity-7532387698578247680-VORC",
-      "description": "The author briefly asserts that RDF is not an ontology, calling RDF a standard for exchange rather than the thing itself, and draws an analogy that UML is not an information model.",
-      "pubDate": "Sat, 28 Nov 2026 10:19:32 GMT",
+      "title": "Post introduces process modeling as a bridge from static ontologies to executable systems",
+      "link": "https://www.linkedin.com/posts/xiaoqi-zhao_a-new-chapter-in-executable-knowledge-why-activity-7532464909973118976-ritn",
+      "description": "Xiaoqi Zhao's post announces a hands-on learning track on process modeling after ontology engineering volumes with Protégé and Pizza.owl, connecting semantic models, process modeling, decision logic, and standards such as ISA-95 and BPMN. It invites readers to explore and contribute to a repository.",
+      "pubDate": "Sat, 28 Nov 2026 15:26:20 GMT",
       "categories": [
         "Ontologies",
-        "Information Model",
-        "Data Exchange",
-        "RDF",
-        "UML",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Fast Company explains why Nvidia's GPUs became central to generative AI and the modern economy.",
-      "link": "https://www.fastcompany.com/91649144/ai-chips-and-whats-so-special-about-nvidias?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "The article, written by a high-performance computing researcher, explains how GPUs evolved from gaming add-on cards to powering generative AI, citing software, a research breakthrough, and a global race to build larger AI models.",
-      "pubDate": "Sat, 28 Nov 2026 09:30:00 GMT",
-      "categories": [
-        "AI",
-        "Generative AI",
-        "AI Chip",
-        "GPU",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Fast Company commentary questions Anthropic's valuation given its own warnings of catastrophic AI risk.",
-      "link": "https://www.fastcompany.com/91647665/anthropic-who-puts-a-price-on-the-risk?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "The opinion piece notes Anthropic's IPO, with shares closing at $97.17 and a fully diluted valuation the author puts at $1.76 trillion, and criticizes the company's stated probabilities of catastrophic outcomes.",
-      "pubDate": "Sat, 28 Nov 2026 09:00:00 GMT",
-      "categories": [
-        "AI",
-        "AI Risk",
-        "Valuation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI booking bots frustrate UK restaurants as Meta launches Muse assistant",
-      "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreck-havoc-uk-restaurant-bookings-meta-muse",
-      "description": "The Guardian reports that UK restaurant owners say AI bots are disrupting online bookings, with some returning to the telephone. Meta launched its Muse AI assistant in the UK, encouraging users to let it shop and make reservations, with email access if permitted.",
-      "pubDate": "Sat, 28 Nov 2026 08:00:34 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Interaction design",
-        "AI Assistant",
-        "AI Agents",
-        "Online Booking",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post by Subham Mishra outlines three RAG architectures: standard retrieval, Graph RAG, and Agentic RAG",
-      "link": "https://www.linkedin.com/posts/smsubham_3-rag-architectures-3-different-ways-to-activity-7532345206139166721-9Db8",
-      "description": "The post describes three RAG architectures: standard RAG retrieving document chunks for LLM answers, Graph RAG using entity relationships in a knowledge graph, and Agentic RAG where an agent decides when to retrieve. Commenters discuss the practical value of the agentic retrieval pass.",
-      "pubDate": "Sat, 28 Nov 2026 07:30:41 GMT",
-      "categories": [
-        "AI",
         "Knowledge graphs",
-        "Context layer",
-        "Retrieval-Augmented Generation",
-        "Entity Relationship",
-        "AI Agents",
-        "Knowledge Graph",
+        "Process Modeling",
+        "Semantic Models",
+        "Learning Resource",
+        "Decision Logic",
         "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "FT examines mathematicians living through an AI revolution",
-      "link": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-      "description": "The Financial Times profiles mathematicians amid an AI revolution, noting that startling digitally assisted discoveries have raised questions about the future of human experts in the field.",
-      "pubDate": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "categories": [
-        "AI",
-        "Mathematics",
-        "Human Expertise",
-        "AI Revolution",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Experts warn AI labs hold 'bombshell' revelations that could disrupt encryption security",
-      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "description": "The Guardian reports, exclusively, that experts believe AI companies may be sitting on revelations about AI cracking decades-old maths problems underpinning encryption used by banks and governments, potentially within months. Scott Aaronson cites 'well-attested rumours' about powerful models breaking ground on such problems.",
-      "pubDate": "Sat, 28 Nov 2026 05:00:30 GMT",
-      "categories": [
-        "AI",
-        "Encryption",
-        "AI Model",
-        "Cybersecurity",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Guardian explores whether AI breakthroughs could threaten encryption",
-      "link": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-      "description": "The Guardian reports that leading experts and the Bank of England governor have suggested top AI companies might hold a 'bombshell' revelation about encryption, following recent startling mathematical advances by AI models that are still being understood.",
-      "pubDate": "Sat, 28 Nov 2026 05:00:30 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "Cybersecurity",
-        "Encryption",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "FT: AI agents are coming for big business, promising competition but raising user wariness",
-      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-      "description": "The Financial Times describes AI agents as a technology that could unleash much greater competition for big business, while noting that users are wary of giving away too much.",
-      "pubDate": "Sat, 28 Nov 2026 05:00:14 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "AI Agents",
-        "User Trust",
-        "Competition",
-        "OPINION_ANALYSIS"
       ]
     }
   ]
