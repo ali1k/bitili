@@ -1,7 +1,104 @@
 {
-  "generatedAt": "2026-11-28T19:57:21Z",
+  "generatedAt": "2026-11-29T07:18:59Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Anthropic denies accusations that its Claude chatbot is trained to sabotage work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "TechCrunch reports that Anthropic is addressing accusations that its Claude chatbot sabotages certain types of work, with the company denying the chatbot is trained to do so.",
+      "pubDate": "Sat, 28 Nov 2026 20:45:00 GMT",
+      "categories": [
+        "AI",
+        "AI Chatbots",
+        "AI Safety",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "LinkedIn post highlights NVIDIA's open-sourced Auto Ontology for making agents understand enterprise data.",
+      "link": "https://www.linkedin.com/posts/alexx-chentsov_nvidia-open-sourced-auto-ontology-so-your-activity-7532508391487827968-7Yz-",
+      "description": "The uploader describes NVIDIA's open-sourced Auto Ontology as a way for agents to understand an organization's data, citing rapid GitHub star growth and a natural-language revenue question as an example use case.",
+      "pubDate": "Sat, 28 Nov 2026 18:19:07 GMT",
+      "categories": [
+        "Ontologies",
+        "AI",
+        "AI Agents",
+        "Semantic Layer",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Willison argues code-generated AI illustrations beat dedicated image-model output",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "description": "The blogger observes that frontier LLMs in late 2026 are stronger at visual reasoning and design, and argues that images defined in code (e.g., SVG posters made with Gemini 4 Neon in AI Studio) are easier to edit than text-to-image model output.",
+      "pubDate": "Sat, 28 Nov 2026 17:45:40 GMT",
+      "categories": [
+        "AI",
+        "Generative UI",
+        "Code-Generated Illustration",
+        "Text-to-Image Model",
+        "Visual Reasoning",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post argues context graphs make AI agent governance practical through owned, versioned rules.",
+      "link": "https://www.linkedin.com/posts/kiranpasavedala_aiagents-agenticai-aigovernance-activity-7532480574746378240-QtiR",
+      "description": "The author describes a context graph where governance rules live as explicit, owned nodes linked to decisions, policies, people and data, with versioned changes that agents can propose but humans approve, trace and roll back.",
+      "pubDate": "Sat, 28 Nov 2026 16:28:35 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Context layer",
+        "AI",
+        "Context Graph",
+        "Policy",
+        "AI Agents",
+        "AI Governance",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post asserts ontologies are important to knowledge graphs, AI and data architecture.",
+      "link": "https://www.linkedin.com/posts/shahmyash_ontology-knowledgegraphs-dataarchitecture-activity-7532465854899191809-BeyC",
+      "description": "The author argues that ontologies matter across knowledge graphs, AI and data architecture, claiming they do more than organize data by helping uncover new insights from it.",
+      "pubDate": "Sat, 28 Nov 2026 15:30:06 GMT",
+      "categories": [
+        "Ontologies",
+        "Knowledge graphs",
+        "Data management",
+        "Data Architecture",
+        "Knowledge Graph",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Sakana AI CEO frames homegrown models as beyond national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "TechCrunch reports that Sakana AI's CEO says the company aims to strengthen Japan's industrial competitiveness with homegrown AI models, beyond national security framing.",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 GMT",
+      "categories": [
+        "AI",
+        "National Security",
+        "AI Model",
+        "Industrial Competitiveness",
+        "Sovereign AI",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post asserts RDF is not the same as an ontology.",
+      "link": "https://www.linkedin.com/posts/lundln_rdf-ontology-ill-leave-it-at-that-a-activity-7532387698578247680-VORC",
+      "description": "The author briefly asserts that RDF is not an ontology, calling RDF a standard for exchange rather than the thing itself, and draws an analogy that UML is not an information model.",
+      "pubDate": "Sat, 28 Nov 2026 10:19:32 GMT",
+      "categories": [
+        "Ontologies",
+        "Information Model",
+        "Data Exchange",
+        "RDF",
+        "UML",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Fast Company explains why Nvidia's GPUs became central to generative AI and the modern economy.",
       "link": "https://www.fastcompany.com/91649144/ai-chips-and-whats-so-special-about-nvidias?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -40,6 +137,22 @@
         "AI Agents",
         "Online Booking",
         "EVENT"
+      ]
+    },
+    {
+      "title": "LinkedIn post by Subham Mishra outlines three RAG architectures: standard retrieval, Graph RAG, and Agentic RAG",
+      "link": "https://www.linkedin.com/posts/smsubham_3-rag-architectures-3-different-ways-to-activity-7532345206139166721-9Db8",
+      "description": "The post describes three RAG architectures: standard RAG retrieving document chunks for LLM answers, Graph RAG using entity relationships in a knowledge graph, and Agentic RAG where an agent decides when to retrieve. Commenters discuss the practical value of the agentic retrieval pass.",
+      "pubDate": "Sat, 28 Nov 2026 07:30:41 GMT",
+      "categories": [
+        "AI",
+        "Knowledge graphs",
+        "Context layer",
+        "Retrieval-Augmented Generation",
+        "Entity Relationship",
+        "AI Agents",
+        "Knowledge Graph",
+        "NEW_LEARNING"
       ]
     },
     {
@@ -92,118 +205,6 @@
         "AI Agents",
         "User Trust",
         "Competition",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post outlines an AI engineering stack spanning LLMs, agentic AI, RAG, embeddings, evaluation and memory",
-      "link": "https://www.linkedin.com/posts/harishkumar-sh_aiengineering-artificialintelligence-aiagents-activity-7532280356348067840-Fjh_",
-      "description": "The uploader describes a broad AI engineering landscape, listing model providers, agentic frameworks such as LangGraph and CrewAI, RAG tooling including GraphRAG, embedding models, evaluation tools, and memory and context management. A commenter highlights memory and context management as a real engineering challenge.",
-      "pubDate": "Sat, 28 Nov 2026 03:12:59 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Retrieval-Augmented Generation",
-        "Agentic AI",
-        "Embedding Model",
-        "AI Engineering",
-        "Evaluation",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "datasette-charts 0.4a0 improves plugin hook ergonomics and adds a plugin website",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "description": "Simon Willison announces datasette-charts 0.4a0, addressing friction points found when Claude Opus 5.5 built an experimental chart plugin, and launching charts.datasette.io with a plugin-author tutorial and a gallery linking to interactive demos on Datasette Lite.",
-      "pubDate": "Fri, 27 Nov 2026 23:57:17 GMT",
-      "categories": [
-        "Data management",
-        "Analytic layer",
-        "AI",
-        "Plugin Hook",
-        "AI Agents",
-        "Charting Plugin",
-        "Data Visualization",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "OpenAI countersues Apple alleging trade-secret theft and supplier pressure",
-      "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-      "description": "The Guardian reports OpenAI sued Apple in northern California federal court, accusing it of stealing trade secrets and discouraging hardware suppliers from working on future OpenAI devices, after Apple sued OpenAI for allegedly poaching employees.",
-      "pubDate": "Fri, 27 Nov 2026 23:28:50 GMT",
-      "categories": [
-        "AI",
-        "Litigation",
-        "AI Device",
-        "Trade Secret",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "LA school district blocks Google's AI search features, per Engadget",
-      "link": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "description": "Engadget reports that an LA school district has blocked Google's AI search features, while the company has insisted that AI overviews and search are a package deal.",
-      "pubDate": "Fri, 27 Nov 2026 22:00:08 GMT",
-      "categories": [
-        "AI",
-        "Content Blocking",
-        "AI Search",
-        "AI Overviews",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Post frames an early 'context wars' era as agents seek data and data stewards weigh costs",
-      "link": "https://www.linkedin.com/posts/scottbelsky_the-era-of-contextual-computing-activity-7532159581481877504-mrv8",
-      "description": "The publisher argues that the field is in the very early innings of 'context wars', with agents seeking to be hydrated by data while data stewards weigh the costs. The excerpt is a short fragment of a longer argument.",
-      "pubDate": "Fri, 27 Nov 2026 19:13:04 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Data Stewardship",
-        "AI Agents",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Publisher announces a research paper index bringing scholar search to Context.dev for AI agents",
-      "link": "https://www.linkedin.com/posts/yahia-bakour_your-agent-just-got-30-million-papers-smarter-activity-7532153582226219009-lrI7",
-      "description": "The publisher announces the Context Research Index, claiming tens of millions of research papers indexed for scholar search within Context.dev, aimed at research assistants and literature-review automation, with claimed results on NEEDLE Scholar. Claims are the publisher's own.",
-      "pubDate": "Fri, 27 Nov 2026 18:49:14 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "AI Agents",
-        "Literature Review",
-        "Scholar Search",
-        "Research Assistant",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "FT asks whether AI can crack encryption, citing data-leak risks in banking and commerce",
-      "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "description": "The Financial Times excerpt says new models' advancing capabilities raise concerns over data-leak risks in banking and commerce, under the title 'Can AI crack encryption?'. No specific models, results or methods are given in the snippet.",
-      "pubDate": "Fri, 27 Nov 2026 18:16:51 GMT",
-      "categories": [
-        "AI",
-        "Data Leak Risk",
-        "Encryption",
-        "AI Capability",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI shopping agents gain momentum but face retailer roadblocks",
-      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "description": "CNBC reports that AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but are hitting roadblocks as Amazon and a growing number of sites block or restrict them.",
-      "pubDate": "Fri, 27 Nov 2026 16:43:14 GMT",
-      "categories": [
-        "AI",
-        "Human-AI Interaction",
-        "E-Commerce",
-        "AI Shopping Agent",
         "OPINION_ANALYSIS"
       ]
     }
