@@ -1,7 +1,184 @@
 {
-  "generatedAt": "2026-11-30T08:08:52Z",
+  "generatedAt": "2026-11-30T15:09:42Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "AI-generated submissions overwhelm arXiv, prompting a two-papers-per-month limit",
+      "link": "https://www.fastcompany.com/91648535/ai-overwhelming-arxiv-academic-publishing?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports that arXiv, facing doubled submissions over two years, now limits each submitter to two papers a month; an analysis shared by researcher Storm Slivkoff suggests AI lets papers be produced faster than they can be evaluated, risking flawed research going undetected.",
+      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "categories": [
+        "AI",
+        "Scientific Publishing",
+        "Research Evaluation",
+        "Generative AI",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "MIT Technology Review excerpts book exploring how AI is fundamentally changing science",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "description": "MIT Technology Review presents an excerpt from Grace Huckins' book 'The Prediction Revolution: AI and the Future of Science', which asks 'Is data failing us?' and explores how AI is changing scientific practice.",
+      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "categories": [
+        "AI",
+        "Science",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Sakana AI CEO says foundation models depreciate fast",
+      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "description": "CNBC reports that Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+      "pubDate": "Mon, 30 Nov 2026 07:20:26 GMT",
+      "categories": [
+        "AI",
+        "Training Cost",
+        "Foundation Model",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "MIT researchers develop model to help AI and humans team up effectively",
+      "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "description": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance and offers guidance to improve collaboration.",
+      "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "Interaction design",
+        "AI Assistance",
+        "Human Performance",
+        "Human-AI Collaboration",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Chinese firms reportedly build top open-weight model using only local tech",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "description": "The Register's feed entry says Chinese giants used only local technology on what it calls the best open-weight model to date, alongside items on Malaysia banning Megaspeed, Australia's digital duty of care law and a Japanese space agency backdoor.",
+      "pubDate": "Mon, 30 Nov 2026 00:09:45 GMT",
+      "categories": [
+        "AI",
+        "Frontier Model",
+        "Open-Weight Models",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "description": "CNBC reports that chip restrictions and efforts to curb model distillation could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "pubDate": "Sun, 29 Nov 2026 23:03:44 GMT",
+      "categories": [
+        "AI",
+        "Chip",
+        "Export Policy",
+        "Knowledge Distillation",
+        "AI Model",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post shares clips from an AI Engineer talk on software factories and agent swarms",
+      "link": "https://www.linkedin.com/posts/dexterihorthy_more-fun-clips-from-my-ai-engineer-talk-on-activity-7532919046338490368-cl6Z",
+      "description": "The uploader shares clips from an AI Engineer talk about software factories and agent swarms, claiming a swarm of agents can produce more work in a day than a human can review in a career.",
+      "pubDate": "Sun, 29 Nov 2026 21:30:55 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Agent Swarm",
+        "Software Factory",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Commentary argues AI-generated 'slop' papers lack human audiences, not correctness",
+      "link": "https://www.linkedin.com/posts/eric-bonabeau-9a1a476_%F0%9D%97%A7%F0%9D%97%BF%F0%9D%98%82%F0%9D%97%B2-%F0%9D%97%AF%F0%9D%98%82%F0%9D%98%81-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7532893818967220224-4Zwt",
+      "description": "The post discusses scientific 'AI slop' papers, arguing agentic teams can now produce scientifically correct manuscripts but the problem is the absence of a human audience, and asks whether formulating interesting research questions will become more valuable than answering them.",
+      "pubDate": "Sun, 29 Nov 2026 19:50:40 GMT",
+      "categories": [
+        "AI",
+        "Research Question",
+        "Scientific Publishing",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Post proposes ontology-based knowledge governance to support enterprise AI in biopharma",
+      "link": "https://www.linkedin.com/posts/felipenicomante_knowledgemanagement-enterpriseai-ontology-activity-7532854940377972736-CPOu",
+      "description": "The post argues the 'why' behind process decisions is costly to recover during tech transfer and deviation investigations, and proposes moving beyond passive document stores toward ontology-based knowledge governance, distinguishing ontologies from knowledge graphs.",
+      "pubDate": "Sun, 29 Nov 2026 17:16:11 GMT",
+      "categories": [
+        "Ontologies",
+        "Knowledge graphs",
+        "Data management",
+        "Tech Transfer",
+        "Knowledge Graph",
+        "Enterprise AI",
+        "Knowledge Governance",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "StartupHub.ai post argues ontologies are the guardrails AI agents actually need.",
+      "link": "https://www.linkedin.com/posts/startuphubai_ontologies-are-the-guardrails-agents-actually-activity-7532815812085059584--6HK",
+      "description": "A LinkedIn post shared by StartupHub.ai claims the most practical argument for agent safety is that ontologies used as guardrails are more effective than smarter models.",
+      "pubDate": "Sun, 29 Nov 2026 14:40:42 GMT",
+      "categories": [
+        "AI",
+        "Ontologies",
+        "Context layer",
+        "Agent Safety",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Post outlines Talisman's six-stage ontology pipeline from vocabulary to knowledge graph",
+      "link": "https://www.linkedin.com/posts/andreas-fruehwirt_ontology-knowledgegraph-datagovernance-activity-7532813707370913792-89CM",
+      "description": "The post describes Talisman's ontology pipeline with six stages: controlled vocabulary, metadata standards, taxonomy, thesaurus, ontology and knowledge graph.",
+      "pubDate": "Sun, 29 Nov 2026 14:32:20 GMT",
+      "categories": [
+        "Ontologies",
+        "Knowledge graphs",
+        "Data management",
+        "Taxonomy",
+        "Knowledge Graph",
+        "Controlled Vocabulary",
+        "Thesaurus",
+        "Metadata Standard",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Post discusses hybrid agent design using deterministic Python with models for judgment calls",
+      "link": "https://www.linkedin.com/posts/alindnbrg_claudecode-aiengineering-appsec-activity-7532810269824036864-yF4w",
+      "description": "The post discusses using plain Python for deterministic security recon steps while reserving model calls for judgment, citing 85 skills built on 681 real reports, and raises monitoring skills for prompt injections.",
+      "pubDate": "Sun, 29 Nov 2026 14:18:41 GMT",
+      "categories": [
+        "AI",
+        "Prompt Injection",
+        "Security Recon",
+        "Deterministic Workflow",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI Engineer post cites Berkeley on where ontologies fit in an agent loop.",
+      "link": "https://www.linkedin.com/posts/aidotengineer_the-tool-call-is-valid-the-action-isnt-activity-7532805941587525632-8Fd-",
+      "description": "A LinkedIn post by an AI engineer says Berkeley shows ontologies fit in an agent loop as shared definitions and explicit constraints that can be checked before and after tool calls.",
+      "pubDate": "Sun, 29 Nov 2026 14:01:29 GMT",
+      "categories": [
+        "AI",
+        "Ontologies",
+        "Context layer",
+        "Agent",
+        "Tool Call",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Fast Company argues AI's next opportunity lies in pairing frontier intelligence with the physical world",
       "link": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -26,189 +203,6 @@
         "Ontologies",
         "Knowledge Graph",
         "HYPE"
-      ]
-    },
-    {
-      "title": "Emily Bell critiques Meta's Muse AI assistant as a protection racket in Guardian opinion piece",
-      "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-      "description": "In a Guardian opinion column, Emily Bell describes using her own AI agent called Muse and criticizes Meta's new agentic AI assistant, also named Muse, arguing it is sold to protect users from problems AI itself created. She credits her agent with surfacing a commissioning email she would otherwise have missed.",
-      "pubDate": "Sun, 29 Nov 2026 13:00:11 GMT",
-      "categories": [
-        "AI",
-        "AI Assistant",
-        "Human-AI Interaction",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn commenter describes an 'enterprise brain' built on knowledge graphs, semantics and ontologies",
-      "link": "https://www.linkedin.com/posts/rainer-deutschmann_from-linear-to-loop-how-self-learning-enterprises-activity-7532770036915032064-yYDK",
-      "description": "In a LinkedIn comment on an article about self-learning enterprises, Rainer Deutschmann describes his research into an 'enterprise brain' that would create knowledge graphs, semantics and ontologies as the basis of an operating model, with AI agents as the front end. Commenters respond positively but the excerpt contains no article text itself.",
-      "pubDate": "Sun, 29 Nov 2026 11:38:48 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "Ontologies",
-        "AI Agents",
-        "Knowledge Graph",
-        "Enterprise Brain",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Fast Company interviews Reflection AI CEO on open-source AI competition with China",
-      "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "The excerpt presents an abridged Rapid Response interview with Reflection AI CEO Misha Laskin following the release of Beam, the company's first open-weight model, in which he argues open models let firms own rather than rent intelligence and makes a national security case for American open models.",
-      "pubDate": "Sun, 29 Nov 2026 10:24:00 GMT",
-      "categories": [
-        "AI",
-        "AI Competition",
-        "Open Source AI",
-        "AI Model",
-        "National Security",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues AI agents can run on generated ontologies when humans own the meaning",
-      "link": "https://www.linkedin.com/posts/anthony-alcaraz-b80763155_agents-can-run-on-generated-ontologies-when-activity-7532750632433139712-fJIk",
-      "description": "The LinkedIn post by Anthony Alcaraz discusses models generating ontologies that agents act on, with commenters highlighting turning unstructured execution history into machine-reasonable structures, trace-driven ontology refinement, and the need for humans to own business meaning. A commenter's SKU-per-product example illustrates how rules can pass checks yet fail in practice.",
-      "pubDate": "Sun, 29 Nov 2026 10:21:42 GMT",
-      "categories": [
-        "Ontologies",
-        "AI",
-        "Knowledge graphs",
-        "AI Agents",
-        "Unstructured Data",
-        "Trace-Driven Refinement",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Podcast episode argues journeys act as a data layer giving AI context",
-      "link": "https://www.linkedin.com/posts/marcfonteijn_why-journeys-are-becoming-your-ais-data-activity-7532707626892333056-Bicl",
-      "description": "The video description presents a Journey Management Playbook episode in which Martin outlines four zones of data (raw evidence, clustered insights, shared taxonomy, journey layer) and discusses why journeys give AI context, tracing AI answers to sources, and the limits of naively wiring AI tools.",
-      "pubDate": "Sun, 29 Nov 2026 07:30:49 GMT",
-      "categories": [
-        "Context layer",
-        "Data management",
-        "AI",
-        "Ontologies",
-        "Data Layer",
-        "Organizational Silo",
-        "Journey Layer",
-        "AI Context",
-        "Shared Taxonomy",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Mathematicians grapple to find meaning after flurry of AI solutions",
-      "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
-      "description": "The Guardian reports that a Royal Society meeting of mathematicians discussed the impact of AI-assisted solutions to long-standing problems, including OpenAI's claimed solutions to hundreds of open problems, and how professors see value in maths beyond finding solutions.",
-      "pubDate": "Sun, 29 Nov 2026 06:00:03 GMT",
-      "categories": [
-        "AI",
-        "Open Problem",
-        "AI-Assisted Solution",
-        "Mathematics",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI is tackling one of healthcare's least glamorous problems: The staff rota",
-      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-      "description": "CNBC reports that health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
-      "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
-      "categories": [
-        "AI",
-        "Healthcare",
-        "AI Scheduling",
-        "Paperwork Reduction",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI disruption prompts US law firms to delay private equity deals",
-      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that AI disruption has prompted US law firms to delay private equity deals, with investors seeking assurance that firms will adapt to the technology with new billing practices.",
-      "pubDate": "Sun, 29 Nov 2026 05:01:08 GMT",
-      "categories": [
-        "AI",
-        "Private Equity",
-        "AI Disruption",
-        "Law Firms",
-        "Billing Practices",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Google DeepMind chief attributes recent AI capability leap to self-improvement",
-      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that Google DeepMind's Demis Hassabis-linked leadership, per Kavukcuoglu, says recent gains in AI capabilities stem from self-improvement, with the group's latest models restoring its standing as a frontier AI leader.",
-      "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "categories": [
-        "AI",
-        "AI Capability",
-        "Frontier AI",
-        "Self-Improvement",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "UK businesses embrace AI as corporate investment jump wrongfoots economists",
-      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that UK business spending on software and research, part of broader AI adoption, has driven a corporate investment surge that surprised economists and raised hopes of a productivity revival.",
-      "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "categories": [
-        "AI",
-        "Artificial Intelligence",
-        "Productivity",
-        "Software Spending",
-        "Corporate Investment",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post examines semantic layer versus ontology for AI agents, citing Gartner accuracy claim",
-      "link": "https://www.linkedin.com/posts/alindnbrg_semantic-layer-or-ontology-activity-7532555960859402240-cJIA",
-      "description": "André Lindenberg's post says it reads code to clarify what a semantic layer is, citing a Gartner prediction that semantics can lift agent accuracy by up to 80 percent. The claim is attributed to Gartner via the post.",
-      "pubDate": "Sat, 28 Nov 2026 21:28:09 GMT",
-      "categories": [
-        "Ontologies",
-        "Analytic layer",
-        "Context layer",
-        "AI",
-        "Data management",
-        "Semantic Layer",
-        "Model Accuracy",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Anthropic denies accusations that its Claude chatbot is trained to sabotage work.",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "description": "TechCrunch reports that Anthropic is addressing accusations that its Claude chatbot sabotages certain types of work, with the company denying the chatbot is trained to do so.",
-      "pubDate": "Sat, 28 Nov 2026 20:45:00 GMT",
-      "categories": [
-        "AI",
-        "AI Chatbots",
-        "AI Safety",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post highlights NVIDIA's open-sourced Auto Ontology for making agents understand enterprise data.",
-      "link": "https://www.linkedin.com/posts/alexx-chentsov_nvidia-open-sourced-auto-ontology-so-your-activity-7532508391487827968-7Yz-",
-      "description": "The uploader describes NVIDIA's open-sourced Auto Ontology as a way for agents to understand an organization's data, citing rapid GitHub star growth and a natural-language revenue question as an example use case.",
-      "pubDate": "Sat, 28 Nov 2026 18:19:07 GMT",
-      "categories": [
-        "Ontologies",
-        "AI",
-        "AI Agents",
-        "Semantic Layer",
-        "NEW_TOOL"
       ]
     }
   ]
