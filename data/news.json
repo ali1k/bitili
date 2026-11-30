@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-11-29T20:27:18Z",
+  "generatedAt": "2026-11-30T08:08:52Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Fast Company argues AI's next opportunity lies in pairing frontier intelligence with the physical world",
+      "link": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "The Fast Company piece cites large compute and infrastructure spending commitments attributed to Anthropic and SpaceXAI and argues that competing on frontier models is moving out of reach for founders. It claims the greatest opportunity is applying AI to hardware, vehicles and energy.",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT",
+      "categories": [
+        "AI",
+        "Hardware",
+        "Physical World AI",
+        "Frontier Model",
+        "Infrastructure Spending",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post predicts rising discussion of ontologies and knowledge graphs for next-best-action",
+      "link": "https://www.linkedin.com/posts/seth-london_ontology-ontologist-knowledgegraph-activity-7532802303964119041-nq0W",
+      "description": "The uploader describes a prediction that discussion of ontologies and knowledge graphs will sharply increase as teams shift toward enabling 'next best action' capabilities. The post is a short social commentary with no supporting detail in the excerpt.",
+      "pubDate": "Sun, 29 Nov 2026 13:47:01 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Ontologies",
+        "Knowledge Graph",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Emily Bell critiques Meta's Muse AI assistant as a protection racket in Guardian opinion piece",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "description": "In a Guardian opinion column, Emily Bell describes using her own AI agent called Muse and criticizes Meta's new agentic AI assistant, also named Muse, arguing it is sold to protect users from problems AI itself created. She credits her agent with surfacing a commissioning email she would otherwise have missed.",
+      "pubDate": "Sun, 29 Nov 2026 13:00:11 GMT",
+      "categories": [
+        "AI",
+        "AI Assistant",
+        "Human-AI Interaction",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn commenter describes an 'enterprise brain' built on knowledge graphs, semantics and ontologies",
+      "link": "https://www.linkedin.com/posts/rainer-deutschmann_from-linear-to-loop-how-self-learning-enterprises-activity-7532770036915032064-yYDK",
+      "description": "In a LinkedIn comment on an article about self-learning enterprises, Rainer Deutschmann describes his research into an 'enterprise brain' that would create knowledge graphs, semantics and ontologies as the basis of an operating model, with AI agents as the front end. Commenters respond positively but the excerpt contains no article text itself.",
+      "pubDate": "Sun, 29 Nov 2026 11:38:48 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Ontologies",
+        "AI Agents",
+        "Knowledge Graph",
+        "Enterprise Brain",
+        "HYPE"
+      ]
+    },
     {
       "title": "Fast Company interviews Reflection AI CEO on open-source AI competition with China",
       "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
@@ -13,6 +66,39 @@
         "Open Source AI",
         "AI Model",
         "National Security",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post argues AI agents can run on generated ontologies when humans own the meaning",
+      "link": "https://www.linkedin.com/posts/anthony-alcaraz-b80763155_agents-can-run-on-generated-ontologies-when-activity-7532750632433139712-fJIk",
+      "description": "The LinkedIn post by Anthony Alcaraz discusses models generating ontologies that agents act on, with commenters highlighting turning unstructured execution history into machine-reasonable structures, trace-driven ontology refinement, and the need for humans to own business meaning. A commenter's SKU-per-product example illustrates how rules can pass checks yet fail in practice.",
+      "pubDate": "Sun, 29 Nov 2026 10:21:42 GMT",
+      "categories": [
+        "Ontologies",
+        "AI",
+        "Knowledge graphs",
+        "AI Agents",
+        "Unstructured Data",
+        "Trace-Driven Refinement",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Podcast episode argues journeys act as a data layer giving AI context",
+      "link": "https://www.linkedin.com/posts/marcfonteijn_why-journeys-are-becoming-your-ais-data-activity-7532707626892333056-Bicl",
+      "description": "The video description presents a Journey Management Playbook episode in which Martin outlines four zones of data (raw evidence, clustered insights, shared taxonomy, journey layer) and discusses why journeys give AI context, tracing AI answers to sources, and the limits of naively wiring AI tools.",
+      "pubDate": "Sun, 29 Nov 2026 07:30:49 GMT",
+      "categories": [
+        "Context layer",
+        "Data management",
+        "AI",
+        "Ontologies",
+        "Data Layer",
+        "Organizational Silo",
+        "Journey Layer",
+        "AI Context",
+        "Shared Taxonomy",
         "OPINION_ANALYSIS"
       ]
     },
@@ -123,95 +209,6 @@
         "AI Agents",
         "Semantic Layer",
         "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Willison argues code-generated AI illustrations beat dedicated image-model output",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "description": "The blogger observes that frontier LLMs in late 2026 are stronger at visual reasoning and design, and argues that images defined in code (e.g., SVG posters made with Gemini 4 Neon in AI Studio) are easier to edit than text-to-image model output.",
-      "pubDate": "Sat, 28 Nov 2026 17:45:40 GMT",
-      "categories": [
-        "AI",
-        "Generative UI",
-        "Code-Generated Illustration",
-        "Text-to-Image Model",
-        "Visual Reasoning",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post argues enterprise AI may need ontology-driven knowledge alongside RAG",
-      "link": "https://www.linkedin.com/posts/mayank-kumar01_generativeai-rag-knowledgegraphs-activity-7532498961497190401-8DQ7",
-      "description": "Mayank Kumar's post contrasts RAG document retrieval with an Ontology Knowledge Framework, arguing enterprise AI may need combined knowledge representation and retrieval techniques. It poses the question of whether traditional RAG suffices for enterprise AI.",
-      "pubDate": "Sat, 28 Nov 2026 17:41:39 GMT",
-      "categories": [
-        "Context layer",
-        "Ontologies",
-        "Knowledge graphs",
-        "AI",
-        "Retrieval-Augmented Generation",
-        "Enterprise AI",
-        "Knowledge Representation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues context graphs make AI agent governance practical through owned, versioned rules.",
-      "link": "https://www.linkedin.com/posts/kiranpasavedala_aiagents-agenticai-aigovernance-activity-7532480574746378240-QtiR",
-      "description": "The author describes a context graph where governance rules live as explicit, owned nodes linked to decisions, policies, people and data, with versioned changes that agents can propose but humans approve, trace and roll back.",
-      "pubDate": "Sat, 28 Nov 2026 16:28:35 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "Context layer",
-        "AI",
-        "Context Graph",
-        "Policy",
-        "AI Agents",
-        "AI Governance",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Voice AI weekly roundup covers Sierra funding, Amazon Transcribe Turbo, and ElevenAgents updates",
-      "link": "https://www.linkedin.com/posts/sidhantkabra_sierra-is-raising-175-billion-at-a-30-activity-7532476093103230976-eYpu",
-      "description": "Sidhant Kabra's roundup reports Sierra raising $1.75 billion at a $30 billion valuation, Amazon's Transcribe Turbo in public preview with semantic turn detection, and ElevenLabs adding OpenAI's GPT-6.2 models to ElevenAgents. Figures are as stated by the poster.",
-      "pubDate": "Sat, 28 Nov 2026 16:10:47 GMT",
-      "categories": [
-        "AI",
-        "Automatic Speech Recognition",
-        "AI Agents",
-        "Funding",
-        "Voice AI",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post asserts ontologies are important to knowledge graphs, AI and data architecture.",
-      "link": "https://www.linkedin.com/posts/shahmyash_ontology-knowledgegraphs-dataarchitecture-activity-7532465854899191809-BeyC",
-      "description": "The author argues that ontologies matter across knowledge graphs, AI and data architecture, claiming they do more than organize data by helping uncover new insights from it.",
-      "pubDate": "Sat, 28 Nov 2026 15:30:06 GMT",
-      "categories": [
-        "Ontologies",
-        "Knowledge graphs",
-        "Data management",
-        "Data Architecture",
-        "Knowledge Graph",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post introduces process modeling as a bridge from static ontologies to executable systems",
-      "link": "https://www.linkedin.com/posts/xiaoqi-zhao_a-new-chapter-in-executable-knowledge-why-activity-7532464909973118976-ritn",
-      "description": "Xiaoqi Zhao's post announces a hands-on learning track on process modeling after ontology engineering volumes with Protégé and Pizza.owl, connecting semantic models, process modeling, decision logic, and standards such as ISA-95 and BPMN. It invites readers to explore and contribute to a repository.",
-      "pubDate": "Sat, 28 Nov 2026 15:26:20 GMT",
-      "categories": [
-        "Ontologies",
-        "Knowledge graphs",
-        "Process Modeling",
-        "Semantic Models",
-        "Learning Resource",
-        "Decision Logic",
-        "NEW_LEARNING"
       ]
     }
   ]
