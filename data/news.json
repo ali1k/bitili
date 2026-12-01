@@ -1,208 +1,204 @@
 {
-  "generatedAt": "2026-11-30T15:09:42Z",
+  "generatedAt": "2026-12-01T01:54:38Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "AI-generated submissions overwhelm arXiv, prompting a two-papers-per-month limit",
-      "link": "https://www.fastcompany.com/91648535/ai-overwhelming-arxiv-academic-publishing?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company reports that arXiv, facing doubled submissions over two years, now limits each submitter to two papers a month; an analysis shared by researcher Storm Slivkoff suggests AI lets papers be produced faster than they can be evaluated, risking flawed research going undetected.",
-      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "title": "Cursor is rebranded as Grok Build while keeping its agent harness",
+      "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+      "description": "Engadget reports that Cursor has been officially rebranded as Grok Build, retaining the agent harness that made the coding tool popular.",
+      "pubDate": "Mon, 30 Nov 2026 22:01:43 GMT",
       "categories": [
         "AI",
-        "Scientific Publishing",
-        "Research Evaluation",
-        "Generative AI",
+        "AI Agents",
+        "Agent Harnesses",
         "EVENT"
       ]
     },
     {
-      "title": "MIT Technology Review excerpts book exploring how AI is fundamentally changing science",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "description": "MIT Technology Review presents an excerpt from Grace Huckins' book 'The Prediction Revolution: AI and the Future of Science', which asks 'Is data failing us?' and explores how AI is changing scientific practice.",
-      "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "title": "Roboflow tutorial trains RF-DETR and PatchCore models to detect alloy wheel manufacturing defects.",
+      "link": "https://roboflow.com/blog/detect-defects-in-automotive-parts",
+      "description": "The Roboflow Blog describes a tutorial on detecting defects in alloy wheel manufacturing: training an RF-DETR Small model, building a Workflow that marks and counts visible defects, examining confidence thresholds, and using PatchCore anomaly detection with a heatmap of unusual regions.",
+      "pubDate": "Mon, 30 Nov 2026 21:34:05 GMT",
       "categories": [
         "AI",
-        "Science",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Sakana AI CEO says foundation models depreciate fast",
-      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-      "description": "CNBC reports that Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-      "pubDate": "Mon, 30 Nov 2026 07:20:26 GMT",
-      "categories": [
-        "AI",
-        "Training Cost",
-        "Foundation Model",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "MIT researchers develop model to help AI and humans team up effectively",
-      "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "description": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance and offers guidance to improve collaboration.",
-      "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "categories": [
-        "AI",
-        "Interaction design",
-        "AI Assistance",
-        "Human Performance",
-        "Human-AI Collaboration",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Chinese firms reportedly build top open-weight model using only local tech",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
-      "description": "The Register's feed entry says Chinese giants used only local technology on what it calls the best open-weight model to date, alongside items on Malaysia banning Megaspeed, Australia's digital duty of care law and a Japanese space agency backdoor.",
-      "pubDate": "Mon, 30 Nov 2026 00:09:45 GMT",
-      "categories": [
-        "AI",
-        "Frontier Model",
-        "Open-Weight Models",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "description": "CNBC reports that chip restrictions and efforts to curb model distillation could widen the gap between leading U.S. and Chinese AI models through 2027.",
-      "pubDate": "Sun, 29 Nov 2026 23:03:44 GMT",
-      "categories": [
-        "AI",
-        "Chip",
-        "Export Policy",
-        "Knowledge Distillation",
-        "AI Model",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post shares clips from an AI Engineer talk on software factories and agent swarms",
-      "link": "https://www.linkedin.com/posts/dexterihorthy_more-fun-clips-from-my-ai-engineer-talk-on-activity-7532919046338490368-cl6Z",
-      "description": "The uploader shares clips from an AI Engineer talk about software factories and agent swarms, claiming a swarm of agents can produce more work in a day than a human can review in a career.",
-      "pubDate": "Sun, 29 Nov 2026 21:30:55 GMT",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Agent Swarm",
-        "Software Factory",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Commentary argues AI-generated 'slop' papers lack human audiences, not correctness",
-      "link": "https://www.linkedin.com/posts/eric-bonabeau-9a1a476_%F0%9D%97%A7%F0%9D%97%BF%F0%9D%98%82%F0%9D%97%B2-%F0%9D%97%AF%F0%9D%98%82%F0%9D%98%81-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7532893818967220224-4Zwt",
-      "description": "The post discusses scientific 'AI slop' papers, arguing agentic teams can now produce scientifically correct manuscripts but the problem is the absence of a human audience, and asks whether formulating interesting research questions will become more valuable than answering them.",
-      "pubDate": "Sun, 29 Nov 2026 19:50:40 GMT",
-      "categories": [
-        "AI",
-        "Research Question",
-        "Scientific Publishing",
-        "AI Agents",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post proposes ontology-based knowledge governance to support enterprise AI in biopharma",
-      "link": "https://www.linkedin.com/posts/felipenicomante_knowledgemanagement-enterpriseai-ontology-activity-7532854940377972736-CPOu",
-      "description": "The post argues the 'why' behind process decisions is costly to recover during tech transfer and deviation investigations, and proposes moving beyond passive document stores toward ontology-based knowledge governance, distinguishing ontologies from knowledge graphs.",
-      "pubDate": "Sun, 29 Nov 2026 17:16:11 GMT",
-      "categories": [
-        "Ontologies",
-        "Knowledge graphs",
-        "Data management",
-        "Tech Transfer",
-        "Knowledge Graph",
-        "Enterprise AI",
-        "Knowledge Governance",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "StartupHub.ai post argues ontologies are the guardrails AI agents actually need.",
-      "link": "https://www.linkedin.com/posts/startuphubai_ontologies-are-the-guardrails-agents-actually-activity-7532815812085059584--6HK",
-      "description": "A LinkedIn post shared by StartupHub.ai claims the most practical argument for agent safety is that ontologies used as guardrails are more effective than smarter models.",
-      "pubDate": "Sun, 29 Nov 2026 14:40:42 GMT",
-      "categories": [
-        "AI",
-        "Ontologies",
-        "Context layer",
-        "Agent Safety",
-        "AI Agents",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post outlines Talisman's six-stage ontology pipeline from vocabulary to knowledge graph",
-      "link": "https://www.linkedin.com/posts/andreas-fruehwirt_ontology-knowledgegraph-datagovernance-activity-7532813707370913792-89CM",
-      "description": "The post describes Talisman's ontology pipeline with six stages: controlled vocabulary, metadata standards, taxonomy, thesaurus, ontology and knowledge graph.",
-      "pubDate": "Sun, 29 Nov 2026 14:32:20 GMT",
-      "categories": [
-        "Ontologies",
-        "Knowledge graphs",
-        "Data management",
-        "Taxonomy",
-        "Knowledge Graph",
-        "Controlled Vocabulary",
-        "Thesaurus",
-        "Metadata Standard",
+        "Anomaly Detection",
+        "Confidence Threshold",
+        "Object Detection",
+        "Fine-Tuning",
+        "Defect Detection",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Post discusses hybrid agent design using deterministic Python with models for judgment calls",
-      "link": "https://www.linkedin.com/posts/alindnbrg_claudecode-aiengineering-appsec-activity-7532810269824036864-yF4w",
-      "description": "The post discusses using plain Python for deterministic security recon steps while reserving model calls for judgment, citing 85 skills built on 681 real reports, and raises monitoring skills for prompt injections.",
-      "pubDate": "Sun, 29 Nov 2026 14:18:41 GMT",
+      "title": "The Register reports an AI-powered pentesting tool that can be hacked itself.",
+      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "description": "The Register reports on ARTEX, described as an AI-powered penetration testing tool that the outlet says is dangerous and can be hacked, with a jab that it cannot tell 127.0.0.1 from anything else.",
+      "pubDate": "Mon, 30 Nov 2026 21:28:18 GMT",
       "categories": [
         "AI",
-        "Prompt Injection",
-        "Security Recon",
-        "Deterministic Workflow",
         "AI Agents",
-        "OPINION_ANALYSIS"
+        "Penetration Testing",
+        "Security Vulnerability",
+        "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "AI Engineer post cites Berkeley on where ontologies fit in an agent loop.",
-      "link": "https://www.linkedin.com/posts/aidotengineer_the-tool-call-is-valid-the-action-isnt-activity-7532805941587525632-8Fd-",
-      "description": "A LinkedIn post by an AI engineer says Berkeley shows ontologies fit in an agent loop as shared definitions and explicit constraints that can be checked before and after tool calls.",
-      "pubDate": "Sun, 29 Nov 2026 14:01:29 GMT",
+      "title": "Roboflow outlines an MLOps pipeline for edge visual quality inspection with RF-DETR.",
+      "link": "https://roboflow.com/blog/mlops-pipeline-for-visual-quality-inspection",
+      "description": "The Roboflow Blog describes building an MLOps pipeline for visual quality inspection using RF-DETR, covering the path from labeling to edge deployment.",
+      "pubDate": "Mon, 30 Nov 2026 21:18:39 GMT",
       "categories": [
         "AI",
-        "Ontologies",
-        "Context layer",
-        "Agent",
-        "Tool Call",
-        "OPINION_ANALYSIS"
+        "Edge Deployment",
+        "Data Labeling",
+        "MLOps",
+        "Visual Quality Inspection",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Fast Company argues AI's next opportunity lies in pairing frontier intelligence with the physical world",
-      "link": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "The Fast Company piece cites large compute and infrastructure spending commitments attributed to Anthropic and SpaceXAI and argues that competing on frontier models is moving out of reach for founders. It claims the greatest opportunity is applying AI to hardware, vehicles and energy.",
-      "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT",
+      "title": "TechCrunch: OpenAI echoes Anthropic's call to pace AI without offering enforcement details.",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "description": "TechCrunch reports that hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but, per the outlet, offered no government role or enforcement mechanism.",
+      "pubDate": "Mon, 30 Nov 2026 21:17:40 GMT",
       "categories": [
         "AI",
-        "Hardware",
-        "Physical World AI",
-        "Frontier Model",
-        "Infrastructure Spending",
-        "OPINION_ANALYSIS"
+        "Superintelligence",
+        "AI Regulation",
+        "AI Policy",
+        "POLICY_REGULATION"
       ]
     },
     {
-      "title": "LinkedIn post predicts rising discussion of ontologies and knowledge graphs for next-best-action",
-      "link": "https://www.linkedin.com/posts/seth-london_ontology-ontologist-knowledgegraph-activity-7532802303964119041-nq0W",
-      "description": "The uploader describes a prediction that discussion of ontologies and knowledge graphs will sharply increase as teams shift toward enabling 'next best action' capabilities. The post is a short social commentary with no supporting detail in the excerpt.",
-      "pubDate": "Sun, 29 Nov 2026 13:47:01 GMT",
+      "title": "CNBC: Anthropic stock tops $100 as Amodei calls for AI curbs.",
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "description": "CNBC reports Anthropic's stock climbed above $100 for the first time since debut as CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
       "categories": [
-        "Knowledge graphs",
-        "Ontologies",
-        "Knowledge Graph",
+        "AI",
+        "AI Policy",
+        "AI Regulation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "UK PM Burnham confirms AI-enabled hack on DWP IT systems",
+      "link": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+      "description": "The Guardian reports that UK Prime Minister Andy Burnham confirmed a hack on the Department for Work and Pensions' IT systems was enabled by AI, and said it was time to draw a 'line in the sand' to keep humans in control of fast-advancing technology.",
+      "pubDate": "Mon, 30 Nov 2026 20:42:21 GMT",
+      "categories": [
+        "AI",
+        "Human Oversight",
+        "AI Security",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Roboflow describes object detection with OpenRouter VLMs in Workflows",
+      "link": "https://roboflow.com/blog/openrouter-object-detection",
+      "description": "The uploader describes using OpenRouter vision-language models in Roboflow Workflows to detect objects, then converting the resulting boxes into annotations to train RF-DETR.",
+      "pubDate": "Mon, 30 Nov 2026 20:36:12 GMT",
+      "categories": [
+        "AI",
+        "AI Model Training",
+        "Vision-Language Model",
+        "Object Detection",
+        "Annotation",
+        "Workflow",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Malware developers weaponize tool that hinders AI-assisted reverse engineering",
+      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "description": "The Register reports that suspected banking malware developers are weaponizing a tool that hinders AI-assisted reverse engineering, with the malware also masquerading as a security product.",
+      "pubDate": "Mon, 30 Nov 2026 20:32:07 GMT",
+      "categories": [
+        "AI",
+        "AI-Assisted Security",
+        "Reverse Engineering",
+        "Malware",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "description": "Ars Technica reports that Amazon is making another attempt at productivity software, this time using AI agents that can make edits and leave comments on documents, spreadsheets and presentations.",
+      "pubDate": "Mon, 30 Nov 2026 20:13:36 GMT",
+      "categories": [
+        "AI",
+        "Productivity Software",
+        "AI Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "OpenAI's latest model cracked a historical mystery, TechCrunch reports",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "description": "TechCrunch reports that OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, and frames the feat as a warning for the future.",
+      "pubDate": "Mon, 30 Nov 2026 20:09:28 GMT",
+      "categories": [
+        "AI",
+        "Historical Mystery",
+        "AI Model",
         "HYPE"
+      ]
+    },
+    {
+      "title": "Burnham calls for global action on AI to avoid 'significant harm' as advisers warn of losing human control.",
+      "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "description": "The Guardian reports Prime Minister Andy Burnham warning AI is reaching a tipping point that could create 'significant harm', calling for global action via the UK's G20 presidency, amid an AI-enabled cyber-attack on the UK welfare system and Anthropic delaying its next model for security checks.",
+      "pubDate": "Mon, 30 Nov 2026 19:44:56 GMT",
+      "categories": [
+        "AI",
+        "Cyber-attack",
+        "AI Safety",
+        "Human Control",
+        "AI Governance",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "ZDNET reports AWS Quick brings agentic AI editing with its own cursor to documents, spreadsheets, and presentations.",
+      "link": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+      "description": "ZDNET describes Amazon's AWS Quick as a Microsoft Office rival that lets AI edit alongside users with its own cursor, bringing Amazon's AI ambitions into documents, spreadsheets, and presentations.",
+      "pubDate": "Mon, 30 Nov 2026 19:43:38 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Productivity Software",
+        "Document Editing",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "AWS shows how to track FLOPs for EU AI Act compliance in LLM fine-tuning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "description": "The AWS Machine Learning Blog describes setting up FLOPs tracking during LLM fine-tuning on Amazon SageMaker AI using the open source Fine-Tuning FLOPs Meter toolkit, with a configuration flag to determine compliance status and generate audit-ready documentation.",
+      "pubDate": "Mon, 30 Nov 2026 18:55:54 GMT",
+      "categories": [
+        "AI",
+        "Audit Documentation",
+        "Fine-Tuning",
+        "Compliance",
+        "Compute Tracking",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AI agents can cut out the middleman, but they still need one",
+      "link": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company describes people using personal AI agents to review bills, cancel unused subscriptions and demand refunds, citing a Dubai Future Foundation executive whose agent recovered almost $300, and argues agents still need a middleman, noting one provider's website was optimized for machines.",
+      "pubDate": "Mon, 30 Nov 2026 18:40:50 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Interaction design",
+        "AI Agents",
+        "Human-AI Interaction",
+        "Consumer Task Automation",
+        "OPINION_ANALYSIS"
       ]
     }
   ]
