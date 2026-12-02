@@ -1,204 +1,204 @@
 {
-  "generatedAt": "2026-12-01T01:54:38Z",
+  "generatedAt": "2026-12-02T02:12:39Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Cursor is rebranded as Grok Build while keeping its agent harness",
-      "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-      "description": "Engadget reports that Cursor has been officially rebranded as Grok Build, retaining the agent harness that made the coding tool popular.",
-      "pubDate": "Mon, 30 Nov 2026 22:01:43 GMT",
+      "title": "NYT: AI agents bought about $20 million of items for owners over Black Friday week",
+      "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+      "description": "The New York Times reports, citing new data, that AI agents bought about $20 million of items for their human owners over the busiest shopping week of the year, but hardly anyone used them to shop over Black Friday.",
+      "pubDate": "Tue, 01 Dec 2026 22:27:55 GMT",
       "categories": [
         "AI",
         "AI Agents",
-        "Agent Harnesses",
+        "E-Commerce",
+        "FACT"
+      ]
+    },
+    {
+      "title": "NVIDIA's Justin Boitano outlines secure infrastructure for enterprise AI agents at GTC Washington, D.C.",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "description": "NVIDIA's Justin Boitano said at GTC Washington, D.C. that deploying agents requires secure, trusted infrastructure, and that NVIDIA and partners are building such systems for every industry.",
+      "pubDate": "Tue, 01 Dec 2026 22:23:50 GMT",
+      "categories": [
+        "AI",
+        "Enterprise AI",
+        "Agent",
+        "Infrastructure Security",
         "EVENT"
       ]
     },
     {
-      "title": "Roboflow tutorial trains RF-DETR and PatchCore models to detect alloy wheel manufacturing defects.",
-      "link": "https://roboflow.com/blog/detect-defects-in-automotive-parts",
-      "description": "The Roboflow Blog describes a tutorial on detecting defects in alloy wheel manufacturing: training an RF-DETR Small model, building a Workflow that marks and counts visible defects, examining confidence thresholds, and using PatchCore anomaly detection with a heatmap of unusual regions.",
-      "pubDate": "Mon, 30 Nov 2026 21:34:05 GMT",
+      "title": "AI weather forecasting helps China's data centres cut electricity costs, SCMP reports",
+      "link": "https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs",
+      "description": "SCMP reports that China's data centres are using AI-driven weather forecasting to obtain cheaper energy. The article frames future AI competition as hinging on data and computing power as well as model performance.",
+      "pubDate": "Tue, 01 Dec 2026 22:22:05 GMT",
       "categories": [
         "AI",
-        "Anomaly Detection",
-        "Confidence Threshold",
-        "Object Detection",
-        "Fine-Tuning",
-        "Defect Detection",
-        "NEW_LEARNING"
+        "AI Weather Forecasting",
+        "Computing Power",
+        "Energy Cost",
+        "Data Center",
+        "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "The Register reports an AI-powered pentesting tool that can be hacked itself.",
-      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-      "description": "The Register reports on ARTEX, described as an AI-powered penetration testing tool that the outlet says is dangerous and can be hacked, with a jab that it cannot tell 127.0.0.1 from anything else.",
-      "pubDate": "Mon, 30 Nov 2026 21:28:18 GMT",
+      "title": "FT: UK watchdog says OpenAI frontier models take 'major step' in cyber capability",
+      "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that a UK watchdog says OpenAI's GPT-6 Astra and GPT-6.2 Astra models passed the hardest security challenge to date, which the outlet describes as highlighting the speed of progress.",
+      "pubDate": "Tue, 01 Dec 2026 22:13:28 GMT",
       "categories": [
         "AI",
-        "AI Agents",
-        "Penetration Testing",
-        "Security Vulnerability",
-        "SECURITY_INCIDENT"
+        "Cybersecurity",
+        "Benchmarks",
+        "Frontier Model",
+        "FACT"
       ]
     },
     {
-      "title": "Roboflow outlines an MLOps pipeline for edge visual quality inspection with RF-DETR.",
-      "link": "https://roboflow.com/blog/mlops-pipeline-for-visual-quality-inspection",
-      "description": "The Roboflow Blog describes building an MLOps pipeline for visual quality inspection using RF-DETR, covering the path from labeling to edge deployment.",
-      "pubDate": "Mon, 30 Nov 2026 21:18:39 GMT",
+      "title": "Roboflow describes auto-labeling keypoints with vision-language models to train pose models",
+      "link": "https://roboflow.com/blog/auto-label-keypoints-with-vlms",
+      "description": "The Roboflow blog post describes auto-labeling keypoints for any skeleton using Gemini or GPT in Roboflow, then training RF-DETR Pose to label the rest faster and cheaper.",
+      "pubDate": "Tue, 01 Dec 2026 21:51:22 GMT",
       "categories": [
         "AI",
-        "Edge Deployment",
-        "Data Labeling",
-        "MLOps",
-        "Visual Quality Inspection",
-        "NEW_LEARNING"
+        "Pose Estimation",
+        "Auto Labeling",
+        "Training Data",
+        "Vision-Language Model",
+        "NEW_TOOL"
       ]
     },
     {
-      "title": "TechCrunch: OpenAI echoes Anthropic's call to pace AI without offering enforcement details.",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "description": "TechCrunch reports that hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but, per the outlet, offered no government role or enforcement mechanism.",
-      "pubDate": "Mon, 30 Nov 2026 21:17:40 GMT",
+      "title": "MIT News reports a new memory form helps robots learn complex skills using vision-language models",
+      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "description": "MIT News describes a method that uses large vision-language models to teach smaller models how to remember key details about a robot's surroundings, making the machines more reactive and resourceful.",
+      "pubDate": "Tue, 01 Dec 2026 21:35:00 GMT",
       "categories": [
         "AI",
-        "Superintelligence",
-        "AI Regulation",
-        "AI Policy",
+        "Context layer",
+        "Memory",
+        "Robotics",
+        "Vision-Language Model",
+        "Machine Learning",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Databricks says cellcentric expands dashboard building with Databricks AI/BI",
+      "link": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+      "description": "The Databricks Blog describes how cellcentric, a hydrogen fuel cell systems maker, gets more teams building dashboards with Databricks AI/BI. The excerpt is a vendor customer-story snippet with limited detail.",
+      "pubDate": "Tue, 01 Dec 2026 20:05:44 GMT",
+      "categories": [
+        "Analytic layer",
+        "Dashboard",
+        "Business Intelligence",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "The Conversation explains how Nvidia chip export controls are meant to protect US security",
+      "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
+      "description": "The excerpt introduces an article on how export controls on Nvidia chips are supposed to work to protect US national security, citing national security concerns around Jensen Huang and Nvidia's role in the global AI industry.",
+      "pubDate": "Tue, 01 Dec 2026 19:47:12 GMT",
+      "categories": [
+        "AI",
+        "Export Control",
+        "AI Chip",
+        "National Security",
         "POLICY_REGULATION"
       ]
     },
     {
-      "title": "CNBC: Anthropic stock tops $100 as Amodei calls for AI curbs.",
-      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "description": "CNBC reports Anthropic's stock climbed above $100 for the first time since debut as CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-      "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
+      "title": "Ars Technica cuts through hype around Anthropic's encryption paper, calling the new algorithm wildly impractical.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "description": "Ars Technica assesses Anthropic's encryption paper, stating the new algorithm is wildly impractical while explaining why it still matters.",
+      "pubDate": "Tue, 01 Dec 2026 19:17:08 GMT",
       "categories": [
         "AI",
-        "AI Policy",
-        "AI Regulation",
-        "POLICY_REGULATION"
+        "Research Paper",
+        "Artificial Intelligence",
+        "Encryption",
+        "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "UK PM Burnham confirms AI-enabled hack on DWP IT systems",
-      "link": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
-      "description": "The Guardian reports that UK Prime Minister Andy Burnham confirmed a hack on the Department for Work and Pensions' IT systems was enabled by AI, and said it was time to draw a 'line in the sand' to keep humans in control of fast-advancing technology.",
-      "pubDate": "Mon, 30 Nov 2026 20:42:21 GMT",
+      "title": "The Register reports CISA warning of 'numerous' AI attacks on US government and critical infrastructure systems.",
+      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "description": "The Register reports that CISA has warned of numerous AI attacks on US government and critical infrastructure systems, following similar disclosures from the UK and Canada.",
+      "pubDate": "Tue, 01 Dec 2026 19:15:38 GMT",
       "categories": [
         "AI",
-        "Human Oversight",
+        "Critical Infrastructure",
+        "Cyberattack",
         "AI Security",
         "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Roboflow describes object detection with OpenRouter VLMs in Workflows",
-      "link": "https://roboflow.com/blog/openrouter-object-detection",
-      "description": "The uploader describes using OpenRouter vision-language models in Roboflow Workflows to detect objects, then converting the resulting boxes into annotations to train RF-DETR.",
-      "pubDate": "Mon, 30 Nov 2026 20:36:12 GMT",
+      "title": "Fast Company details the chaotic rollout of Anthropic's cryptographic breakthrough made by an unreleased Claude version.",
+      "link": "https://www.fastcompany.com/91650570/chaotic-rollout-anthropic-cryptographic-breakthrough?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company describes how Anthropic shared a draft paper with mathematical discoveries made by an as-yet-unreleased version of Claude with cryptographers at an MIT workshop, and how the chaotic disclosure unfolded when Anthropic representatives did not show.",
+      "pubDate": "Tue, 01 Dec 2026 18:16:26 GMT",
       "categories": [
         "AI",
-        "AI Model Training",
-        "Vision-Language Model",
-        "Object Detection",
-        "Annotation",
-        "Workflow",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Malware developers weaponize tool that hinders AI-assisted reverse engineering",
-      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-      "description": "The Register reports that suspected banking malware developers are weaponizing a tool that hinders AI-assisted reverse engineering, with the malware also masquerading as a security product.",
-      "pubDate": "Mon, 30 Nov 2026 20:32:07 GMT",
-      "categories": [
-        "AI",
-        "AI-Assisted Security",
-        "Reverse Engineering",
-        "Malware",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "description": "Ars Technica reports that Amazon is making another attempt at productivity software, this time using AI agents that can make edits and leave comments on documents, spreadsheets and presentations.",
-      "pubDate": "Mon, 30 Nov 2026 20:13:36 GMT",
-      "categories": [
-        "AI",
-        "Productivity Software",
-        "AI Agents",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "OpenAI's latest model cracked a historical mystery, TechCrunch reports",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "description": "TechCrunch reports that OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, and frames the feat as a warning for the future.",
-      "pubDate": "Mon, 30 Nov 2026 20:09:28 GMT",
-      "categories": [
-        "AI",
-        "Historical Mystery",
+        "Responsible Disclosure",
         "AI Model",
-        "HYPE"
+        "Cryptography",
+        "EVENT"
       ]
     },
     {
-      "title": "Burnham calls for global action on AI to avoid 'significant harm' as advisers warn of losing human control.",
-      "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-      "description": "The Guardian reports Prime Minister Andy Burnham warning AI is reaching a tipping point that could create 'significant harm', calling for global action via the UK's G20 presidency, amid an AI-enabled cyber-attack on the UK welfare system and Anthropic delaying its next model for security checks.",
-      "pubDate": "Mon, 30 Nov 2026 19:44:56 GMT",
+      "title": "OpenAI's GPT-6.2 Astra cracks the UK AI Security Institute's hardest cyber-challenge in about five hours",
+      "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "description": "The Guardian reports that OpenAI's frontier model solved the most difficult cyber-challenge ever set by the UK's AI Security Institute in just over five hours, a problem human experts took five months to compile, using original and experimental hacking tactics.",
+      "pubDate": "Tue, 01 Dec 2026 18:07:21 GMT",
       "categories": [
         "AI",
-        "Cyber-attack",
+        "Agent",
+        "Cybersecurity",
+        "Frontier Model",
+        "Benchmarks",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "FT opinion: the AI 'intelligence explosion' must be contained",
+      "link": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+      "description": "The Financial Times argues that the prospect of recursive self-improvement in AI raises new concerns and that the 'intelligence explosion' must be contained.",
+      "pubDate": "Tue, 01 Dec 2026 18:04:16 GMT",
+      "categories": [
+        "AI",
+        "Recursive Self-Improvement",
         "AI Safety",
-        "Human Control",
-        "AI Governance",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "ZDNET reports AWS Quick brings agentic AI editing with its own cursor to documents, spreadsheets, and presentations.",
-      "link": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
-      "description": "ZDNET describes Amazon's AWS Quick as a Microsoft Office rival that lets AI edit alongside users with its own cursor, bringing Amazon's AI ambitions into documents, spreadsheets, and presentations.",
-      "pubDate": "Mon, 30 Nov 2026 19:43:38 GMT",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Productivity Software",
-        "Document Editing",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "AWS shows how to track FLOPs for EU AI Act compliance in LLM fine-tuning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-      "description": "The AWS Machine Learning Blog describes setting up FLOPs tracking during LLM fine-tuning on Amazon SageMaker AI using the open source Fine-Tuning FLOPs Meter toolkit, with a configuration flag to determine compliance status and generate audit-ready documentation.",
-      "pubDate": "Mon, 30 Nov 2026 18:55:54 GMT",
-      "categories": [
-        "AI",
-        "Audit Documentation",
-        "Fine-Tuning",
-        "Compliance",
-        "Compute Tracking",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "AI agents can cut out the middleman, but they still need one",
-      "link": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company describes people using personal AI agents to review bills, cancel unused subscriptions and demand refunds, citing a Dubai Future Foundation executive whose agent recovered almost $300, and argues agents still need a middleman, noting one provider's website was optimized for machines.",
-      "pubDate": "Mon, 30 Nov 2026 18:40:50 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Interaction design",
-        "AI Agents",
-        "Human-AI Interaction",
-        "Consumer Task Automation",
         "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "The Register: AWS picks DuckDB as its universal analytics SQL engine amid AI agent mishaps",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "description": "The Register reports that AWS has chosen DuckDB as its universal analytics SQL engine, framing the move in the context of problems with AI agents.",
+      "pubDate": "Tue, 01 Dec 2026 18:03:35 GMT",
+      "categories": [
+        "Data management",
+        "Analytic layer",
+        "Analytics",
+        "SQL Engine",
+        "Agent",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "NVIDIA and AWS announce Vera Rubin-powered EC2 P7 UltraServers generally available for agentic and physical AI",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "description": "NVIDIA's blog announces that Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers' access to accelerated computing for model training, inference and agentic AI.",
+      "pubDate": "Tue, 01 Dec 2026 18:00:22 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Model Training",
+        "Accelerated Computing",
+        "Cloud Computing",
+        "EVENT"
       ]
     }
   ]
