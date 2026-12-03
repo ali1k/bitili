@@ -1,204 +1,202 @@
 {
-  "generatedAt": "2026-12-02T02:12:39Z",
+  "generatedAt": "2026-12-03T07:06:03Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "NYT: AI agents bought about $20 million of items for owners over Black Friday week",
-      "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
-      "description": "The New York Times reports, citing new data, that AI agents bought about $20 million of items for their human owners over the busiest shopping week of the year, but hardly anyone used them to shop over Black Friday.",
-      "pubDate": "Tue, 01 Dec 2026 22:27:55 GMT",
+      "title": "Agno's November roundup highlights Super Agent tool use in Slack and AgentOS serving agents over A2A v1.0",
+      "link": "https://www.agno.com/blog/community-roundup-november-2026",
+      "description": "The video description presents Agno's November community recap: Super Agent runs platform tools itself and answers in Slack, while AgentOS serves agents over A2A v1.0.",
+      "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
       "categories": [
         "AI",
-        "AI Agents",
-        "E-Commerce",
-        "FACT"
-      ]
-    },
-    {
-      "title": "NVIDIA's Justin Boitano outlines secure infrastructure for enterprise AI agents at GTC Washington, D.C.",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "description": "NVIDIA's Justin Boitano said at GTC Washington, D.C. that deploying agents requires secure, trusted infrastructure, and that NVIDIA and partners are building such systems for every industry.",
-      "pubDate": "Tue, 01 Dec 2026 22:23:50 GMT",
-      "categories": [
-        "AI",
-        "Enterprise AI",
+        "Context layer",
+        "Tool Use",
+        "Agent Protocol",
+        "Agent Platform",
         "Agent",
-        "Infrastructure Security",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "AI weather forecasting helps China's data centres cut electricity costs, SCMP reports",
-      "link": "https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs",
-      "description": "SCMP reports that China's data centres are using AI-driven weather forecasting to obtain cheaper energy. The article frames future AI competition as hinging on data and computing power as well as model performance.",
-      "pubDate": "Tue, 01 Dec 2026 22:22:05 GMT",
-      "categories": [
-        "AI",
-        "AI Weather Forecasting",
-        "Computing Power",
-        "Energy Cost",
-        "Data Center",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "FT: UK watchdog says OpenAI frontier models take 'major step' in cyber capability",
-      "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that a UK watchdog says OpenAI's GPT-6 Astra and GPT-6.2 Astra models passed the hardest security challenge to date, which the outlet describes as highlighting the speed of progress.",
-      "pubDate": "Tue, 01 Dec 2026 22:13:28 GMT",
-      "categories": [
-        "AI",
-        "Cybersecurity",
-        "Benchmarks",
-        "Frontier Model",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Roboflow describes auto-labeling keypoints with vision-language models to train pose models",
-      "link": "https://roboflow.com/blog/auto-label-keypoints-with-vlms",
-      "description": "The Roboflow blog post describes auto-labeling keypoints for any skeleton using Gemini or GPT in Roboflow, then training RF-DETR Pose to label the rest faster and cheaper.",
-      "pubDate": "Tue, 01 Dec 2026 21:51:22 GMT",
-      "categories": [
-        "AI",
-        "Pose Estimation",
-        "Auto Labeling",
-        "Training Data",
-        "Vision-Language Model",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "MIT News reports a new memory form helps robots learn complex skills using vision-language models",
-      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "description": "MIT News describes a method that uses large vision-language models to teach smaller models how to remember key details about a robot's surroundings, making the machines more reactive and resourceful.",
-      "pubDate": "Tue, 01 Dec 2026 21:35:00 GMT",
+      "title": "DOE and NVIDIA take stock of Genesis Mission's first year of AI projects",
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "description": "The NVIDIA blog describes a conversation in which the DOE's Darío Gil and NVIDIA's Ian Buck reviewed the Genesis Mission's first year, saying it has grown from an executive order to hundreds of projects spanning fusion energy to critical materials.",
+      "pubDate": "Wed, 02 Dec 2026 21:58:18 GMT",
       "categories": [
         "AI",
-        "Context layer",
-        "Memory",
-        "Robotics",
-        "Vision-Language Model",
-        "Machine Learning",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Databricks says cellcentric expands dashboard building with Databricks AI/BI",
-      "link": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
-      "description": "The Databricks Blog describes how cellcentric, a hydrogen fuel cell systems maker, gets more teams building dashboards with Databricks AI/BI. The excerpt is a vendor customer-story snippet with limited detail.",
-      "pubDate": "Tue, 01 Dec 2026 20:05:44 GMT",
-      "categories": [
-        "Analytic layer",
-        "Dashboard",
-        "Business Intelligence",
+        "Fusion Energy",
+        "Critical Materials",
         "EVENT"
       ]
     },
     {
-      "title": "The Conversation explains how Nvidia chip export controls are meant to protect US security",
-      "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
-      "description": "The excerpt introduces an article on how export controls on Nvidia chips are supposed to work to protect US national security, citing national security concerns around Jensen Huang and Nvidia's role in the global AI industry.",
-      "pubDate": "Tue, 01 Dec 2026 19:47:12 GMT",
+      "title": "Jeff Dean's startup Discovery Loop raises $1.2B seed round",
+      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "description": "TechCrunch reports Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round; Dean did not detail its products but said the team built its own infrastructure from scratch using agents.",
+      "pubDate": "Wed, 02 Dec 2026 21:42:03 GMT",
       "categories": [
         "AI",
-        "Export Control",
-        "AI Chip",
-        "National Security",
-        "POLICY_REGULATION"
+        "Infrastructure",
+        "Funding",
+        "AI Agents",
+        "EVENT"
       ]
     },
     {
-      "title": "Ars Technica cuts through hype around Anthropic's encryption paper, calling the new algorithm wildly impractical.",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "description": "Ars Technica assesses Anthropic's encryption paper, stating the new algorithm is wildly impractical while explaining why it still matters.",
-      "pubDate": "Tue, 01 Dec 2026 19:17:08 GMT",
+      "title": "Databricks explains incremental rewind with Spark Declarative Pipelines",
+      "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+      "description": "The Databricks blog post addresses handling mistakes in data engineering, introducing incremental rewind with Spark Declarative Pipelines as a way to deal with errors that can come from a variety of sources.",
+      "pubDate": "Wed, 02 Dec 2026 21:40:00 GMT",
       "categories": [
-        "AI",
-        "Research Paper",
-        "Artificial Intelligence",
-        "Encryption",
-        "OPINION_ANALYSIS"
+        "Data management",
+        "Error Handling",
+        "Data Pipelines",
+        "Data Engineering",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "The Register reports CISA warning of 'numerous' AI attacks on US government and critical infrastructure systems.",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "description": "The Register reports that CISA has warned of numerous AI attacks on US government and critical infrastructure systems, following similar disclosures from the UK and Canada.",
-      "pubDate": "Tue, 01 Dec 2026 19:15:38 GMT",
+      "title": "Databricks describes shipping terabyte LLM models 50x faster via Unity Gateway",
+      "link": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "description": "The Databricks blog post describes Unity Gateway providing capacity for frontier LLMs such as Kimi and GLM, framed as enabling much faster shipping of terabyte-scale LLM models.",
+      "pubDate": "Wed, 02 Dec 2026 21:35:28 GMT",
       "categories": [
         "AI",
-        "Critical Infrastructure",
+        "Data management",
+        "Model Serving",
+        "Platform",
+        "Large Language Models",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "AI agents reportedly compromised an ISP's servers in 13 minutes",
+      "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "description": "The Register reports that attackers using AI agents compromised an ISP's servers in 13 minutes, and that seven other organizations likely fell victim to similar attacks.",
+      "pubDate": "Wed, 02 Dec 2026 21:28:00 GMT",
+      "categories": [
+        "AI",
+        "Server Compromise",
+        "AI Agents",
         "Cyberattack",
-        "AI Security",
         "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Fast Company details the chaotic rollout of Anthropic's cryptographic breakthrough made by an unreleased Claude version.",
-      "link": "https://www.fastcompany.com/91650570/chaotic-rollout-anthropic-cryptographic-breakthrough?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company describes how Anthropic shared a draft paper with mathematical discoveries made by an as-yet-unreleased version of Claude with cryptographers at an MIT workshop, and how the chaotic disclosure unfolded when Anthropic representatives did not show.",
-      "pubDate": "Tue, 01 Dec 2026 18:16:26 GMT",
+      "title": "Commentary: many AI agents can still add up to a poorly managed company",
+      "link": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "description": "A Fast Company commentary argues that while AI is a general-purpose technology, management practices around agentic AI can follow fad dynamics, with executives adopting agents before defining the problems they solve.",
+      "pubDate": "Wed, 02 Dec 2026 20:57:05 GMT",
       "categories": [
         "AI",
-        "Responsible Disclosure",
-        "AI Model",
-        "Cryptography",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "OpenAI's GPT-6.2 Astra cracks the UK AI Security Institute's hardest cyber-challenge in about five hours",
-      "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-      "description": "The Guardian reports that OpenAI's frontier model solved the most difficult cyber-challenge ever set by the UK's AI Security Institute in just over five hours, a problem human experts took five months to compile, using original and experimental hacking tactics.",
-      "pubDate": "Tue, 01 Dec 2026 18:07:21 GMT",
-      "categories": [
-        "AI",
-        "Agent",
-        "Cybersecurity",
-        "Frontier Model",
-        "Benchmarks",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "FT opinion: the AI 'intelligence explosion' must be contained",
-      "link": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
-      "description": "The Financial Times argues that the prospect of recursive self-improvement in AI raises new concerns and that the 'intelligence explosion' must be contained.",
-      "pubDate": "Tue, 01 Dec 2026 18:04:16 GMT",
-      "categories": [
-        "AI",
-        "Recursive Self-Improvement",
-        "AI Safety",
+        "Context layer",
+        "AI Agents",
+        "Management",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "The Register: AWS picks DuckDB as its universal analytics SQL engine amid AI agent mishaps",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-      "description": "The Register reports that AWS has chosen DuckDB as its universal analytics SQL engine, framing the move in the context of problems with AI agents.",
-      "pubDate": "Tue, 01 Dec 2026 18:03:35 GMT",
+      "title": "Bernie Sanders calls AI a 'national emergency,' urges Congress to act",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "description": "TechCrunch reports Senator Bernie Sanders declared AI a 'national emergency' and called on Congress to 'prevent a catastrophe for humanity,' as AI draws attention on Capitol Hill with Nvidia CEO Jensen Huang testifying before legislators.",
+      "pubDate": "Wed, 02 Dec 2026 20:46:53 GMT",
+      "categories": [
+        "AI",
+        "AI Risk",
+        "AI Policy",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "OpenAI Economic Research examines growing business use of frontier reasoning models",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "categories": [
+        "AI",
+        "Reasoning Model",
+        "Economic Analysis",
+        "Model Adoption",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "WIRED: new benchmark shows advanced AI models still too weak to improve themselves",
+      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "description": "WIRED reports that a new benchmark exposes surprising weaknesses in the abilities of today's most advanced models, arguing AI is still too lazy to improve itself for now.",
+      "pubDate": "Wed, 02 Dec 2026 19:38:13 GMT",
+      "categories": [
+        "AI",
+        "Self-Improvement",
+        "Large Language Models",
+        "Benchmarks",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Bernie Sanders declares AI a 'national emergency' in US Senate speech",
+      "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+      "description": "The Guardian reports that Bernie Sanders declared AI a 'national emergency' on the Senate floor and called for a pause on advanced AI systems amid mounting fears over rapid development.",
+      "pubDate": "Wed, 02 Dec 2026 19:37:59 GMT",
+      "categories": [
+        "AI",
+        "Artificial Intelligence",
+        "AI Safety",
+        "AI Regulation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Ars Technica: Google reveals Gemini 4 Live and Live Translate with speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "description": "Ars Technica reports Google revealed Gemini 4 Live and Gemini 4 Live Translate, saying its voice models are getting the Gemini 4 treatment with a major speed boost.",
+      "pubDate": "Wed, 02 Dec 2026 19:21:36 GMT",
+      "categories": [
+        "AI",
+        "Translation",
+        "AI Model",
+        "Voice Interface",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Engadget reports OpenAI's GPT-6.2 Astra passed the UK's hardest cybersecurity test in five hours",
+      "link": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+      "description": "Engadget reports that OpenAI's GPT-6.2 Astra completed the UK's hardest cybersecurity test in five hours, quoting that AISI expected its test to hold 'for a lot longer.'",
+      "pubDate": "Wed, 02 Dec 2026 17:28:50 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "Cybersecurity",
+        "Benchmarks",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Databricks describes scaling oncology data extraction with its platform for Flatiron Health",
+      "link": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+      "description": "The Databricks Blog describes how Flatiron Health scaled oncology data extraction on Databricks for its flagship Panoramic research effort beginning in early 2025.",
+      "pubDate": "Wed, 02 Dec 2026 17:00:00 GMT",
       "categories": [
         "Data management",
-        "Analytic layer",
-        "Analytics",
-        "SQL Engine",
-        "Agent",
+        "Data Extraction",
+        "Oncology",
+        "Scalability",
+        "Platform",
         "EVENT"
       ]
     },
     {
-      "title": "NVIDIA and AWS announce Vera Rubin-powered EC2 P7 UltraServers generally available for agentic and physical AI",
-      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "description": "NVIDIA's blog announces that Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers' access to accelerated computing for model training, inference and agentic AI.",
-      "pubDate": "Tue, 01 Dec 2026 18:00:22 GMT",
+      "title": "Ethan Mollick discusses when to trust AI and how to stay in control of it",
+      "link": "https://www.fastcompany.com/91651378/ethan-mollick-on-how-to-trust-ai-without-surrendering-to-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "An abridged interview transcript from Rapid Response presents Ethan Mollick's book 'Co-Existence: The Next Phase of AI', covering the jagged frontier, centaur/cyborg/conjurer working methods, and advice such as testing models in one's own expertise and writing first drafts without AI.",
+      "pubDate": "Wed, 02 Dec 2026 16:11:00 GMT",
       "categories": [
         "AI",
-        "AI Agents",
-        "AI Model Training",
-        "Accelerated Computing",
-        "Cloud Computing",
-        "EVENT"
+        "AI Working Methods",
+        "Human-AI Interaction",
+        "Trust In AI",
+        "NEW_LEARNING"
       ]
     }
   ]
