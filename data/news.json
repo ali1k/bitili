@@ -1,202 +1,200 @@
 {
-  "generatedAt": "2026-12-03T07:06:03Z",
+  "generatedAt": "2026-12-04T07:51:29Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Agno's November roundup highlights Super Agent tool use in Slack and AgentOS serving agents over A2A v1.0",
-      "link": "https://www.agno.com/blog/community-roundup-november-2026",
-      "description": "The video description presents Agno's November community recap: Super Agent runs platform tools itself and answers in Slack, while AgentOS serves agents over A2A v1.0.",
-      "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "title": "Nvidia CEO Jensen Huang testifies before the Senate on AI chip export controls and China questions.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "description": "CNBC's live coverage describes Jensen Huang's Senate testimony on AI chip export controls and China-related questions, along with Nvidia's stock reaction.",
+      "pubDate": "Thu, 03 Dec 2026 22:13:13 GMT",
       "categories": [
         "AI",
-        "Context layer",
-        "Tool Use",
-        "Agent Protocol",
-        "Agent Platform",
-        "Agent",
-        "NEW_TOOL"
+        "Export Control",
+        "AI Chip",
+        "POLICY_REGULATION"
       ]
     },
     {
-      "title": "DOE and NVIDIA take stock of Genesis Mission's first year of AI projects",
-      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "description": "The NVIDIA blog describes a conversation in which the DOE's Darío Gil and NVIDIA's Ian Buck reviewed the Genesis Mission's first year, saying it has grown from an executive order to hundreds of projects spanning fusion energy to critical materials.",
-      "pubDate": "Wed, 02 Dec 2026 21:58:18 GMT",
+      "title": "WIRED says Nvidia CEO Jensen Huang's story kept changing during his Senate testimony.",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "description": "WIRED reports that the Nvidia CEO spent three hours before US senators trying to convince them he is neither dishonest nor dangerously naive.",
+      "pubDate": "Thu, 03 Dec 2026 22:13:08 GMT",
       "categories": [
         "AI",
-        "Fusion Energy",
-        "Critical Materials",
         "EVENT"
       ]
     },
     {
-      "title": "Jeff Dean's startup Discovery Loop raises $1.2B seed round",
-      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "description": "TechCrunch reports Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round; Dean did not detail its products but said the team built its own infrastructure from scratch using agents.",
-      "pubDate": "Wed, 02 Dec 2026 21:42:03 GMT",
-      "categories": [
-        "AI",
-        "Infrastructure",
-        "Funding",
-        "AI Agents",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Databricks explains incremental rewind with Spark Declarative Pipelines",
-      "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-      "description": "The Databricks blog post addresses handling mistakes in data engineering, introducing incremental rewind with Spark Declarative Pipelines as a way to deal with errors that can come from a variety of sources.",
-      "pubDate": "Wed, 02 Dec 2026 21:40:00 GMT",
+      "title": "TechCrunch reports US banks shared Social Security numbers with Reddit and X via data-collecting code.",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "description": "TechCrunch reports that researchers found a bank's data-collecting code shared applicants' Social Security numbers and personal information with tech and advertising companies, and that the bank removed the code after the finding.",
+      "pubDate": "Thu, 03 Dec 2026 22:10:01 GMT",
       "categories": [
         "Data management",
-        "Error Handling",
-        "Data Pipelines",
-        "Data Engineering",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Databricks describes shipping terabyte LLM models 50x faster via Unity Gateway",
-      "link": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
-      "description": "The Databricks blog post describes Unity Gateway providing capacity for frontier LLMs such as Kimi and GLM, framed as enabling much faster shipping of terabyte-scale LLM models.",
-      "pubDate": "Wed, 02 Dec 2026 21:35:28 GMT",
-      "categories": [
-        "AI",
-        "Data management",
-        "Model Serving",
-        "Platform",
-        "Large Language Models",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "AI agents reportedly compromised an ISP's servers in 13 minutes",
-      "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-      "description": "The Register reports that attackers using AI agents compromised an ISP's servers in 13 minutes, and that seven other organizations likely fell victim to similar attacks.",
-      "pubDate": "Wed, 02 Dec 2026 21:28:00 GMT",
-      "categories": [
-        "AI",
-        "Server Compromise",
-        "AI Agents",
-        "Cyberattack",
+        "Security Incident",
+        "Data Privacy",
+        "Data Collection",
         "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Commentary: many AI agents can still add up to a poorly managed company",
-      "link": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "description": "A Fast Company commentary argues that while AI is a general-purpose technology, management practices around agentic AI can follow fad dynamics, with executives adopting agents before defining the problems they solve.",
-      "pubDate": "Wed, 02 Dec 2026 20:57:05 GMT",
+      "title": "CNBC distills six takeaways from Nvidia CEO Jensen Huang's Senate hearing.",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "description": "CNBC reports that Huang received harsh treatment from senators of both parties during his testimony, while Trump praised the Nvidia CEO on Truth Social and pushed back on Democrats.",
+      "pubDate": "Thu, 03 Dec 2026 22:08:09 GMT",
       "categories": [
         "AI",
-        "Context layer",
-        "AI Agents",
-        "Management",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Bernie Sanders calls AI a 'national emergency,' urges Congress to act",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "description": "TechCrunch reports Senator Bernie Sanders declared AI a 'national emergency' and called on Congress to 'prevent a catastrophe for humanity,' as AI draws attention on Capitol Hill with Nvidia CEO Jensen Huang testifying before legislators.",
-      "pubDate": "Wed, 02 Dec 2026 20:46:53 GMT",
-      "categories": [
-        "AI",
-        "AI Risk",
-        "AI Policy",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "OpenAI Economic Research examines growing business use of frontier reasoning models",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "categories": [
-        "AI",
-        "Reasoning Model",
-        "Economic Analysis",
-        "Model Adoption",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "WIRED: new benchmark shows advanced AI models still too weak to improve themselves",
-      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "description": "WIRED reports that a new benchmark exposes surprising weaknesses in the abilities of today's most advanced models, arguing AI is still too lazy to improve itself for now.",
-      "pubDate": "Wed, 02 Dec 2026 19:38:13 GMT",
-      "categories": [
-        "AI",
-        "Self-Improvement",
-        "Large Language Models",
-        "Benchmarks",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Bernie Sanders declares AI a 'national emergency' in US Senate speech",
-      "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-      "description": "The Guardian reports that Bernie Sanders declared AI a 'national emergency' on the Senate floor and called for a pause on advanced AI systems amid mounting fears over rapid development.",
-      "pubDate": "Wed, 02 Dec 2026 19:37:59 GMT",
-      "categories": [
-        "AI",
-        "Artificial Intelligence",
-        "AI Safety",
-        "AI Regulation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Ars Technica: Google reveals Gemini 4 Live and Live Translate with speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "description": "Ars Technica reports Google revealed Gemini 4 Live and Gemini 4 Live Translate, saying its voice models are getting the Gemini 4 treatment with a major speed boost.",
-      "pubDate": "Wed, 02 Dec 2026 19:21:36 GMT",
-      "categories": [
-        "AI",
-        "Translation",
-        "AI Model",
-        "Voice Interface",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Engadget reports OpenAI's GPT-6.2 Astra passed the UK's hardest cybersecurity test in five hours",
-      "link": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
-      "description": "Engadget reports that OpenAI's GPT-6.2 Astra completed the UK's hardest cybersecurity test in five hours, quoting that AISI expected its test to hold 'for a lot longer.'",
-      "pubDate": "Wed, 02 Dec 2026 17:28:50 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "Cybersecurity",
-        "Benchmarks",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Databricks describes scaling oncology data extraction with its platform for Flatiron Health",
-      "link": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
-      "description": "The Databricks Blog describes how Flatiron Health scaled oncology data extraction on Databricks for its flagship Panoramic research effort beginning in early 2025.",
-      "pubDate": "Wed, 02 Dec 2026 17:00:00 GMT",
-      "categories": [
-        "Data management",
-        "Data Extraction",
-        "Oncology",
-        "Scalability",
-        "Platform",
         "EVENT"
       ]
     },
     {
-      "title": "Ethan Mollick discusses when to trust AI and how to stay in control of it",
-      "link": "https://www.fastcompany.com/91651378/ethan-mollick-on-how-to-trust-ai-without-surrendering-to-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "An abridged interview transcript from Rapid Response presents Ethan Mollick's book 'Co-Existence: The Next Phase of AI', covering the jagged frontier, centaur/cyborg/conjurer working methods, and advice such as testing models in one's own expertise and writing first drafts without AI.",
-      "pubDate": "Wed, 02 Dec 2026 16:11:00 GMT",
+      "title": "MIT researchers explore whether AI can predict pregnancy complications from routine visit data.",
+      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "description": "MIT News reports that MIT researchers examined whether AI, using data routinely gathered during doctor's visits, can help predict pregnancy complications and adverse birth outcomes.",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
       "categories": [
         "AI",
-        "AI Working Methods",
-        "Human-AI Interaction",
-        "Trust In AI",
+        "Healthcare Data",
+        "Machine Learning",
+        "Prediction",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "The Register reports Block vetted tech fellows by giving them AI tokens instead of résumés and coding tests",
+      "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "description": "The Register reports, from an ex-Block VP's AWS re:Invent talk, that Block vetted tech fellows by giving them AI tokens to use freely, ditching résumés and conventional coding tests.",
+      "pubDate": "Thu, 03 Dec 2026 21:55:37 GMT",
+      "categories": [
+        "AI",
+        "Hiring",
+        "AI Agents",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Ars Technica reports Amazon tightens safety rules for chatbot-powered toys after inappropriate child interactions",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "description": "Ars Technica reports that Amazon is tightening safety rules for chatbot-powered toys, requiring pre-approval and content filtering, after AI toys reportedly taught children about knives and sex.",
+      "pubDate": "Thu, 03 Dec 2026 21:38:30 GMT",
+      "categories": [
+        "AI",
+        "Interaction design",
+        "Child Safety",
+        "Content Filtering",
+        "AI Chatbots",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Nvidia CEO grilled in Senate hearing over AI chip smuggling into China",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC reports that Nvidia's CEO faced intense questioning from US lawmakers over AI chips smuggled into China, an alleged affair with a suspected Chinese spy, and national security concerns.",
+      "pubDate": "Thu, 03 Dec 2026 21:35:35 GMT",
+      "categories": [
+        "AI",
+        "National Security",
+        "Export Smuggling",
+        "AI Chip",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "MIT profile explores Kalyan Veeramachaneni's decade of enterprise AI prediction research",
+      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "description": "MIT News profiles computer scientist Kalyan Veeramachaneni, describing over a decade of work on how AI can help enterprises predict outcomes while addressing broader problems.",
+      "pubDate": "Thu, 03 Dec 2026 21:35:00 GMT",
+      "categories": [
+        "AI",
+        "Machine Learning",
+        "Predictive Modeling",
+        "Enterprise AI",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "NYT links Nvidia spy scandal to the US-China AI arms race",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+      "description": "The New York Times reports that the Nvidia spy scandal has intensified debate over balancing national security, innovation and business opportunity as the US tries to protect its narrow AI lead over China.",
+      "pubDate": "Thu, 03 Dec 2026 21:25:26 GMT",
+      "categories": [
+        "AI",
+        "Innovation Policy",
+        "AI Arms Race",
+        "National Security",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Databricks proposes composable metrics for AI agents beyond traditional semantic models",
+      "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-for-ai-agents",
+      "description": "The Databricks blog post argues that traditional semantic models, which bring together tables, relationships and metrics, should be extended toward composable metrics suited to AI agents.",
+      "pubDate": "Thu, 03 Dec 2026 21:17:56 GMT",
+      "categories": [
+        "Analytic layer",
+        "Data management",
+        "AI",
+        "Composability",
+        "Metrics",
+        "AI Agents",
+        "Semantic Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "CPU collaboration releases sovereign server for European AI workloads",
+      "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+      "description": "The Register reports that a CPU collaboration has released a sovereign server for European AI, described as systems powered by French CPUs and Dutch AI accelerators.",
+      "pubDate": "Thu, 03 Dec 2026 20:27:32 GMT",
+      "categories": [
+        "AI",
+        "CPU",
+        "Sovereign Server",
+        "AI Accelerator",
+        "Digital Sovereignty",
+        "AI Workload",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "FT: OpenAI and Anthropic disclosures triggered a US encryption warning",
+      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that disclosures from OpenAI and Anthropic triggered a US encryption warning, with discoveries signalling that the technology would come under threat from AI sooner than anticipated.",
+      "pubDate": "Thu, 03 Dec 2026 20:07:32 GMT",
+      "categories": [
+        "AI",
+        "Policy Warning",
+        "AI Risk",
+        "Encryption",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Databricks describes building end-to-end ML workflows with Genie Code",
+      "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+      "description": "The Databricks blog post describes using Genie Code to build end-to-end machine learning workflows, noting that building a model is only one part of putting ML into production.",
+      "pubDate": "Thu, 03 Dec 2026 19:20:07 GMT",
+      "categories": [
+        "AI",
+        "Data management",
+        "Machine Learning",
+        "Workflow",
+        "MLOps",
         "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AI-written police reports show errors, raising questions about accuracy in criminal cases",
+      "link": "https://www.fastcompany.com/91650819/ai-police-reports-time-errors-research?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports that Axon's Draft One, used by hundreds of U.S. police departments, transcribes body-camera audio and drafts reports that officers edit and approve. An error caught during testing on a past case, where the tool claimed threats the woman denied on footage, highlights accuracy concerns since police reports often serve as the main account for resolving cases.",
+      "pubDate": "Thu, 03 Dec 2026 19:00:00 GMT",
+      "categories": [
+        "AI",
+        "Criminal Justice",
+        "AI Agents",
+        "Model Accuracy",
+        "Transcription",
+        "SECURITY_INCIDENT"
       ]
     }
   ]
