@@ -1,200 +1,201 @@
 {
-  "generatedAt": "2026-12-04T07:51:29Z",
+  "generatedAt": "2026-12-04T20:44:43Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Nvidia CEO Jensen Huang testifies before the Senate on AI chip export controls and China questions.",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "description": "CNBC's live coverage describes Jensen Huang's Senate testimony on AI chip export controls and China-related questions, along with Nvidia's stock reaction.",
-      "pubDate": "Thu, 03 Dec 2026 22:13:13 GMT",
+      "title": "ElevenLabs says MatrixCloud uses ElevenAgents for real-time AI agents in contact centers",
+      "link": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+      "description": "The ElevenLabs Blog reports that MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+      "pubDate": "Fri, 04 Dec 2026 12:00:00 GMT",
       "categories": [
         "AI",
-        "Export Control",
-        "AI Chip",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "WIRED says Nvidia CEO Jensen Huang's story kept changing during his Senate testimony.",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "description": "WIRED reports that the Nvidia CEO spent three hours before US senators trying to convince them he is neither dishonest nor dangerously naive.",
-      "pubDate": "Thu, 03 Dec 2026 22:13:08 GMT",
-      "categories": [
-        "AI",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "TechCrunch reports US banks shared Social Security numbers with Reddit and X via data-collecting code.",
-      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "description": "TechCrunch reports that researchers found a bank's data-collecting code shared applicants' Social Security numbers and personal information with tech and advertising companies, and that the bank removed the code after the finding.",
-      "pubDate": "Thu, 03 Dec 2026 22:10:01 GMT",
-      "categories": [
-        "Data management",
-        "Security Incident",
-        "Data Privacy",
-        "Data Collection",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "CNBC distills six takeaways from Nvidia CEO Jensen Huang's Senate hearing.",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "description": "CNBC reports that Huang received harsh treatment from senators of both parties during his testimony, while Trump praised the Nvidia CEO on Truth Social and pushed back on Democrats.",
-      "pubDate": "Thu, 03 Dec 2026 22:08:09 GMT",
-      "categories": [
-        "AI",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "MIT researchers explore whether AI can predict pregnancy complications from routine visit data.",
-      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "description": "MIT News reports that MIT researchers examined whether AI, using data routinely gathered during doctor's visits, can help predict pregnancy complications and adverse birth outcomes.",
-      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
-      "categories": [
-        "AI",
-        "Healthcare Data",
-        "Machine Learning",
-        "Prediction",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "The Register reports Block vetted tech fellows by giving them AI tokens instead of résumés and coding tests",
-      "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
-      "description": "The Register reports, from an ex-Block VP's AWS re:Invent talk, that Block vetted tech fellows by giving them AI tokens to use freely, ditching résumés and conventional coding tests.",
-      "pubDate": "Thu, 03 Dec 2026 21:55:37 GMT",
-      "categories": [
-        "AI",
-        "Hiring",
+        "Contact Center",
         "AI Agents",
         "EVENT"
       ]
     },
     {
-      "title": "Ars Technica reports Amazon tightens safety rules for chatbot-powered toys after inappropriate child interactions",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "description": "Ars Technica reports that Amazon is tightening safety rules for chatbot-powered toys, requiring pre-approval and content filtering, after AI toys reportedly taught children about knives and sex.",
-      "pubDate": "Thu, 03 Dec 2026 21:38:30 GMT",
+      "title": "FT reports Wall Street set to open lower as new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that Wall Street is set to open lower after new AI fears spooked investors, with Asian markets going into reverse and OpenAI investor SoftBank among the biggest fallers.",
+      "pubDate": "Fri, 04 Dec 2026 10:48:47 GMT",
       "categories": [
         "AI",
-        "Interaction design",
-        "Child Safety",
-        "Content Filtering",
-        "AI Chatbots",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Nvidia CEO grilled in Senate hearing over AI chip smuggling into China",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC reports that Nvidia's CEO faced intense questioning from US lawmakers over AI chips smuggled into China, an alleged affair with a suspected Chinese spy, and national security concerns.",
-      "pubDate": "Thu, 03 Dec 2026 21:35:35 GMT",
-      "categories": [
-        "AI",
-        "National Security",
-        "Export Smuggling",
-        "AI Chip",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "MIT profile explores Kalyan Veeramachaneni's decade of enterprise AI prediction research",
-      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "description": "MIT News profiles computer scientist Kalyan Veeramachaneni, describing over a decade of work on how AI can help enterprises predict outcomes while addressing broader problems.",
-      "pubDate": "Thu, 03 Dec 2026 21:35:00 GMT",
-      "categories": [
-        "AI",
-        "Machine Learning",
-        "Predictive Modeling",
-        "Enterprise AI",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "NYT links Nvidia spy scandal to the US-China AI arms race",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "description": "The New York Times reports that the Nvidia spy scandal has intensified debate over balancing national security, innovation and business opportunity as the US tries to protect its narrow AI lead over China.",
-      "pubDate": "Thu, 03 Dec 2026 21:25:26 GMT",
-      "categories": [
-        "AI",
-        "Innovation Policy",
-        "AI Arms Race",
-        "National Security",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Databricks proposes composable metrics for AI agents beyond traditional semantic models",
-      "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-for-ai-agents",
-      "description": "The Databricks blog post argues that traditional semantic models, which bring together tables, relationships and metrics, should be extended toward composable metrics suited to AI agents.",
-      "pubDate": "Thu, 03 Dec 2026 21:17:56 GMT",
-      "categories": [
-        "Analytic layer",
-        "Data management",
-        "AI",
-        "Composability",
-        "Metrics",
-        "AI Agents",
-        "Semantic Models",
+        "AI Investment",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "CPU collaboration releases sovereign server for European AI workloads",
-      "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
-      "description": "The Register reports that a CPU collaboration has released a sovereign server for European AI, described as systems powered by French CPUs and Dutch AI accelerators.",
-      "pubDate": "Thu, 03 Dec 2026 20:27:32 GMT",
+      "title": "CNBC cites WSJ report that OpenAI is falling behind fourth-quarter revenue targets",
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "description": "CNBC reports, citing the Wall Street Journal, that OpenAI is falling behind internal revenue targets for its fourth quarter, which could weigh on a potential 2027 IPO. Neocloud and chip stocks plunged on the report.",
+      "pubDate": "Fri, 04 Dec 2026 10:35:14 GMT",
       "categories": [
         "AI",
-        "CPU",
-        "Sovereign Server",
-        "AI Accelerator",
-        "Digital Sovereignty",
-        "AI Workload",
+        "Initial Public Offering",
+        "Revenue",
+        "FACT"
+      ]
+    },
+    {
+      "title": "WIRED describes HumanLean, a system for fact-checking AI-generated math solutions",
+      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "description": "WIRED reports that researchers created a system dubbed HumanLean that can fact-check AI math solutions and make them easily digestible for humans, addressing problems in AI-generated mathematics.",
+      "pubDate": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "categories": [
+        "AI",
+        "Interaction design",
+        "AI Agents",
+        "Fact-checking",
+        "Mathematics",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "MIT Technology Review examines how Anthropic's AI push is reshaping the drug industry.",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "description": "MIT Technology Review argues Anthropic, described as a frontier AI lab that went public in history's largest stock offering, is making a play to take over the drug industry from the inside, likening it to the 'I am the captain now' line from Captain Phillips.",
+      "pubDate": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "categories": [
+        "AI",
+        "Pharmaceutical Industry",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Guardian: OpenAI revenue-target fears prompt tech stock sell-off",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "description": "The Guardian reports OpenAI is missing internal revenue targets, lagging Q4 goals partly due to a lacklustre GPT-6.2 debut per the Wall Street Journal, pressuring the firm before a potential flotation and prompting a tech sell-off.",
+      "pubDate": "Fri, 04 Dec 2026 09:02:39 GMT",
+      "categories": [
+        "AI",
+        "Stock Sell-Off",
+        "Initial Public Offering",
+        "Revenue Target",
         "EVENT"
       ]
     },
     {
-      "title": "FT: OpenAI and Anthropic disclosures triggered a US encryption warning",
-      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that disclosures from OpenAI and Anthropic triggered a US encryption warning, with discoveries signalling that the technology would come under threat from AI sooner than anticipated.",
-      "pubDate": "Thu, 03 Dec 2026 20:07:32 GMT",
+      "title": "LinkedIn post highlights AutoOntologyBench preprint on whether AI-generated ontologies help AI agents",
+      "link": "https://www.linkedin.com/posts/dhuzard_autoontologybench-a-task-grounded-benchmark-activity-7534542164349882368-TLB5",
+      "description": "The LinkedIn post by Damien Huzard points to a new preprint called AutoOntologyBench, described as a task-grounded benchmark evaluating whether AI-generated ontologies actually make AI agents more capable, across 19,947 items.",
+      "pubDate": "Fri, 04 Dec 2026 09:00:37 GMT",
       "categories": [
+        "Ontologies",
         "AI",
-        "Policy Warning",
-        "AI Risk",
-        "Encryption",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Databricks describes building end-to-end ML workflows with Genie Code",
-      "link": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
-      "description": "The Databricks blog post describes using Genie Code to build end-to-end machine learning workflows, noting that building a model is only one part of putting ML into production.",
-      "pubDate": "Thu, 03 Dec 2026 19:20:07 GMT",
-      "categories": [
-        "AI",
-        "Data management",
-        "Machine Learning",
-        "Workflow",
-        "MLOps",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "AI-written police reports show errors, raising questions about accuracy in criminal cases",
-      "link": "https://www.fastcompany.com/91650819/ai-police-reports-time-errors-research?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company reports that Axon's Draft One, used by hundreds of U.S. police departments, transcribes body-camera audio and drafts reports that officers edit and approve. An error caught during testing on a past case, where the tool claimed threats the woman denied on footage, highlights accuracy concerns since police reports often serve as the main account for resolving cases.",
-      "pubDate": "Thu, 03 Dec 2026 19:00:00 GMT",
-      "categories": [
-        "AI",
-        "Criminal Justice",
         "AI Agents",
-        "Model Accuracy",
-        "Transcription",
-        "SECURITY_INCIDENT"
+        "Benchmarks",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Kai Waehner's LinkedIn post discusses a data platform combining semantic layer and agent runtime",
+      "link": "https://www.linkedin.com/posts/kaiwaehner_oceanlake-database-oceanbase-activity-7534500496649306113-ksAi",
+      "description": "The LinkedIn post by Kai Waehner references a platform described as having a semantic layer and an agent runtime on top, and raises the question of whether rows, analytics and vectors are handled in an AI data platform.",
+      "pubDate": "Fri, 04 Dec 2026 06:15:02 GMT",
+      "categories": [
+        "Data management",
+        "Analytic layer",
+        "Vector Data",
+        "AI Agents",
+        "Semantic Layer",
+        "Data Platform",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post compares two OntoRank approaches and frames ontologies as stable enterprise protocols",
+      "link": "https://www.linkedin.com/posts/katsi_tale-of-two-ontoranks-activity-7534499525265252352-DVUi",
+      "description": "Katariina Kari's LinkedIn post, titled 'Tale of Two OntoRanks', describes a well-done ontology as like a protocol describing part of the enterprise world that does not change over time.",
+      "pubDate": "Fri, 04 Dec 2026 06:11:11 GMT",
+      "categories": [
+        "Ontologies",
+        "Enterprise Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "SkillTide evolves an enterprise ML platform agent's skills from production feedback",
+      "link": "https://arxiv.org/abs/2612.04441",
+      "description": "The paper describes SkillTide, which manages Tencent's LLM agent for automating ML platform workflows by evolving its reusable skills from production feedback. It uses evidence-based case construction from multi-turn sessions and governed skill evolution to handle unlabeled feedback and unscoped skill edits.",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "Production Feedback",
+        "Machine Learning Platform",
+        "Skill Evolution",
+        "AI Agents",
+        "Large Language Models",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "ORGWorld benchmarks AI agents as coworkers in simulated company environments",
+      "link": "https://arxiv.org/abs/2612.04464",
+      "description": "The paper introduces ORGWorld, a benchmark of 56 simulated company environments, each a nine-hour workday with nine business systems, a company handbook, and 15 simulated colleagues. It tests whether agents can fulfill organizational responsibilities, reprioritize work, and coordinate with colleagues.",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "Agent Coordination",
+        "Simulated Environment",
+        "Benchmarks",
+        "AI Agents",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Paper argues universal AI alignment is impossible and trade-offs are unavoidable",
+      "link": "https://arxiv.org/abs/2612.04420",
+      "description": "The authors propose viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process rather than a fixed target. They argue impossibility results from social choice and repeated-training models show no alignment process can satisfy all desirable properties simultaneously.",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "AI Alignment",
+        "Multi-Stakeholder Process",
+        "Impossibility Result",
+        "Social Choice",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "TagOut restricts agent tools at runtime without over-refusal or false promises",
+      "link": "https://arxiv.org/abs/2612.04470",
+      "description": "The paper introduces TagOut, a training-free defense that enforces an allowed-tool list at runtime by dropping restricted tool definitions and adding a redirect notice. Across three agent domains it reports zero restricted calls, no false promises, and lower false refusals than prompt bans.",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "Tool Use",
+        "Over-Refusal",
+        "Runtime Defense",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Study measures knowledge compression and reuse in AI and human mathematics",
+      "link": "https://arxiv.org/abs/2612.04372",
+      "description": "The paper defines three dimensions of knowledge compression (conceptual, technical, deductive) for Mathlib, the main Lean proof assistant library, and introduces a compression debt measure. It compares 192 main theorems written by OpenAI's AI agents with human contributions.",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "AI",
+        "Reuse",
+        "Proof Assistant",
+        "Knowledge Compression",
+        "AI Agents",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Hugging Face blog post titled 'Welcome Qwen 4: Cutting-edge intelligence on-device'",
+      "link": "https://huggingface.co/blog/qwen4",
+      "description": "The Hugging Face blog published a post titled 'Welcome Qwen 4: Cutting-edge intelligence on-device'; the excerpt contains no further content, so the post's claims cannot be verified from the available text.",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "NEW_TOOL"
       ]
     }
   ]
