@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-05T07:38:26Z",
+  "generatedAt": "2026-12-05T20:24:43Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Anthropic investor Jaan Tallinn warns of extinction risk if AI is not kept under human control",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC reports that billionaire Jaan Tallinn, an Anthropic investor, told the outlet that if governments do not act on artificial intelligence he expects human extinction within the next few years.",
+      "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
+      "categories": [
+        "AI",
+        "Existential Risk",
+        "Artificial Intelligence",
+        "Government Regulation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Anthropic investor Jaan Tallinn warns governments unprepared for AI's impact",
+      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "description": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and must take steps to regulate it, warning of an 'human extinction' threat.",
+      "pubDate": "Sat, 05 Dec 2026 09:14:54 GMT",
+      "categories": [
+        "AI",
+        "AI Risk",
+        "Government Preparedness",
+        "AI Regulation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "NYT reports the U.S.-China AI race is leaving much of the world nervous and divided into camps.",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "description": "The New York Times reports that much of the world has been left on the outside as the U.S. and China remake the economic order through their AI race, dividing countries into camps.",
+      "pubDate": "Sat, 05 Dec 2026 05:01:08 GMT",
+      "categories": [
+        "AI",
+        "AI Arms Race",
+        "Economic Order",
+        "Geopolitics",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Datasette Lite runs Datasette entirely in the browser via WebAssembly",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "description": "Simon Willison's Datasette Advent Day 4 post describes Datasette Lite at lite.datasette.io, which runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide, with a video intro and example data from the 2019 Squirrel Census.",
+      "pubDate": "Fri, 04 Dec 2026 23:34:10 GMT",
+      "categories": [
+        "Data management",
+        "WebAssembly",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "FT reports reviews find Anthropic and OpenAI systems vulnerable to Chinese state hackers.",
       "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
@@ -24,6 +74,19 @@
         "Semiconductor",
         "AI Competition",
         "EVENT"
+      ]
+    },
+    {
+      "title": "Poster says an agent swarm rebuilt the Golden Temple as a 3D digital twin from public YouTube videos",
+      "link": "https://www.linkedin.com/posts/bilawalsidhu_used-an-agent-swarm-to-rebuild-the-golden-activity-7534728583106154496-iVlY",
+      "description": "The uploader describes using an agent swarm to reconstruct the Golden Temple as a living 3D digital twin built from public YouTube videos, per the LinkedIn snippet.",
+      "pubDate": "Fri, 04 Dec 2026 21:21:22 GMT",
+      "categories": [
+        "AI",
+        "3D Reconstruction",
+        "Digital Twins",
+        "Agent Swarm",
+        "HYPE"
       ]
     },
     {
@@ -94,6 +157,21 @@
       ]
     },
     {
+      "title": "Post argues semantic and context layers rise together but stresses basic data recording first",
+      "link": "https://www.linkedin.com/posts/haris-spahic_in-other-words-you-need-a-context-brain-activity-7534693697242812416-OxQd",
+      "description": "Haris Spahić's post notes rising searches for 'context layer' and 'semantic layer' and argues companies should first centralize transcripts, document processes, and consistently record activity data before treating semantic layers as complex, per the snippet.",
+      "pubDate": "Fri, 04 Dec 2026 19:02:45 GMT",
+      "categories": [
+        "Data management",
+        "Analytic layer",
+        "Context layer",
+        "Semantic Layer",
+        "Transcript",
+        "Data Recording",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "Meta details Long Memory Search Modeling for ads recommendations using extended history",
       "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
       "description": "Meta's engineering blog describes Long Memory Search Modeling, an ML approach that leverages longer user engagement history for ads recommendations by adapting RAG techniques from LLMs and treating engagement history as an indexed set.",
@@ -120,90 +198,6 @@
         "Coding Agents",
         "Sandboxing",
         "EVENT"
-      ]
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC reports that tech leaders agreed to the Dumfries House Principles, ten rules for AI development focused on responsibility and human-centred AI after a meeting with the King.",
-      "pubDate": "Fri, 04 Dec 2026 18:26:00 GMT",
-      "categories": [
-        "AI",
-        "Responsible AI",
-        "Human-Centered AI",
-        "AI Policy",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Databricks explains reading Unity Catalog Iceberg tables on GCP",
-      "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-      "description": "The Databricks Blog explains how to read Unity Catalog managed Iceberg tables on GCP, noting they are standard Apache Iceberg metadata and Parquet.",
-      "pubDate": "Fri, 04 Dec 2026 18:10:00 GMT",
-      "categories": [
-        "Data management",
-        "Metadata",
-        "Table Format",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "The Register covers an LLM described as reading mental imagery from brain recordings",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-      "description": "The Register reports on an LLM-based brain-reading model that, per the outlet, reconstructs mental imagery with a stated 36% accuracy from individual 10-second recordings.",
-      "pubDate": "Fri, 04 Dec 2026 18:03:45 GMT",
-      "categories": [
-        "AI",
-        "Large Language Models",
-        "Brain Recording",
-        "Mental Imagery",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Databricks describes partner use of Lakebase Postgres branching on Azure",
-      "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-      "description": "The Databricks Blog describes how partners use Lakebase Postgres branching on Azure Databricks, presenting branching as a safe way to build and debug AI agents on real customer data.",
-      "pubDate": "Fri, 04 Dec 2026 18:00:00 GMT",
-      "categories": [
-        "Data management",
-        "AI",
-        "AI Agents",
-        "Database",
-        "Platform",
-        "Branching",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Guardian reports scramble to add more AI policies to Burnham's 10-year plan",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-      "description": "The Guardian reports officials are scrambling to add more AI policy to Andy Burnham's 10-year plan after the prime minister warned of an AI safety tipping point and King Charles urged urgency at a palace event with tech leaders.",
-      "pubDate": "Fri, 04 Dec 2026 17:12:59 GMT",
-      "categories": [
-        "AI",
-        "AI Safety",
-        "AI Policy",
-        "Government",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Databricks promotes Genie Ontology, which learns business definitions from existing team work and dashboards.",
-      "link": "https://www.linkedin.com/posts/databricks_finding-information-is-one-thing-knowing-activity-7534652891853131777-OCh2",
-      "description": "The LinkedIn post describes Databricks' Genie Ontology as learning how a business works from dashboards, queries, notebooks, and team work, with Genie Search bringing knowledge from connected enterprise apps; commenters discuss inspecting what Genie learns, certifying trusted definitions in Unity Catalog, and agents failing when documents disagree.",
-      "pubDate": "Fri, 04 Dec 2026 16:20:36 GMT",
-      "categories": [
-        "Ontologies",
-        "Data management",
-        "Context layer",
-        "Knowledge graphs",
-        "Analytic layer",
-        "AI",
-        "Knowledge Graph",
-        "Enterprise Search",
-        "AI Agents",
-        "NEW_TOOL"
       ]
     }
   ]
