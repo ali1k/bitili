@@ -1,200 +1,208 @@
 {
-  "generatedAt": "2026-12-04T20:44:43Z",
+  "generatedAt": "2026-12-05T07:38:26Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "ElevenLabs says MatrixCloud uses ElevenAgents for real-time AI agents in contact centers",
-      "link": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
-      "description": "The ElevenLabs Blog reports that MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
-      "pubDate": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "title": "FT reports reviews find Anthropic and OpenAI systems vulnerable to Chinese state hackers.",
+      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that reviews found the AI labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research.",
+      "pubDate": "Fri, 04 Dec 2026 21:53:10 GMT",
       "categories": [
         "AI",
-        "Contact Center",
-        "AI Agents",
+        "AI Model",
+        "Cyber Security",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "SCMP reports Trump touts US lead in AI race with China as TSMC pledges another US$100 billion.",
+      "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "description": "The South China Morning Post reports TSMC announced an additional US$100 billion investment in the US as Washington seeks to onshore chipmaking, with Trump saying whoever wins the superintelligence wins and claiming a good lead.",
+      "pubDate": "Fri, 04 Dec 2026 21:52:05 GMT",
+      "categories": [
+        "AI",
+        "Semiconductor",
+        "AI Competition",
         "EVENT"
       ]
     },
     {
-      "title": "FT reports Wall Street set to open lower as new AI fears spook investors",
-      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that Wall Street is set to open lower after new AI fears spooked investors, with Asian markets going into reverse and OpenAI investor SoftBank among the biggest fallers.",
-      "pubDate": "Fri, 04 Dec 2026 10:48:47 GMT",
+      "title": "Databricks blog details fair and adaptive admission control for multi-tenant systems.",
+      "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+      "description": "The Databricks blog introduces fair and adaptive admission control for multi-tenant systems, describing its operation of a large-scale, shared platform serving hundreds of organizations.",
+      "pubDate": "Fri, 04 Dec 2026 21:20:00 GMT",
       "categories": [
-        "AI",
-        "AI Investment",
-        "OPINION_ANALYSIS"
+        "Data management",
+        "FAIRness",
+        "Shared Platform",
+        "Admission Control",
+        "Multi-Tenant Systems",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "CNBC cites WSJ report that OpenAI is falling behind fourth-quarter revenue targets",
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "description": "CNBC reports, citing the Wall Street Journal, that OpenAI is falling behind internal revenue targets for its fourth quarter, which could weigh on a potential 2027 IPO. Neocloud and chip stocks plunged on the report.",
-      "pubDate": "Fri, 04 Dec 2026 10:35:14 GMT",
+      "title": "Trump visits TSMC's Arizona complex amid global AI chip contest",
+      "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "description": "The New York Times reports that President Trump visited TSMC's Arizona manufacturing complex; the outlet frames the visit within a global contest over advanced AI chips.",
+      "pubDate": "Fri, 04 Dec 2026 21:06:06 GMT",
       "categories": [
         "AI",
-        "Initial Public Offering",
-        "Revenue",
+        "Manufacturing",
+        "AI Chip",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Apollo Research exec says OpenAI is restricting its independent evaluators",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "description": "TechCrunch reports, per an Apollo Research executive, that OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints about restrictions.",
+      "pubDate": "Fri, 04 Dec 2026 21:02:42 GMT",
+      "categories": [
+        "AI",
+        "AI Safety",
+        "Independent Evaluator",
+        "AI Evaluation",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Researchers probe how fickle AI is with its changing answers",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "description": "The Register reports on research attempting to pin down how inconsistent AI model answers are, with an embedding benchmark suggesting that self-hosting alone is no guarantee of reproducibility.",
+      "pubDate": "Fri, 04 Dec 2026 20:46:21 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "Embedding",
+        "Reproducibility",
+        "Benchmarks",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Seagate study: 83% of businesses delete data to cut costs, and most regret it",
+      "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+      "description": "ZDNET covers Seagate's report saying companies delete data to save money only to discover they need it later, with AI changing the data retention equation.",
+      "pubDate": "Fri, 04 Dec 2026 19:41:01 GMT",
+      "categories": [
+        "Data management",
+        "Data Deletion",
+        "Artificial Intelligence",
+        "Data Retention",
+        "Storage Cost",
         "FACT"
       ]
     },
     {
-      "title": "WIRED describes HumanLean, a system for fact-checking AI-generated math solutions",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "description": "WIRED reports that researchers created a system dubbed HumanLean that can fact-check AI math solutions and make them easily digestible for humans, addressing problems in AI-generated mathematics.",
-      "pubDate": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "title": "Meta details Long Memory Search Modeling for ads recommendations using extended history",
+      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "description": "Meta's engineering blog describes Long Memory Search Modeling, an ML approach that leverages longer user engagement history for ads recommendations by adapting RAG techniques from LLMs and treating engagement history as an indexed set.",
+      "pubDate": "Fri, 04 Dec 2026 18:56:54 GMT",
       "categories": [
         "AI",
-        "Interaction design",
-        "AI Agents",
-        "Fact-checking",
-        "Mathematics",
-        "NEW_TOOL"
+        "Context layer",
+        "Large Language Models",
+        "User Engagement History",
+        "Retrieval-Augmented Generation",
+        "Recommendation",
+        "Machine Learning",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "MIT Technology Review examines how Anthropic's AI push is reshaping the drug industry.",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "description": "MIT Technology Review argues Anthropic, described as a frontier AI lab that went public in history's largest stock offering, is making a play to take over the drug industry from the inside, likening it to the 'I am the captain now' line from Captain Phillips.",
-      "pubDate": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "title": "Simon Willison sends November sponsors-only newsletter on LLM topics",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "description": "Simon Willison announces his November sponsors-only newsletter, listing topics such as LLM inflection points, coding agents, external sandboxing, and November model releases.",
+      "pubDate": "Fri, 04 Dec 2026 18:48:52 GMT",
       "categories": [
         "AI",
-        "Pharmaceutical Industry",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Guardian: OpenAI revenue-target fears prompt tech stock sell-off",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "description": "The Guardian reports OpenAI is missing internal revenue targets, lagging Q4 goals partly due to a lacklustre GPT-6.2 debut per the Wall Street Journal, pressuring the firm before a potential flotation and prompting a tech sell-off.",
-      "pubDate": "Fri, 04 Dec 2026 09:02:39 GMT",
-      "categories": [
-        "AI",
-        "Stock Sell-Off",
-        "Initial Public Offering",
-        "Revenue Target",
+        "Large Language Models",
+        "Coding Agents",
+        "Sandboxing",
         "EVENT"
       ]
     },
     {
-      "title": "LinkedIn post highlights AutoOntologyBench preprint on whether AI-generated ontologies help AI agents",
-      "link": "https://www.linkedin.com/posts/dhuzard_autoontologybench-a-task-grounded-benchmark-activity-7534542164349882368-TLB5",
-      "description": "The LinkedIn post by Damien Huzard points to a new preprint called AutoOntologyBench, described as a task-grounded benchmark evaluating whether AI-generated ontologies actually make AI agents more capable, across 19,947 items.",
-      "pubDate": "Fri, 04 Dec 2026 09:00:37 GMT",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC reports that tech leaders agreed to the Dumfries House Principles, ten rules for AI development focused on responsibility and human-centred AI after a meeting with the King.",
+      "pubDate": "Fri, 04 Dec 2026 18:26:00 GMT",
       "categories": [
-        "Ontologies",
         "AI",
-        "AI Agents",
-        "Benchmarks",
-        "SCIENTIFIC_DISCOVERY"
+        "Responsible AI",
+        "Human-Centered AI",
+        "AI Policy",
+        "POLICY_REGULATION"
       ]
     },
     {
-      "title": "Kai Waehner's LinkedIn post discusses a data platform combining semantic layer and agent runtime",
-      "link": "https://www.linkedin.com/posts/kaiwaehner_oceanlake-database-oceanbase-activity-7534500496649306113-ksAi",
-      "description": "The LinkedIn post by Kai Waehner references a platform described as having a semantic layer and an agent runtime on top, and raises the question of whether rows, analytics and vectors are handled in an AI data platform.",
-      "pubDate": "Fri, 04 Dec 2026 06:15:02 GMT",
+      "title": "Databricks explains reading Unity Catalog Iceberg tables on GCP",
+      "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+      "description": "The Databricks Blog explains how to read Unity Catalog managed Iceberg tables on GCP, noting they are standard Apache Iceberg metadata and Parquet.",
+      "pubDate": "Fri, 04 Dec 2026 18:10:00 GMT",
       "categories": [
         "Data management",
-        "Analytic layer",
-        "Vector Data",
-        "AI Agents",
-        "Semantic Layer",
-        "Data Platform",
-        "OPINION_ANALYSIS"
+        "Metadata",
+        "Table Format",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "LinkedIn post compares two OntoRank approaches and frames ontologies as stable enterprise protocols",
-      "link": "https://www.linkedin.com/posts/katsi_tale-of-two-ontoranks-activity-7534499525265252352-DVUi",
-      "description": "Katariina Kari's LinkedIn post, titled 'Tale of Two OntoRanks', describes a well-done ontology as like a protocol describing part of the enterprise world that does not change over time.",
-      "pubDate": "Fri, 04 Dec 2026 06:11:11 GMT",
+      "title": "The Register covers an LLM described as reading mental imagery from brain recordings",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+      "description": "The Register reports on an LLM-based brain-reading model that, per the outlet, reconstructs mental imagery with a stated 36% accuracy from individual 10-second recordings.",
+      "pubDate": "Fri, 04 Dec 2026 18:03:45 GMT",
+      "categories": [
+        "AI",
+        "Large Language Models",
+        "Brain Recording",
+        "Mental Imagery",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Databricks describes partner use of Lakebase Postgres branching on Azure",
+      "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+      "description": "The Databricks Blog describes how partners use Lakebase Postgres branching on Azure Databricks, presenting branching as a safe way to build and debug AI agents on real customer data.",
+      "pubDate": "Fri, 04 Dec 2026 18:00:00 GMT",
+      "categories": [
+        "Data management",
+        "AI",
+        "AI Agents",
+        "Database",
+        "Platform",
+        "Branching",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Guardian reports scramble to add more AI policies to Burnham's 10-year plan",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "description": "The Guardian reports officials are scrambling to add more AI policy to Andy Burnham's 10-year plan after the prime minister warned of an AI safety tipping point and King Charles urged urgency at a palace event with tech leaders.",
+      "pubDate": "Fri, 04 Dec 2026 17:12:59 GMT",
+      "categories": [
+        "AI",
+        "AI Safety",
+        "AI Policy",
+        "Government",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Databricks promotes Genie Ontology, which learns business definitions from existing team work and dashboards.",
+      "link": "https://www.linkedin.com/posts/databricks_finding-information-is-one-thing-knowing-activity-7534652891853131777-OCh2",
+      "description": "The LinkedIn post describes Databricks' Genie Ontology as learning how a business works from dashboards, queries, notebooks, and team work, with Genie Search bringing knowledge from connected enterprise apps; commenters discuss inspecting what Genie learns, certifying trusted definitions in Unity Catalog, and agents failing when documents disagree.",
+      "pubDate": "Fri, 04 Dec 2026 16:20:36 GMT",
       "categories": [
         "Ontologies",
-        "Enterprise Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "SkillTide evolves an enterprise ML platform agent's skills from production feedback",
-      "link": "https://arxiv.org/abs/2612.04441",
-      "description": "The paper describes SkillTide, which manages Tencent's LLM agent for automating ML platform workflows by evolving its reusable skills from production feedback. It uses evidence-based case construction from multi-turn sessions and governed skill evolution to handle unlabeled feedback and unscoped skill edits.",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "AI",
-        "Production Feedback",
-        "Machine Learning Platform",
-        "Skill Evolution",
-        "AI Agents",
-        "Large Language Models",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "ORGWorld benchmarks AI agents as coworkers in simulated company environments",
-      "link": "https://arxiv.org/abs/2612.04464",
-      "description": "The paper introduces ORGWorld, a benchmark of 56 simulated company environments, each a nine-hour workday with nine business systems, a company handbook, and 15 simulated colleagues. It tests whether agents can fulfill organizational responsibilities, reprioritize work, and coordinate with colleagues.",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "AI",
-        "Agent Coordination",
-        "Simulated Environment",
-        "Benchmarks",
-        "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Paper argues universal AI alignment is impossible and trade-offs are unavoidable",
-      "link": "https://arxiv.org/abs/2612.04420",
-      "description": "The authors propose viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process rather than a fixed target. They argue impossibility results from social choice and repeated-training models show no alignment process can satisfy all desirable properties simultaneously.",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "AI",
-        "AI Alignment",
-        "Multi-Stakeholder Process",
-        "Impossibility Result",
-        "Social Choice",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "TagOut restricts agent tools at runtime without over-refusal or false promises",
-      "link": "https://arxiv.org/abs/2612.04470",
-      "description": "The paper introduces TagOut, a training-free defense that enforces an allowed-tool list at runtime by dropping restricted tool definitions and adding a redirect notice. Across three agent domains it reports zero restricted calls, no false promises, and lower false refusals than prompt bans.",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "AI",
+        "Data management",
         "Context layer",
-        "AI Agents",
-        "Tool Use",
-        "Over-Refusal",
-        "Runtime Defense",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Study measures knowledge compression and reuse in AI and human mathematics",
-      "link": "https://arxiv.org/abs/2612.04372",
-      "description": "The paper defines three dimensions of knowledge compression (conceptual, technical, deductive) for Mathlib, the main Lean proof assistant library, and introduces a compression debt measure. It compares 192 main theorems written by OpenAI's AI agents with human contributions.",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "categories": [
+        "Knowledge graphs",
+        "Analytic layer",
         "AI",
-        "Reuse",
-        "Proof Assistant",
-        "Knowledge Compression",
+        "Knowledge Graph",
+        "Enterprise Search",
         "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Hugging Face blog post titled 'Welcome Qwen 4: Cutting-edge intelligence on-device'",
-      "link": "https://huggingface.co/blog/qwen4",
-      "description": "The Hugging Face blog published a post titled 'Welcome Qwen 4: Cutting-edge intelligence on-device'; the excerpt contains no further content, so the post's claims cannot be verified from the available text.",
-      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
         "NEW_TOOL"
       ]
     }
