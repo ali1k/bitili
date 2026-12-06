@@ -1,7 +1,131 @@
 {
-  "generatedAt": "2026-12-06T07:25:32Z",
+  "generatedAt": "2026-12-06T20:26:02Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "UK business secretary rejects calls for a new law to regulate AI",
+      "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "description": "Business secretary Jonathan Reynolds rejected calls for new AI legislation, arguing a law would be counterproductive and put British access to cutting-edge technology developed abroad at risk.",
+      "pubDate": "Sun, 06 Dec 2026 10:28:41 GMT",
+      "categories": [
+        "AI",
+        "AI Regulation",
+        "AI Policy",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "description": "CNBC reports that OpenAI and Anthropic said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased AI models, and are accelerating prevention efforts.",
+      "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+      "categories": [
+        "AI",
+        "AI Safety",
+        "Cryptography",
+        "AI Model",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "CNBC explores how AI is changing engineering's grunt work and whether it can ease the skills shortage",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "description": "CNBC reports that increasing use of technologies like AI, drones and digital twins is changing the engineering profession, and asks whether automating grunt work could help solve the sector's skills shortage.",
+      "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+      "categories": [
+        "AI",
+        "Skills Shortage",
+        "Digital Twins",
+        "Engineering Profession",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Commentary urges mathematicians to embrace disruption as AI leads on proofs",
+      "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+      "description": "A Financial Times opinion piece argues that as AI technology becomes first to produce mathematical proofs, mathematicians should treat moments of disruption as the right time to enter the field rather than retreat.",
+      "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
+      "categories": [
+        "AI",
+        "Artificial Intelligence",
+        "Disruption",
+        "Mathematical Proof",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Chipmakers SK Hynix and TSMC seek to reduce dependence on Nvidia",
+      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that SK Hynix and TSMC are seeking to reduce their dependence on Nvidia, which the excerpt says accounts for nearly a fifth of both companies' revenues.",
+      "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
+      "categories": [
+        "AI",
+        "Revenue Dependence",
+        "Chip Manufacturing",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Simon Willison introduces Datasette Agent, an AI assistant for analyzing and exploring data in SQLite databases",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "description": "The blog post presents a video introduction to Datasette Agent, an AI assistant for Datasette that helps analyze and explore data in SQLite databases. The demo also shows integration with Datasette Charts, including asking the agent to annotate a chart to explain a gap in visualized data.",
+      "pubDate": "Sat, 05 Dec 2026 23:57:34 GMT",
+      "categories": [
+        "AI",
+        "Data management",
+        "Analytic layer",
+        "Context layer",
+        "Interaction design",
+        "Data Exploration",
+        "Charting",
+        "AI Agents",
+        "Data Analysis",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "datasette-llm 0.2a0 release adds a datasette llm sub-command exposing standard LLM commands",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "description": "The release note describes datasette-llm 0.2a0, which adds a 'datasette llm' sub-command making standard LLM commands available within Datasette, simplifying API key configuration. It is a dependency of Datasette Agent.",
+      "pubDate": "Sat, 05 Dec 2026 23:12:52 GMT",
+      "categories": [
+        "AI",
+        "Data management",
+        "Large Language Models",
+        "API Key Configuration",
+        "Command Line Interface",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Towards Data Science post promotes a guide on knowledge graphs lacking memory of past activity",
+      "link": "https://www.linkedin.com/posts/towards-data-science_your-knowledge-graph-has-no-memory-of-past-activity-7535104308959199232-BEZK",
+      "description": "The LinkedIn post from Towards Data Science promotes a guide, noting per the excerpt that querying a dense graph the old way can flood the context window with irrelevant nodes. Only this snippet is available; the guide itself is not reviewed here.",
+      "pubDate": "Sat, 05 Dec 2026 22:14:22 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Context layer",
+        "Context Window",
+        "Knowledge Graph",
+        "Graph Querying",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Andriy Burkov's Artificial Intelligence #353 newsletter lists AI news items including context engineering and ontologies",
+      "link": "https://www.linkedin.com/pulse/artificial-intelligence-353-andriy-burkov-f3xuc",
+      "description": "The newsletter issue lists items on LLM judges, inference performance measurement, context engineering for production AI agents, and sponsored content on ontologies giving AI context. The excerpt is a list of headlines rather than full coverage.",
+      "pubDate": "Sat, 05 Dec 2026 20:45:02 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "Context Engineering",
+        "Inference Performance",
+        "LLM As A Judge",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
       "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
@@ -29,6 +153,22 @@
       ]
     },
     {
+      "title": "Andreas Kretz argues semantic layer column definitions prevent AI agents from misreading metrics like revenue",
+      "link": "https://www.linkedin.com/posts/andreas-kretz_dataengineering-semanticlayer-ai-activity-7535017679875780610-KsPw",
+      "description": "The LinkedIn post by Andreas Kretz argues that 'revenue' is ambiguous for AI agents writing SQL, since agents only see column names, and that writing definitions where the data lives in a semantic layer fixes this. The claim is attributed to the publisher.",
+      "pubDate": "Sat, 05 Dec 2026 16:30:08 GMT",
+      "categories": [
+        "Analytic layer",
+        "AI",
+        "Data management",
+        "Context layer",
+        "AI Agents",
+        "Semantic Layer",
+        "Metric Definitions",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "LinkedIn post discusses agent swarms as a potential next AI scaling paradigm.",
       "link": "https://www.linkedin.com/posts/dylan-williams-a2927599_everyone-is-talking-about-agent-swarms-so-activity-7535008189700788225-2Kgc",
       "description": "The listed LinkedIn post by Dylan Williams, per its snippet, says everyone is talking about agent swarms and that swarms have high potential to be the next major scaling paradigm in AI, with links to further resources.",
@@ -42,166 +182,35 @@
       ]
     },
     {
-      "title": "LinkedIn post promotes a workshop on building agent swarms at three levels of complexity",
-      "link": "https://www.linkedin.com/posts/laurijarvilehto_anybody-interested-in-learning-how-to-build-activity-7534990090972897281-WMOM",
-      "description": "The LinkedIn post by Lauri Järvilehto promotes a workshop in which the author says they will walk through how they built three levels of agent swarms, from light chats with skills to intermediate setups.",
-      "pubDate": "Sat, 05 Dec 2026 14:40:31 GMT",
+      "title": "David Langer article argues Power BI semantic models should be prepared as reusable knowledge for AI beyond Copilot",
+      "link": "https://www.linkedin.com/pulse/preparing-your-power-bi-models-ai-isnt-just-copilot-anymore-langer-qwjcf",
+      "description": "The article argues that preparing Power BI semantic models for AI is an investment in reusable business knowledge, citing Microsoft documentation that Fabric Data Agents use Prep data for AI capabilities when generating DAX queries. Claims are attributed to the publisher and Microsoft's documentation.",
+      "pubDate": "Sat, 05 Dec 2026 15:13:55 GMT",
       "categories": [
+        "Analytic layer",
         "AI",
         "Context layer",
-        "AI Agents",
-        "Agent Swarm",
-        "Learning Resource",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "AI meeting notetakers from Otter, Zoom and Granola raise underappreciated legal risks",
-      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "description": "CNBC reports that AI notetakers make recording and transcribing work meetings easy, while consent, privacy, biometric and employment-law risks may be underestimated.",
-      "pubDate": "Sat, 05 Dec 2026 14:00:01 GMT",
-      "categories": [
-        "AI",
-        "Privacy",
-        "Employment Law",
-        "Consent",
-        "AI Notetaker",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "MI6 chief warns of 'catastrophic risks' of AI and Russian cognitive warfare",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "description": "The Guardian reports MI6 chief Blaise Metreweli warned of the \"potentially catastrophic risks\" of AI, including greater Russian use of cognitive warfare, saying war is spreading into new dimensions and calling for humans to retain agency.",
-      "pubDate": "Sat, 05 Dec 2026 13:49:14 GMT",
-      "categories": [
-        "AI",
-        "AI Risk",
-        "Cognitive Warfare",
-        "Human Agency",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post ties taxonomies, ontologies and knowledge graphs to machine-readable enterprise knowledge",
-      "link": "https://www.linkedin.com/posts/sandipanbhaumik_reinvent2026-activity-7534952359165243393-Xq0L",
-      "description": "A LinkedIn post tagged reinvent2026 describes converting organisational knowledge, business concepts and relationships into machine-readable representations using taxonomies, ontologies and knowledge graphs.",
-      "pubDate": "Sat, 05 Dec 2026 12:10:35 GMT",
-      "categories": [
-        "Ontologies",
-        "Knowledge graphs",
-        "Machine-Readable Knowledge",
-        "Taxonomy",
+        "Data management",
         "Knowledge Graph",
+        "Data Preparation",
+        "AI Readiness",
+        "Semantic Models",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "The Guardian reports on AI-generated medical influencers used to promote supplements.",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-      "description": "The Guardian describes a journalist's experiment creating an AI avatar nurse, 'Dr Emma', in about 20 minutes and using her to endorse supplements, illustrating how easily fabricated AI medical influencers can be produced.",
-      "pubDate": "Sat, 05 Dec 2026 12:00:27 GMT",
+      "title": "David Langer post promotes his newsletter on preparing Power BI models for AI beyond Copilot with Fabric IQ",
+      "link": "https://www.linkedin.com/posts/davelanger_preparing-your-power-bi-models-for-ai-isnt-activity-7534998494315565056-Z7oA",
+      "description": "The LinkedIn post promotes David Langer's newsletter exploring Microsoft's documentation and published Fabric IQ integration code for ChatGPT and Claude, distinguishing what is documented from what remains unverified. The post is promotional; the underlying analysis is not fully available.",
+      "pubDate": "Sat, 05 Dec 2026 15:13:54 GMT",
       "categories": [
+        "Analytic layer",
         "AI",
-        "Misinformation",
-        "Generative AI",
-        "AI Agents",
-        "Health Communication",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "CNBC reports open-source AI developers are concerned after Jensen Huang's Washington hearings.",
-      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-      "description": "CNBC reports that Nvidia CEO Jensen Huang, described as a champion of open-source AI, has faced a scandal in Washington hearings, leaving the open-source AI community concerned about the technology's future.",
-      "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
-      "categories": [
-        "AI",
-        "Open Source AI",
-        "AI Policy",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "LinkedIn post describes building AI agents on vectors, graphs and SQL with txtai",
-      "link": "https://www.linkedin.com/posts/sumanth077_build-ai-agents-on-vectors-graphs-and-sql-activity-7534939889688268800-98hB",
-      "description": "A LinkedIn post describes building AI agents on vectors, graphs and SQL, where semantic search, SQL queries and graph relationships feed a shared knowledge layer usable inside an agent, mentioning txtai.",
-      "pubDate": "Sat, 05 Dec 2026 11:21:02 GMT",
-      "categories": [
-        "AI",
-        "Knowledge graphs",
         "Context layer",
         "Semantic Layer",
-        "SQL",
-        "Knowledge Graph",
         "AI Agents",
-        "Semantic Search",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Anthropic investor Jaan Tallinn warns of extinction risk if AI is not kept under human control",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC reports that billionaire Jaan Tallinn, an Anthropic investor, told the outlet that if governments do not act on artificial intelligence he expects human extinction within the next few years.",
-      "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
-      "categories": [
-        "AI",
-        "Existential Risk",
-        "Artificial Intelligence",
-        "Government Regulation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post cites Nature Machine Intelligence on semantic erosion in multi-LLM systems",
-      "link": "https://www.linkedin.com/posts/jan-ketil-arnulf-6a5ab517_multi-large-language-model-systems-exhibit-activity-7534922429652135937-GSFT",
-      "description": "A LinkedIn post referencing Nature Machine Intelligence discusses semantic erosion in multi large language model systems, arguing that escape from the 'semantic well bottom' will likely come from added architecture rather than tweaking the models themselves.",
-      "pubDate": "Sat, 05 Dec 2026 10:11:39 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Semantic Erosion",
-        "Architecture",
-        "Large Language Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Anthropic investor Jaan Tallinn warns governments unprepared for AI's impact",
-      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "description": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and must take steps to regulate it, warning of an 'human extinction' threat.",
-      "pubDate": "Sat, 05 Dec 2026 09:14:54 GMT",
-      "categories": [
-        "AI",
-        "AI Risk",
-        "Government Preparedness",
-        "AI Regulation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post discusses 'Semantic Collapse: More Words, Fewer New Ideas' about AI agent interactions",
-      "link": "https://www.linkedin.com/posts/james-evans-87785a55_semantic-collapse-more-words-fewer-new-activity-7534857580028899328-paOt",
-      "description": "A LinkedIn post titled 'Semantic Collapse: More Words, Fewer New Ideas' claims that long-form interactions between AI agents produce the illusion of novel engagement at a cost in semantic content.",
-      "pubDate": "Sat, 05 Dec 2026 05:53:57 GMT",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Human-AI Interaction",
-        "Semantic Collapse",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "NYT reports the U.S.-China AI race is leaving much of the world nervous and divided into camps.",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "description": "The New York Times reports that much of the world has been left on the outside as the U.S. and China remake the economic order through their AI race, dividing countries into camps.",
-      "pubDate": "Sat, 05 Dec 2026 05:01:08 GMT",
-      "categories": [
-        "AI",
-        "AI Arms Race",
-        "Economic Order",
-        "Geopolitics",
+        "Integration",
+        "Power BI",
         "OPINION_ANALYSIS"
       ]
     }
