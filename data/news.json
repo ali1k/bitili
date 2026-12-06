@@ -1,7 +1,144 @@
 {
-  "generatedAt": "2026-12-05T20:24:43Z",
+  "generatedAt": "2026-12-06T07:25:32Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "description": "The Guardian reports that Anthropic and OpenAI said on Saturday they are speeding up implementation of safeguards on their commercially available and internal AI models to prevent them being used to attack the cryptography that protects the internet, after testing revealed weaknesses in the encoding that keeps data secure.",
+      "pubDate": "Sat, 05 Dec 2026 19:15:21 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "AI Safeguards",
+        "Cryptography",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic issue joint statement on cryptography weaknesses found in model testing",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "description": "Simon Willison quotes a joint OpenAI and Anthropic statement saying researchers testing unreleased models separately found weaknesses in some internet cryptography, rooted in underlying mathematics, not affecting NIST post-quantum standards and posing no immediate public threat.",
+      "pubDate": "Sat, 05 Dec 2026 18:13:53 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "Cryptography",
+        "Post-Quantum Cryptography",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "LinkedIn post discusses agent swarms as a potential next AI scaling paradigm.",
+      "link": "https://www.linkedin.com/posts/dylan-williams-a2927599_everyone-is-talking-about-agent-swarms-so-activity-7535008189700788225-2Kgc",
+      "description": "The listed LinkedIn post by Dylan Williams, per its snippet, says everyone is talking about agent swarms and that swarms have high potential to be the next major scaling paradigm in AI, with links to further resources.",
+      "pubDate": "Sat, 05 Dec 2026 15:52:26 GMT",
+      "categories": [
+        "AI",
+        "Agent Swarm",
+        "AI Agents",
+        "Scaling Paradigm",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "LinkedIn post promotes a workshop on building agent swarms at three levels of complexity",
+      "link": "https://www.linkedin.com/posts/laurijarvilehto_anybody-interested-in-learning-how-to-build-activity-7534990090972897281-WMOM",
+      "description": "The LinkedIn post by Lauri Järvilehto promotes a workshop in which the author says they will walk through how they built three levels of agent swarms, from light chats with skills to intermediate setups.",
+      "pubDate": "Sat, 05 Dec 2026 14:40:31 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "Agent Swarm",
+        "Learning Resource",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AI meeting notetakers from Otter, Zoom and Granola raise underappreciated legal risks",
+      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "description": "CNBC reports that AI notetakers make recording and transcribing work meetings easy, while consent, privacy, biometric and employment-law risks may be underestimated.",
+      "pubDate": "Sat, 05 Dec 2026 14:00:01 GMT",
+      "categories": [
+        "AI",
+        "Privacy",
+        "Employment Law",
+        "Consent",
+        "AI Notetaker",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "MI6 chief warns of 'catastrophic risks' of AI and Russian cognitive warfare",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "description": "The Guardian reports MI6 chief Blaise Metreweli warned of the \"potentially catastrophic risks\" of AI, including greater Russian use of cognitive warfare, saying war is spreading into new dimensions and calling for humans to retain agency.",
+      "pubDate": "Sat, 05 Dec 2026 13:49:14 GMT",
+      "categories": [
+        "AI",
+        "AI Risk",
+        "Cognitive Warfare",
+        "Human Agency",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post ties taxonomies, ontologies and knowledge graphs to machine-readable enterprise knowledge",
+      "link": "https://www.linkedin.com/posts/sandipanbhaumik_reinvent2026-activity-7534952359165243393-Xq0L",
+      "description": "A LinkedIn post tagged reinvent2026 describes converting organisational knowledge, business concepts and relationships into machine-readable representations using taxonomies, ontologies and knowledge graphs.",
+      "pubDate": "Sat, 05 Dec 2026 12:10:35 GMT",
+      "categories": [
+        "Ontologies",
+        "Knowledge graphs",
+        "Machine-Readable Knowledge",
+        "Taxonomy",
+        "Knowledge Graph",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "The Guardian reports on AI-generated medical influencers used to promote supplements.",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "description": "The Guardian describes a journalist's experiment creating an AI avatar nurse, 'Dr Emma', in about 20 minutes and using her to endorse supplements, illustrating how easily fabricated AI medical influencers can be produced.",
+      "pubDate": "Sat, 05 Dec 2026 12:00:27 GMT",
+      "categories": [
+        "AI",
+        "Misinformation",
+        "Generative AI",
+        "AI Agents",
+        "Health Communication",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "CNBC reports open-source AI developers are concerned after Jensen Huang's Washington hearings.",
+      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "description": "CNBC reports that Nvidia CEO Jensen Huang, described as a champion of open-source AI, has faced a scandal in Washington hearings, leaving the open-source AI community concerned about the technology's future.",
+      "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
+      "categories": [
+        "AI",
+        "Open Source AI",
+        "AI Policy",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "LinkedIn post describes building AI agents on vectors, graphs and SQL with txtai",
+      "link": "https://www.linkedin.com/posts/sumanth077_build-ai-agents-on-vectors-graphs-and-sql-activity-7534939889688268800-98hB",
+      "description": "A LinkedIn post describes building AI agents on vectors, graphs and SQL, where semantic search, SQL queries and graph relationships feed a shared knowledge layer usable inside an agent, mentioning txtai.",
+      "pubDate": "Sat, 05 Dec 2026 11:21:02 GMT",
+      "categories": [
+        "AI",
+        "Knowledge graphs",
+        "Context layer",
+        "Semantic Layer",
+        "SQL",
+        "Knowledge Graph",
+        "AI Agents",
+        "Semantic Search",
+        "NEW_LEARNING"
+      ]
+    },
     {
       "title": "Anthropic investor Jaan Tallinn warns of extinction risk if AI is not kept under human control",
       "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -12,6 +149,20 @@
         "Existential Risk",
         "Artificial Intelligence",
         "Government Regulation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post cites Nature Machine Intelligence on semantic erosion in multi-LLM systems",
+      "link": "https://www.linkedin.com/posts/jan-ketil-arnulf-6a5ab517_multi-large-language-model-systems-exhibit-activity-7534922429652135937-GSFT",
+      "description": "A LinkedIn post referencing Nature Machine Intelligence discusses semantic erosion in multi large language model systems, arguing that escape from the 'semantic well bottom' will likely come from added architecture rather than tweaking the models themselves.",
+      "pubDate": "Sat, 05 Dec 2026 10:11:39 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Semantic Erosion",
+        "Architecture",
+        "Large Language Models",
         "OPINION_ANALYSIS"
       ]
     },
@@ -29,6 +180,19 @@
       ]
     },
     {
+      "title": "LinkedIn post discusses 'Semantic Collapse: More Words, Fewer New Ideas' about AI agent interactions",
+      "link": "https://www.linkedin.com/posts/james-evans-87785a55_semantic-collapse-more-words-fewer-new-activity-7534857580028899328-paOt",
+      "description": "A LinkedIn post titled 'Semantic Collapse: More Words, Fewer New Ideas' claims that long-form interactions between AI agents produce the illusion of novel engagement at a cost in semantic content.",
+      "pubDate": "Sat, 05 Dec 2026 05:53:57 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Human-AI Interaction",
+        "Semantic Collapse",
+        "HYPE"
+      ]
+    },
+    {
       "title": "NYT reports the U.S.-China AI race is leaving much of the world nervous and divided into camps.",
       "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
       "description": "The New York Times reports that much of the world has been left on the outside as the U.S. and China remake the economic order through their AI race, dividing countries into camps.",
@@ -39,165 +203,6 @@
         "Economic Order",
         "Geopolitics",
         "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Datasette Lite runs Datasette entirely in the browser via WebAssembly",
-      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "description": "Simon Willison's Datasette Advent Day 4 post describes Datasette Lite at lite.datasette.io, which runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide, with a video intro and example data from the 2019 Squirrel Census.",
-      "pubDate": "Fri, 04 Dec 2026 23:34:10 GMT",
-      "categories": [
-        "Data management",
-        "WebAssembly",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "FT reports reviews find Anthropic and OpenAI systems vulnerable to Chinese state hackers.",
-      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that reviews found the AI labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research.",
-      "pubDate": "Fri, 04 Dec 2026 21:53:10 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "Cyber Security",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "SCMP reports Trump touts US lead in AI race with China as TSMC pledges another US$100 billion.",
-      "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
-      "description": "The South China Morning Post reports TSMC announced an additional US$100 billion investment in the US as Washington seeks to onshore chipmaking, with Trump saying whoever wins the superintelligence wins and claiming a good lead.",
-      "pubDate": "Fri, 04 Dec 2026 21:52:05 GMT",
-      "categories": [
-        "AI",
-        "Semiconductor",
-        "AI Competition",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Poster says an agent swarm rebuilt the Golden Temple as a 3D digital twin from public YouTube videos",
-      "link": "https://www.linkedin.com/posts/bilawalsidhu_used-an-agent-swarm-to-rebuild-the-golden-activity-7534728583106154496-iVlY",
-      "description": "The uploader describes using an agent swarm to reconstruct the Golden Temple as a living 3D digital twin built from public YouTube videos, per the LinkedIn snippet.",
-      "pubDate": "Fri, 04 Dec 2026 21:21:22 GMT",
-      "categories": [
-        "AI",
-        "3D Reconstruction",
-        "Digital Twins",
-        "Agent Swarm",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Databricks blog details fair and adaptive admission control for multi-tenant systems.",
-      "link": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-      "description": "The Databricks blog introduces fair and adaptive admission control for multi-tenant systems, describing its operation of a large-scale, shared platform serving hundreds of organizations.",
-      "pubDate": "Fri, 04 Dec 2026 21:20:00 GMT",
-      "categories": [
-        "Data management",
-        "FAIRness",
-        "Shared Platform",
-        "Admission Control",
-        "Multi-Tenant Systems",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Trump visits TSMC's Arizona complex amid global AI chip contest",
-      "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "description": "The New York Times reports that President Trump visited TSMC's Arizona manufacturing complex; the outlet frames the visit within a global contest over advanced AI chips.",
-      "pubDate": "Fri, 04 Dec 2026 21:06:06 GMT",
-      "categories": [
-        "AI",
-        "Manufacturing",
-        "AI Chip",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Apollo Research exec says OpenAI is restricting its independent evaluators",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "description": "TechCrunch reports, per an Apollo Research executive, that OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints about restrictions.",
-      "pubDate": "Fri, 04 Dec 2026 21:02:42 GMT",
-      "categories": [
-        "AI",
-        "AI Safety",
-        "Independent Evaluator",
-        "AI Evaluation",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Researchers probe how fickle AI is with its changing answers",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
-      "description": "The Register reports on research attempting to pin down how inconsistent AI model answers are, with an embedding benchmark suggesting that self-hosting alone is no guarantee of reproducibility.",
-      "pubDate": "Fri, 04 Dec 2026 20:46:21 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "Embedding",
-        "Reproducibility",
-        "Benchmarks",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Seagate study: 83% of businesses delete data to cut costs, and most regret it",
-      "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
-      "description": "ZDNET covers Seagate's report saying companies delete data to save money only to discover they need it later, with AI changing the data retention equation.",
-      "pubDate": "Fri, 04 Dec 2026 19:41:01 GMT",
-      "categories": [
-        "Data management",
-        "Data Deletion",
-        "Artificial Intelligence",
-        "Data Retention",
-        "Storage Cost",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Post argues semantic and context layers rise together but stresses basic data recording first",
-      "link": "https://www.linkedin.com/posts/haris-spahic_in-other-words-you-need-a-context-brain-activity-7534693697242812416-OxQd",
-      "description": "Haris Spahić's post notes rising searches for 'context layer' and 'semantic layer' and argues companies should first centralize transcripts, document processes, and consistently record activity data before treating semantic layers as complex, per the snippet.",
-      "pubDate": "Fri, 04 Dec 2026 19:02:45 GMT",
-      "categories": [
-        "Data management",
-        "Analytic layer",
-        "Context layer",
-        "Semantic Layer",
-        "Transcript",
-        "Data Recording",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Meta details Long Memory Search Modeling for ads recommendations using extended history",
-      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-      "description": "Meta's engineering blog describes Long Memory Search Modeling, an ML approach that leverages longer user engagement history for ads recommendations by adapting RAG techniques from LLMs and treating engagement history as an indexed set.",
-      "pubDate": "Fri, 04 Dec 2026 18:56:54 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Large Language Models",
-        "User Engagement History",
-        "Retrieval-Augmented Generation",
-        "Recommendation",
-        "Machine Learning",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Simon Willison sends November sponsors-only newsletter on LLM topics",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "description": "Simon Willison announces his November sponsors-only newsletter, listing topics such as LLM inflection points, coding agents, external sandboxing, and November model releases.",
-      "pubDate": "Fri, 04 Dec 2026 18:48:52 GMT",
-      "categories": [
-        "AI",
-        "Large Language Models",
-        "Coding Agents",
-        "Sandboxing",
-        "EVENT"
       ]
     }
   ]
