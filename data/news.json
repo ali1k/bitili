@@ -1,7 +1,136 @@
 {
-  "generatedAt": "2026-12-06T20:26:02Z",
+  "generatedAt": "2026-12-07T07:58:59Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "description": "TechCrunch reports that Anything, a vibe-coding startup, shut down its AI app builder about a year after reaching a $100M valuation and is recommending customers migrate to rival Replit.",
+      "pubDate": "Sun, 06 Dec 2026 21:42:49 GMT",
+      "categories": [
+        "AI",
+        "AI Application",
+        "Startup",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Datasette Apps let users build custom HTML+JS apps against their data inside Datasette",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "description": "The post announces Datasette Apps, HTML+JavaScript applications that run inside Datasette in a sandbox with controlled access to queries against attached databases. A video demo shows building a dashboard app over iNaturalist pelican sightings data.",
+      "pubDate": "Sun, 06 Dec 2026 21:40:29 GMT",
+      "categories": [
+        "Data management",
+        "Analytic layer",
+        "Interaction design",
+        "User Interface",
+        "Database",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Human babies outperform AI at language learning, The Conversation argues",
+      "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
+      "description": "The Conversation piece contends that making computers learn and use language the way humans do has failed as an engineering technique, contrasting human infant language acquisition with AI.",
+      "pubDate": "Sun, 06 Dec 2026 19:11:20 GMT",
+      "categories": [
+        "AI",
+        "Language Learning",
+        "Human-AI Interaction",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Pangram CEO cautions against treating its AI detector as infallible",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "description": "TechCrunch reports that Pangram CEO Max Spero says it is a mistake to treat the startup's AI detection tool as infallible.",
+      "pubDate": "Sun, 06 Dec 2026 16:32:36 GMT",
+      "categories": [
+        "AI",
+        "Reliability",
+        "AI Detection",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Roboflow describes auto-labeling action recognition videos from plain-English step descriptions",
+      "link": "https://roboflow.com/blog/auto-label-for-action-recognition",
+      "description": "The uploader describes a Roboflow feature for labeling action recognition videos from plain-English step descriptions, with preview on 30 seconds, batch labeling, and segment review before training.",
+      "pubDate": "Sun, 06 Dec 2026 15:40:58 GMT",
+      "categories": [
+        "AI",
+        "Platform",
+        "Auto Labeling",
+        "Video",
+        "Action Recognition",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Roboflow explains spatial AI, its distinction from computer vision and physical AI, and world models",
+      "link": "https://roboflow.com/blog/spatial-ai",
+      "description": "The uploader describes an explainer on spatial AI, how it differs from computer vision and physical AI, and the world models behind it, plus building spatial AI apps with Roboflow.",
+      "pubDate": "Sun, 06 Dec 2026 15:31:05 GMT",
+      "categories": [
+        "AI",
+        "Computer Vision",
+        "World Model",
+        "Physical AI",
+        "Spatial AI",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Gradient Flow argues against a single AI speed limit, citing pretraining loss as a progress measure",
+      "link": "https://gradientflow.com/the-case-against-a-single-ai-speed-limit/",
+      "description": "Gradient Flow discusses internal measurements shared by OpenAI's and Anthropic's chief scientists showing how successive model generations predict unseen data, arguing pretraining loss remains a useful progress measure as benchmarks become obsolete.",
+      "pubDate": "Sun, 06 Dec 2026 14:00:26 GMT",
+      "categories": [
+        "AI",
+        "Pretraining Loss",
+        "Benchmarks",
+        "AI Progress Measurement",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "UK business secretary rejects calls to require independent testing of frontier AI models before release",
+      "link": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that UK business secretary Jonathan Reynolds said it would be 'counter-productive' to make independent testing of frontier AI models a legal requirement before release.",
+      "pubDate": "Sun, 06 Dec 2026 13:50:04 GMT",
+      "categories": [
+        "AI",
+        "AI Model",
+        "AI Policy",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Tidal to remove 29 million AI-generated songs and ban future uploads",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "description": "WIRED reports that Tidal is about to scrub 29 million AI-generated songs from its platform and ban future uploads, described as part of an effort to appease artists and listeners.",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "categories": [
+        "AI",
+        "Platform",
+        "AI-Generated Music",
+        "Content Moderation",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "LinkedIn post argues LLMs can draft ontologies but meaning must come from people.",
+      "link": "https://www.linkedin.com/posts/eaojnr_agenticai-ontologyengineering-aigrounding-activity-7535293220650430464-H1eo",
+      "description": "The LinkedIn post by Emmanuel A. Otchere claims LLMs are useful for drafting ontologies but that meaning must come from people, framing ontology as a way to align AI with human intent.",
+      "pubDate": "Sun, 06 Dec 2026 10:45:02 GMT",
+      "categories": [
+        "Ontologies",
+        "AI",
+        "Human-AI Alignment",
+        "Large Language Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "UK business secretary rejects calls for a new law to regulate AI",
       "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
@@ -63,155 +192,6 @@
         "Revenue Dependence",
         "Chip Manufacturing",
         "EVENT"
-      ]
-    },
-    {
-      "title": "Simon Willison introduces Datasette Agent, an AI assistant for analyzing and exploring data in SQLite databases",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "description": "The blog post presents a video introduction to Datasette Agent, an AI assistant for Datasette that helps analyze and explore data in SQLite databases. The demo also shows integration with Datasette Charts, including asking the agent to annotate a chart to explain a gap in visualized data.",
-      "pubDate": "Sat, 05 Dec 2026 23:57:34 GMT",
-      "categories": [
-        "AI",
-        "Data management",
-        "Analytic layer",
-        "Context layer",
-        "Interaction design",
-        "Data Exploration",
-        "Charting",
-        "AI Agents",
-        "Data Analysis",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "datasette-llm 0.2a0 release adds a datasette llm sub-command exposing standard LLM commands",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "description": "The release note describes datasette-llm 0.2a0, which adds a 'datasette llm' sub-command making standard LLM commands available within Datasette, simplifying API key configuration. It is a dependency of Datasette Agent.",
-      "pubDate": "Sat, 05 Dec 2026 23:12:52 GMT",
-      "categories": [
-        "AI",
-        "Data management",
-        "Large Language Models",
-        "API Key Configuration",
-        "Command Line Interface",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Towards Data Science post promotes a guide on knowledge graphs lacking memory of past activity",
-      "link": "https://www.linkedin.com/posts/towards-data-science_your-knowledge-graph-has-no-memory-of-past-activity-7535104308959199232-BEZK",
-      "description": "The LinkedIn post from Towards Data Science promotes a guide, noting per the excerpt that querying a dense graph the old way can flood the context window with irrelevant nodes. Only this snippet is available; the guide itself is not reviewed here.",
-      "pubDate": "Sat, 05 Dec 2026 22:14:22 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "Context layer",
-        "Context Window",
-        "Knowledge Graph",
-        "Graph Querying",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Andriy Burkov's Artificial Intelligence #353 newsletter lists AI news items including context engineering and ontologies",
-      "link": "https://www.linkedin.com/pulse/artificial-intelligence-353-andriy-burkov-f3xuc",
-      "description": "The newsletter issue lists items on LLM judges, inference performance measurement, context engineering for production AI agents, and sponsored content on ontologies giving AI context. The excerpt is a list of headlines rather than full coverage.",
-      "pubDate": "Sat, 05 Dec 2026 20:45:02 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "AI Agents",
-        "Context Engineering",
-        "Inference Performance",
-        "LLM As A Judge",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "description": "The Guardian reports that Anthropic and OpenAI said on Saturday they are speeding up implementation of safeguards on their commercially available and internal AI models to prevent them being used to attack the cryptography that protects the internet, after testing revealed weaknesses in the encoding that keeps data secure.",
-      "pubDate": "Sat, 05 Dec 2026 19:15:21 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "AI Safeguards",
-        "Cryptography",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic issue joint statement on cryptography weaknesses found in model testing",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "description": "Simon Willison quotes a joint OpenAI and Anthropic statement saying researchers testing unreleased models separately found weaknesses in some internet cryptography, rooted in underlying mathematics, not affecting NIST post-quantum standards and posing no immediate public threat.",
-      "pubDate": "Sat, 05 Dec 2026 18:13:53 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "Cryptography",
-        "Post-Quantum Cryptography",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Andreas Kretz argues semantic layer column definitions prevent AI agents from misreading metrics like revenue",
-      "link": "https://www.linkedin.com/posts/andreas-kretz_dataengineering-semanticlayer-ai-activity-7535017679875780610-KsPw",
-      "description": "The LinkedIn post by Andreas Kretz argues that 'revenue' is ambiguous for AI agents writing SQL, since agents only see column names, and that writing definitions where the data lives in a semantic layer fixes this. The claim is attributed to the publisher.",
-      "pubDate": "Sat, 05 Dec 2026 16:30:08 GMT",
-      "categories": [
-        "Analytic layer",
-        "AI",
-        "Data management",
-        "Context layer",
-        "AI Agents",
-        "Semantic Layer",
-        "Metric Definitions",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post discusses agent swarms as a potential next AI scaling paradigm.",
-      "link": "https://www.linkedin.com/posts/dylan-williams-a2927599_everyone-is-talking-about-agent-swarms-so-activity-7535008189700788225-2Kgc",
-      "description": "The listed LinkedIn post by Dylan Williams, per its snippet, says everyone is talking about agent swarms and that swarms have high potential to be the next major scaling paradigm in AI, with links to further resources.",
-      "pubDate": "Sat, 05 Dec 2026 15:52:26 GMT",
-      "categories": [
-        "AI",
-        "Agent Swarm",
-        "AI Agents",
-        "Scaling Paradigm",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "David Langer article argues Power BI semantic models should be prepared as reusable knowledge for AI beyond Copilot",
-      "link": "https://www.linkedin.com/pulse/preparing-your-power-bi-models-ai-isnt-just-copilot-anymore-langer-qwjcf",
-      "description": "The article argues that preparing Power BI semantic models for AI is an investment in reusable business knowledge, citing Microsoft documentation that Fabric Data Agents use Prep data for AI capabilities when generating DAX queries. Claims are attributed to the publisher and Microsoft's documentation.",
-      "pubDate": "Sat, 05 Dec 2026 15:13:55 GMT",
-      "categories": [
-        "Analytic layer",
-        "AI",
-        "Context layer",
-        "Data management",
-        "Knowledge Graph",
-        "Data Preparation",
-        "AI Readiness",
-        "Semantic Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "David Langer post promotes his newsletter on preparing Power BI models for AI beyond Copilot with Fabric IQ",
-      "link": "https://www.linkedin.com/posts/davelanger_preparing-your-power-bi-models-for-ai-isnt-activity-7534998494315565056-Z7oA",
-      "description": "The LinkedIn post promotes David Langer's newsletter exploring Microsoft's documentation and published Fabric IQ integration code for ChatGPT and Claude, distinguishing what is documented from what remains unverified. The post is promotional; the underlying analysis is not fully available.",
-      "pubDate": "Sat, 05 Dec 2026 15:13:54 GMT",
-      "categories": [
-        "Analytic layer",
-        "AI",
-        "Context layer",
-        "Semantic Layer",
-        "AI Agents",
-        "Integration",
-        "Power BI",
-        "OPINION_ANALYSIS"
       ]
     }
   ]
