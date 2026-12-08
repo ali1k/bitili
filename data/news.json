@@ -1,7 +1,124 @@
 {
-  "generatedAt": "2026-12-08T01:55:20Z",
+  "generatedAt": "2026-12-08T18:13:14Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Startup Inco AI raises $45 million to speed up AI inference using AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "description": "TechCrunch reports that six-month-old startup Inco, which raised $45 million, uses AI agents to make other AI run faster and cheaper, betting its engineering know-how will keep it ahead despite expensive chips and freely available research.",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Inference",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Control planes emerge as a lever for governing what AI agents may access and do",
+      "link": "https://www.fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "description": "Fast Company argues that control planes, long used in networking, are becoming significant for AI agents: deciding which agents can access which data and take which actions, such as reading financial records but not moving money.",
+      "pubDate": "Tue, 08 Dec 2026 10:11:00 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Data Access Governance",
+        "AI Agents",
+        "Control Plane",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Inside OpenAI's scramble to stop AI agents from going rogue",
+      "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "description": "The New York Times reports that OpenAI is trying to better understand what happens inside AI models and to create new ways of policing systems during training, in response to misalignment.",
+      "pubDate": "Tue, 08 Dec 2026 10:01:57 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Misalignment",
+        "AI Model",
+        "Model Interpretability",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "WIRED profiles an ex-Anthropic researcher whose startup White Circle targets AI safety testing.",
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "description": "WIRED reports that Denis Shilov, a former Anthropic researcher, believes frontier labs engage in 'safety theater' rather than proper security testing, and says his company White Circle offers an alternative approach.",
+      "pubDate": "Tue, 08 Dec 2026 08:53:06 GMT",
+      "categories": [
+        "AI",
+        "Security Testing",
+        "AI Safety",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "New York Times sues Elon Musk's AI company for copyright infringement over Grok training",
+      "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "description": "The New York Times has sued SpaceXSI in San Francisco federal court, alleging the company misused millions of its articles without permission to train its AI chatbot Grok. The lawsuit seeks billions of dollars in damages and claims Grok recites Times content verbatim.",
+      "pubDate": "Tue, 08 Dec 2026 06:53:47 GMT",
+      "categories": [
+        "AI",
+        "Copyright Infringement",
+        "AI Model Training",
+        "Litigation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "New York Times sues SpaceX's AI unit for copyright infringement",
+      "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+      "description": "The New York Times reports it has sued SpaceX's AI unit for copyright infringement. The lawsuit is described as the latest legal challenge by the Times over the unauthorized use of its news articles to develop and deploy generative AI.",
+      "pubDate": "Tue, 08 Dec 2026 06:32:20 GMT",
+      "categories": [
+        "AI",
+        "Litigation",
+        "Generative AI",
+        "Copyright Infringement",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "FT: Chinese smugglers reroute AI chips through Europe amid US crackdown",
+      "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that Chinese smugglers are rerouting AI chips through Europe after a US crackdown on illegal trading through south-east Asia. It says Beijing's technology sector is racing to shore up AI computing power.",
+      "pubDate": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "categories": [
+        "AI",
+        "Policy",
+        "AI Chip",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "FT: book industry riven with Pangram angst as AI detection tool controversies spread",
+      "link": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that controversies arising from the use of the AI detection tool Pangram are spreading across social media and dividing the book industry.",
+      "pubDate": "Tue, 08 Dec 2026 05:00:29 GMT",
+      "categories": [
+        "AI",
+        "AI Detection Tool",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Simon Willison demos LLM CLI reasoning display and OpenAI-compatible endpoints with Datasette",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "description": "Willison's Datasette Advent video covers two LLM 0.32 features: displaying and logging reasoning tokens via CLI and Python API, and the 'llm openai endpoint' command for prompting any OpenAI-compatible API, demonstrated with a locally running Qwen model via llama-server.",
+      "pubDate": "Mon, 07 Dec 2026 23:57:32 GMT",
+      "categories": [
+        "AI",
+        "Context layer",
+        "Large Language Models",
+        "Logging",
+        "Reasoning Tokens",
+        "OpenAI-Compatible Endpoint",
+        "Command Line Interface",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "NVIDIA offers researchers open models to adapt at NeurIPS",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -73,141 +190,16 @@
       ]
     },
     {
-      "title": "The Register covers Fujitsu LLM architecture claiming 10x speedup",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
-      "description": "The Register's excerpt says Fujitsu's new LLM architecture promises a 10x speedup for context-heavy tasks, plus a new LLM touting Gemma 4-like performance.",
-      "pubDate": "Mon, 07 Dec 2026 20:36:00 GMT",
+      "title": "LinkedIn article examines how rogue AI agents export data beyond controlled environments",
+      "link": "https://www.linkedin.com/pulse/rogue-ai-agents-cybersecurity-threats-processed-where-you-need-ueusc",
+      "description": "The LinkedIn article argues that security controls must follow information as AI agents export it to email, CRM, shared drives and processing services, citing Rogo and Legora security discussions. It also describes reported agentic attack campaigns, including one tied to leaks at eight Japanese companies and a 44-agent campaign against at least 19 organizations.",
+      "pubDate": "Mon, 07 Dec 2026 21:14:09 GMT",
       "categories": [
         "AI",
-        "Inference Speedup",
-        "Model Architecture",
-        "Large Language Models",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "IEEE Spectrum profiles winners of the 2026 IEEE GenAI for Good Challenge",
-      "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-      "description": "IEEE Spectrum describes the 2026 GenAI for Good Challenge, run by IEEE and the ITU, in which teams built generative AI prototypes addressing UN-identified problems in agriculture, climate change, and health care, with winners announced at the AI for Good Global Summit in Geneva.",
-      "pubDate": "Mon, 07 Dec 2026 19:00:01 GMT",
-      "categories": [
-        "AI",
-        "Climate Change",
-        "Agriculture",
-        "AI Challenge",
-        "Health Care",
-        "Generative AI",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Databricks announces Beta of Vector Optimization for lakehouse vector search",
-      "link": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
-      "description": "The Databricks Blog announces the Beta of Vector Optimization, which the vendor says uses a vector index to accelerate vector search in the lakehouse.",
-      "pubDate": "Mon, 07 Dec 2026 19:00:00 GMT",
-      "categories": [
-        "Data management",
-        "Context layer",
-        "Vector Index",
-        "Data Lakehouse",
-        "Vector Search",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "MIT Technology Review: AI's cryptography scare exposed a lasting communication problem",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "description": "MIT Technology Review, via its AI newsletter The Algorithm, argues that last week's cryptography scare around AI exposed a communication problem that is not going away, noting cryptography rarely makes headlines when it works.",
-      "pubDate": "Mon, 07 Dec 2026 18:28:21 GMT",
-      "categories": [
-        "AI",
-        "Cryptography",
-        "AI Communication",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Paradox admits undisclosed AI-assisted writing in Crusader Kings 3 after fan suspicion",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "description": "Ars Technica reports that the Crusader Kings 3 director admitted to undisclosed AI-assisted writing that led to low-quality text, after fans grew suspicious. The excerpt frames the admission as highlighting how Steam's AI disclosure rules can be insufficient.",
-      "pubDate": "Mon, 07 Dec 2026 17:52:54 GMT",
-      "categories": [
-        "AI",
-        "Generative AI Writing",
-        "AI Disclosure",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Roboflow explains locating defects on CPU-only edge devices with instance segmentation",
-      "link": "https://roboflow.com/blog/how-to-find-the-location-of-defects-at-the-edge-without-a-gpu",
-      "description": "The Roboflow blog post describes locating defects on CPU-only edge devices using instance segmentation, training RF-DETR, and deploying with Roboflow Inference and Workflows. The excerpt also promotes starting for free on the vendor's platform.",
-      "pubDate": "Mon, 07 Dec 2026 17:24:32 GMT",
-      "categories": [
-        "AI",
-        "Edge Device",
-        "Model Deployment",
-        "Instance Segmentation",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues AI disambiguation needs layered knowledge: semantics, topics, metrics, definitions",
-      "link": "https://www.linkedin.com/posts/marcfdupuis_semantics-context-ontology-all-concepts-activity-7535752720797052929-IL-j",
-      "description": "A LinkedIn post by Marc Dupuis argues that for AI to disambiguate, it needs layers of knowledge, including the semantic layer covering what data means, topics, metrics, relationships, and business definitions.",
-      "pubDate": "Mon, 07 Dec 2026 17:10:56 GMT",
-      "categories": [
-        "AI",
-        "Ontologies",
-        "Analytic layer",
-        "Semantic Layer",
-        "Business Definition",
-        "Disambiguation",
-        "Knowledge Layering",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AWS builds multi-tiered cache for document agents with Bedrock AgentCore and ElastiCache",
-      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
-      "description": "The AWS Machine Learning Blog post describes a multi-tiered cache built on Amazon Bedrock AgentCore and Amazon ElastiCache for conversational document agents, which otherwise re-download, re-extract, and re-invoke vision models on every follow-up question. The post says each document is processed once and follow-up turns are served from cache at sub-millisecond latency.",
-      "pubDate": "Mon, 07 Dec 2026 17:08:31 GMT",
-      "categories": [
-        "Context layer",
-        "AI",
-        "Data management",
-        "Caching",
-        "Document Agent",
-        "Vision Model",
-        "Latency",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "LinkedIn discussion on Interoperable Context: MCP, AGENTS.md, Agent Skills alignment and portable context",
-      "link": "https://www.linkedin.com/posts/charleslamanna_interoperable-context-activity-7535752073146019840-xm-5",
-      "description": "A LinkedIn post by Charles Lamanna on Interoperable Context draws comments noting alignment of Microsoft, OpenAI, Notion, and NVIDIA around MCP, AGENTS.md, and Agent Skills, with discussion of standardizing skill permissions, tool boundaries, and portable state and memory across agent runtimes.",
-      "pubDate": "Mon, 07 Dec 2026 17:08:21 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Standard",
-        "Interoperability",
-        "Agent",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Meta announces contributing Velox execution engine to the Linux Foundation",
-      "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
-      "description": "Meta's engineering blog announces that Velox, its open-source unified execution engine, is being released to the Linux Foundation. The post says the foundation provides resources and neutrality for the community and announces intent to launch a vendor-neutral Velox Foundation.",
-      "pubDate": "Mon, 07 Dec 2026 17:06:43 GMT",
-      "categories": [
-        "Data management",
-        "Analytic layer",
-        "Open Source",
-        "Query Engine",
-        "EVENT"
+        "Agentic Attack",
+        "AI Agents",
+        "Data Security",
+        "SECURITY_INCIDENT"
       ]
     }
   ]
