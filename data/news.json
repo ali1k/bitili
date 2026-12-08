@@ -1,196 +1,212 @@
 {
-  "generatedAt": "2026-12-07T07:58:59Z",
+  "generatedAt": "2026-12-08T01:55:20Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "description": "TechCrunch reports that Anything, a vibe-coding startup, shut down its AI app builder about a year after reaching a $100M valuation and is recommending customers migrate to rival Replit.",
-      "pubDate": "Sun, 06 Dec 2026 21:42:49 GMT",
+      "title": "NVIDIA offers researchers open models to adapt at NeurIPS",
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "description": "The NVIDIA Blog reports that at the NeurIPS machine learning conference in Sydney, NVIDIA is equipping researchers with open models they can own and adapt to tackle long-standing challenges in their fields.",
+      "pubDate": "Mon, 07 Dec 2026 22:09:17 GMT",
       "categories": [
         "AI",
-        "AI Application",
-        "Startup",
+        "Open Model",
+        "AI Research",
+        "Machine Learning Conference",
         "EVENT"
       ]
     },
     {
-      "title": "Datasette Apps let users build custom HTML+JS apps against their data inside Datasette",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "description": "The post announces Datasette Apps, HTML+JavaScript applications that run inside Datasette in a sandbox with controlled access to queries against attached databases. A video demo shows building a dashboard app over iNaturalist pelican sightings data.",
-      "pubDate": "Sun, 06 Dec 2026 21:40:29 GMT",
+      "title": "Willison builds a web app for live transcription with Cohere's new Transcribe 2 models.",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "description": "The uploader describes Cohere's release of Transcribe 2 speech-to-text models under Apache 2.0 and a web app, built with Claude's help, that adds live transcription, letting users upload or record audio against either model.",
+      "pubDate": "Mon, 07 Dec 2026 21:46:56 GMT",
       "categories": [
-        "Data management",
-        "Analytic layer",
+        "AI",
         "Interaction design",
-        "User Interface",
-        "Database",
+        "Speech-To-Text",
+        "Live Transcription",
+        "Web Application",
+        "AI Model",
+        "Open Source License",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Human babies outperform AI at language learning, The Conversation argues",
-      "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
-      "description": "The Conversation piece contends that making computers learn and use language the way humans do has failed as an engineering technique, contrasting human infant language acquisition with AI.",
-      "pubDate": "Sun, 06 Dec 2026 19:11:20 GMT",
+      "title": "Anthropic publishes pretraining loss curve as AI progress measure",
+      "link": "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports Anthropic disclosed a pretraining loss curve in a blog post by chief science officer Jared Kaplan, following OpenAI's similar release. The companies hope shared measures of AI progress could help determine when to slow model development so safety research can catch up.",
+      "pubDate": "Mon, 07 Dec 2026 21:31:49 GMT",
       "categories": [
         "AI",
-        "Language Learning",
-        "Human-AI Interaction",
-        "HYPE"
+        "Benchmarks",
+        "AI Safety",
+        "Pretraining Loss",
+        "EVENT"
       ]
     },
     {
-      "title": "Pangram CEO cautions against treating its AI detector as infallible",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "description": "TechCrunch reports that Pangram CEO Max Spero says it is a mistake to treat the startup's AI detection tool as infallible.",
-      "pubDate": "Sun, 06 Dec 2026 16:32:36 GMT",
+      "title": "TechCrunch reports Nvidia's secret Beijing deal aided Chinese AI labs",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "description": "TechCrunch reports that DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "pubDate": "Mon, 07 Dec 2026 21:23:35 GMT",
       "categories": [
         "AI",
-        "Reliability",
-        "AI Detection",
+        "Large Language Models",
+        "AI Policy",
+        "AI Chip",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "AWS adds training, deployment and observability to SageMaker HyperPod EKS",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "description": "The AWS Machine Learning Blog announces that SageMaker HyperPod now brings training job submission, model deployment, and observability into SageMaker Studio, letting data scientists submit PyTorch and Ray jobs and diagnose workloads without writing Kubernetes manifests or kubectl commands.",
+      "pubDate": "Mon, 07 Dec 2026 21:20:42 GMT",
+      "categories": [
+        "AI",
+        "Interaction design",
+        "Kubernetes",
+        "AI Model Training",
+        "Observability",
+        "Model Deployment",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "The Register covers Fujitsu LLM architecture claiming 10x speedup",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "description": "The Register's excerpt says Fujitsu's new LLM architecture promises a 10x speedup for context-heavy tasks, plus a new LLM touting Gemma 4-like performance.",
+      "pubDate": "Mon, 07 Dec 2026 20:36:00 GMT",
+      "categories": [
+        "AI",
+        "Inference Speedup",
+        "Model Architecture",
+        "Large Language Models",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "IEEE Spectrum profiles winners of the 2026 IEEE GenAI for Good Challenge",
+      "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "description": "IEEE Spectrum describes the 2026 GenAI for Good Challenge, run by IEEE and the ITU, in which teams built generative AI prototypes addressing UN-identified problems in agriculture, climate change, and health care, with winners announced at the AI for Good Global Summit in Geneva.",
+      "pubDate": "Mon, 07 Dec 2026 19:00:01 GMT",
+      "categories": [
+        "AI",
+        "Climate Change",
+        "Agriculture",
+        "AI Challenge",
+        "Health Care",
+        "Generative AI",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Databricks announces Beta of Vector Optimization for lakehouse vector search",
+      "link": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+      "description": "The Databricks Blog announces the Beta of Vector Optimization, which the vendor says uses a vector index to accelerate vector search in the lakehouse.",
+      "pubDate": "Mon, 07 Dec 2026 19:00:00 GMT",
+      "categories": [
+        "Data management",
+        "Context layer",
+        "Vector Index",
+        "Data Lakehouse",
+        "Vector Search",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "MIT Technology Review: AI's cryptography scare exposed a lasting communication problem",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "description": "MIT Technology Review, via its AI newsletter The Algorithm, argues that last week's cryptography scare around AI exposed a communication problem that is not going away, noting cryptography rarely makes headlines when it works.",
+      "pubDate": "Mon, 07 Dec 2026 18:28:21 GMT",
+      "categories": [
+        "AI",
+        "Cryptography",
+        "AI Communication",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Roboflow describes auto-labeling action recognition videos from plain-English step descriptions",
-      "link": "https://roboflow.com/blog/auto-label-for-action-recognition",
-      "description": "The uploader describes a Roboflow feature for labeling action recognition videos from plain-English step descriptions, with preview on 30 seconds, batch labeling, and segment review before training.",
-      "pubDate": "Sun, 06 Dec 2026 15:40:58 GMT",
+      "title": "Paradox admits undisclosed AI-assisted writing in Crusader Kings 3 after fan suspicion",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "description": "Ars Technica reports that the Crusader Kings 3 director admitted to undisclosed AI-assisted writing that led to low-quality text, after fans grew suspicious. The excerpt frames the admission as highlighting how Steam's AI disclosure rules can be insufficient.",
+      "pubDate": "Mon, 07 Dec 2026 17:52:54 GMT",
       "categories": [
         "AI",
-        "Platform",
-        "Auto Labeling",
-        "Video",
-        "Action Recognition",
-        "NEW_TOOL"
+        "Generative AI Writing",
+        "AI Disclosure",
+        "POLICY_REGULATION"
       ]
     },
     {
-      "title": "Roboflow explains spatial AI, its distinction from computer vision and physical AI, and world models",
-      "link": "https://roboflow.com/blog/spatial-ai",
-      "description": "The uploader describes an explainer on spatial AI, how it differs from computer vision and physical AI, and the world models behind it, plus building spatial AI apps with Roboflow.",
-      "pubDate": "Sun, 06 Dec 2026 15:31:05 GMT",
+      "title": "Roboflow explains locating defects on CPU-only edge devices with instance segmentation",
+      "link": "https://roboflow.com/blog/how-to-find-the-location-of-defects-at-the-edge-without-a-gpu",
+      "description": "The Roboflow blog post describes locating defects on CPU-only edge devices using instance segmentation, training RF-DETR, and deploying with Roboflow Inference and Workflows. The excerpt also promotes starting for free on the vendor's platform.",
+      "pubDate": "Mon, 07 Dec 2026 17:24:32 GMT",
       "categories": [
         "AI",
-        "Computer Vision",
-        "World Model",
-        "Physical AI",
-        "Spatial AI",
+        "Edge Device",
+        "Model Deployment",
+        "Instance Segmentation",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Gradient Flow argues against a single AI speed limit, citing pretraining loss as a progress measure",
-      "link": "https://gradientflow.com/the-case-against-a-single-ai-speed-limit/",
-      "description": "Gradient Flow discusses internal measurements shared by OpenAI's and Anthropic's chief scientists showing how successive model generations predict unseen data, arguing pretraining loss remains a useful progress measure as benchmarks become obsolete.",
-      "pubDate": "Sun, 06 Dec 2026 14:00:26 GMT",
+      "title": "LinkedIn post argues AI disambiguation needs layered knowledge: semantics, topics, metrics, definitions",
+      "link": "https://www.linkedin.com/posts/marcfdupuis_semantics-context-ontology-all-concepts-activity-7535752720797052929-IL-j",
+      "description": "A LinkedIn post by Marc Dupuis argues that for AI to disambiguate, it needs layers of knowledge, including the semantic layer covering what data means, topics, metrics, relationships, and business definitions.",
+      "pubDate": "Mon, 07 Dec 2026 17:10:56 GMT",
       "categories": [
         "AI",
-        "Pretraining Loss",
-        "Benchmarks",
-        "AI Progress Measurement",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "UK business secretary rejects calls to require independent testing of frontier AI models before release",
-      "link": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that UK business secretary Jonathan Reynolds said it would be 'counter-productive' to make independent testing of frontier AI models a legal requirement before release.",
-      "pubDate": "Sun, 06 Dec 2026 13:50:04 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "AI Policy",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Tidal to remove 29 million AI-generated songs and ban future uploads",
-      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "description": "WIRED reports that Tidal is about to scrub 29 million AI-generated songs from its platform and ban future uploads, described as part of an effort to appease artists and listeners.",
-      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
-      "categories": [
-        "AI",
-        "Platform",
-        "AI-Generated Music",
-        "Content Moderation",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues LLMs can draft ontologies but meaning must come from people.",
-      "link": "https://www.linkedin.com/posts/eaojnr_agenticai-ontologyengineering-aigrounding-activity-7535293220650430464-H1eo",
-      "description": "The LinkedIn post by Emmanuel A. Otchere claims LLMs are useful for drafting ontologies but that meaning must come from people, framing ontology as a way to align AI with human intent.",
-      "pubDate": "Sun, 06 Dec 2026 10:45:02 GMT",
-      "categories": [
         "Ontologies",
-        "AI",
-        "Human-AI Alignment",
-        "Large Language Models",
+        "Analytic layer",
+        "Semantic Layer",
+        "Business Definition",
+        "Disambiguation",
+        "Knowledge Layering",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "UK business secretary rejects calls for a new law to regulate AI",
-      "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "description": "Business secretary Jonathan Reynolds rejected calls for new AI legislation, arguing a law would be counterproductive and put British access to cutting-edge technology developed abroad at risk.",
-      "pubDate": "Sun, 06 Dec 2026 10:28:41 GMT",
+      "title": "AWS builds multi-tiered cache for document agents with Bedrock AgentCore and ElastiCache",
+      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "description": "The AWS Machine Learning Blog post describes a multi-tiered cache built on Amazon Bedrock AgentCore and Amazon ElastiCache for conversational document agents, which otherwise re-download, re-extract, and re-invoke vision models on every follow-up question. The post says each document is processed once and follow-up turns are served from cache at sub-millisecond latency.",
+      "pubDate": "Mon, 07 Dec 2026 17:08:31 GMT",
       "categories": [
+        "Context layer",
         "AI",
-        "AI Regulation",
-        "AI Policy",
-        "POLICY_REGULATION"
+        "Data management",
+        "Caching",
+        "Document Agent",
+        "Vision Model",
+        "Latency",
+        "NEW_TOOL"
       ]
     },
     {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "description": "CNBC reports that OpenAI and Anthropic said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased AI models, and are accelerating prevention efforts.",
-      "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+      "title": "LinkedIn discussion on Interoperable Context: MCP, AGENTS.md, Agent Skills alignment and portable context",
+      "link": "https://www.linkedin.com/posts/charleslamanna_interoperable-context-activity-7535752073146019840-xm-5",
+      "description": "A LinkedIn post by Charles Lamanna on Interoperable Context draws comments noting alignment of Microsoft, OpenAI, Notion, and NVIDIA around MCP, AGENTS.md, and Agent Skills, with discussion of standardizing skill permissions, tool boundaries, and portable state and memory across agent runtimes.",
+      "pubDate": "Mon, 07 Dec 2026 17:08:21 GMT",
       "categories": [
         "AI",
-        "AI Safety",
-        "Cryptography",
-        "AI Model",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "CNBC explores how AI is changing engineering's grunt work and whether it can ease the skills shortage",
-      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-      "description": "CNBC reports that increasing use of technologies like AI, drones and digital twins is changing the engineering profession, and asks whether automating grunt work could help solve the sector's skills shortage.",
-      "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
-      "categories": [
-        "AI",
-        "Skills Shortage",
-        "Digital Twins",
-        "Engineering Profession",
+        "Context layer",
+        "Standard",
+        "Interoperability",
+        "Agent",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Commentary urges mathematicians to embrace disruption as AI leads on proofs",
-      "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
-      "description": "A Financial Times opinion piece argues that as AI technology becomes first to produce mathematical proofs, mathematicians should treat moments of disruption as the right time to enter the field rather than retreat.",
-      "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
+      "title": "Meta announces contributing Velox execution engine to the Linux Foundation",
+      "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "description": "Meta's engineering blog announces that Velox, its open-source unified execution engine, is being released to the Linux Foundation. The post says the foundation provides resources and neutrality for the community and announces intent to launch a vendor-neutral Velox Foundation.",
+      "pubDate": "Mon, 07 Dec 2026 17:06:43 GMT",
       "categories": [
-        "AI",
-        "Artificial Intelligence",
-        "Disruption",
-        "Mathematical Proof",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Chipmakers SK Hynix and TSMC seek to reduce dependence on Nvidia",
-      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that SK Hynix and TSMC are seeking to reduce their dependence on Nvidia, which the excerpt says accounts for nearly a fifth of both companies' revenues.",
-      "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
-      "categories": [
-        "AI",
-        "Revenue Dependence",
-        "Chip Manufacturing",
+        "Data management",
+        "Analytic layer",
+        "Open Source",
+        "Query Engine",
         "EVENT"
       ]
     }
