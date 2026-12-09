@@ -1,212 +1,204 @@
 {
-  "generatedAt": "2026-12-09T03:43:34Z",
+  "generatedAt": "2026-12-09T20:47:43Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Earshot: browser-based on-device speech-to-text demo runs real-time transcription",
-      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "description": "Simon Willison describes how Robert Wittams ported Cohere Transcript 2 Nano to ONNX, quantized it to 4 bits (~290 MB), and ran real-time speech-to-text in a browser via WebAssembly, demonstrated in a Hugging Face Spaces demo that ran in Mobile Safari on an iPhone.",
-      "pubDate": "Tue, 08 Dec 2026 22:38:00 GMT",
+      "title": "EY poll: most workers say babysitting AI agents is more hassle than doing the job themselves",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+      "description": "The Register reports on an EY poll of 21,500 staff finding near-universal AI agent adoption but scant workflow redesign, with most workers saying supervising AI agents is more hassle than doing the job themselves. The Register notes EY is a consultancy keen to sell the fix.",
+      "pubDate": "Wed, 09 Dec 2026 17:18:49 GMT",
       "categories": [
         "AI",
-        "Interaction design",
-        "Speech-To-Text",
-        "On-Device AI",
-        "Web Browser",
-        "Quantization",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Odyssey achieves real-time world model inference on Amazon EC2 P6-B200 with AWS engineering",
-      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "description": "The AWS ML Blog describes how Odyssey, working with AWS Forward Deployed Engineering, migrated real-time world model inference from NVIDIA H100 to NVIDIA B200 on EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-      "pubDate": "Tue, 08 Dec 2026 21:36:23 GMT",
-      "categories": [
-        "AI",
-        "World Model",
-        "Hardware Migration",
-        "Real-Time Inference",
+        "Human-AI Interaction",
+        "Poll",
+        "AI Agents",
+        "Workflow Redesign",
         "FACT"
       ]
     },
     {
-      "title": "Amazon Transcribe launches synchronous TranscribeAudio API for second-level transcripts",
-      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "description": "The AWS ML Blog announces a synchronous transcription API, TranscribeAudio, that returns a full transcript in a single response within seconds with batch-level accuracy, without jobs, polling, or streaming connections.",
-      "pubDate": "Tue, 08 Dec 2026 21:31:51 GMT",
-      "categories": [
-        "AI",
-        "API",
-        "Transcription",
-        "Automatic Speech Recognition",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Fast Company explains ARTEX, the AI-powered hacking tool suspected in the UK DWP cyberattack",
-      "link": "https://www.fastcompany.com/91655107/artex-cybersecurity-explained?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company reports UK government insiders suspect ARTEX, a Chinese-developed AI-powered tool published on GitHub in July by developer Autumn-27, was behind an attack that knocked Department for Work and Pensions benefits systems offline for five days.",
-      "pubDate": "Tue, 08 Dec 2026 21:29:12 GMT",
-      "categories": [
-        "AI",
-        "AI Model",
-        "AI Agents",
-        "Red Teaming",
-        "Cybersecurity",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Roboflow introduces Evals for benchmarking and selecting vision workflows",
-      "link": "https://roboflow.com/blog/evals",
-      "description": "The Roboflow blog describes Roboflow Evals, a new tool for benchmarking workflows and finding the best one: users define the result they need, then work with an agent to test different solutions until one passes.",
-      "pubDate": "Tue, 08 Dec 2026 20:35:40 GMT",
+      "title": "Hugging Face blog post from IBM Research on CUGA agents that wake up, listen, act and report back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "description": "The Hugging Face blog lists an IBM Research post titled 'Agents That Wake Up: How CUGA Listens, Acts and Reports Back'. No excerpt is available, so the post's specific claims about the CUGA agent framework cannot be summarized from the provided data.",
+      "pubDate": "Wed, 09 Dec 2026 17:04:49 GMT",
       "categories": [
         "AI",
         "Context layer",
         "AI Agents",
-        "Vision Workflow",
-        "Benchmarks",
-        "NEW_TOOL"
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "Databricks blog details a sequel to an SQL-based npm supply chain malware scanner",
-      "link": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
-      "description": "The Databricks blog follows up on building an npm malware scanner on AWS, describing a fetcher and related components in a sequel to its SQL-based supply chain scanner post.",
-      "pubDate": "Tue, 08 Dec 2026 20:34:10 GMT",
+      "title": "FalkorDB: five Graph Hacks teams use citation graphs to trace what AI answers rest on",
+      "link": "https://www.falkordb.com/blog/retracted-papers-citation-graph-ai-agents/",
+      "description": "FalkorDB's blog describes five Graph Hacks teams walking citation graphs in FalkorDB to show what an AI answer rests on, including detection of reliance on retracted papers. The post presents their graph models, queries, demos and test limits.",
+      "pubDate": "Wed, 09 Dec 2026 17:00:00 GMT",
       "categories": [
-        "Data management",
-        "Malware Detection",
-        "Supply Chain Security",
-        "SQL",
+        "Knowledge graphs",
+        "AI",
+        "Context layer",
+        "AI Agents",
+        "Graph Analytics",
+        "Knowledge Graph",
+        "Citation Graph",
+        "Graph Databases",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "description": "TechCrunch reports that Concept raised $18M to teach AI agents to be good coworkers. A company representative told TechCrunch that agents today lack understanding of a company's mission, goals, and an employee's scope and role within the business.",
-      "pubDate": "Tue, 08 Dec 2026 20:32:13 GMT",
+      "title": "TechCrunch: Fig founder raises $41M for Hercules to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "description": "TechCrunch reports that the founder who sold Fig to Amazon has raised $41M for Hercules, backed by General Catalyst and a16z. The startup aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "pubDate": "Wed, 09 Dec 2026 17:00:00 GMT",
       "categories": [
         "AI",
-        "Context layer",
         "AI Agents",
-        "Funding",
-        "Organizational Context",
+        "Vibe Coding",
+        "Software Development",
         "EVENT"
       ]
     },
     {
-      "title": "Hugging Face blog post covers SPECTER3 embeddings for scientific search and patent retrieval",
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "description": "The Hugging Face blog lists a post on SPECTER3, described as embeddings for scientific search and patent retrieval. No excerpt is available, so the content itself could not be reviewed.",
-      "pubDate": "Tue, 08 Dec 2026 20:06:21 GMT",
+      "title": "The New Stack: JetBrains unveils Kite as Slack becomes a home for AI coding agents",
+      "link": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+      "description": "The New Stack reports that JetBrains unveiled Kite as part of its effort to make Air the hub for agentic software development across engineering teams, as Slack becomes a home for AI coding agents.",
+      "pubDate": "Wed, 09 Dec 2026 16:58:32 GMT",
       "categories": [
         "AI",
-        "Context layer",
-        "Embedding",
-        "Scientific Search",
-        "Patent Retrieval",
+        "Software Platform",
+        "Agentic Software Development",
+        "AI Coding Agents",
+        "Engineering Team Collaboration",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "LinkedIn post highlights OntologyBench, testing whether agents can build ontologies from raw enterprise data.",
-      "link": "https://www.linkedin.com/posts/sannawongtoropainen_ai-generated-ontologies-dont-seem-to-help-activity-7536158901897973760-lnws",
-      "description": "A LinkedIn post by Sanna Wong-Toropainen references OntologyBench, described as a benchmark testing whether agents can build an ontology from raw enterprise data and whether that ontology then helps them answer questions.",
-      "pubDate": "Tue, 08 Dec 2026 20:04:57 GMT",
+      "title": "Fast Company: Steam's Next Fest cancelled amid surge of AI-assisted game submissions",
+      "link": "https://www.fastcompany.com/91655112/steam-is-swamped-with-ai-submissions?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports Valve cancelled Steam's February 2027 Next Fest, citing a significant influx in new partner signups and a substantial increase in games and content. GameDiscoverCo's Simon Carless attributes a major influx of PC games to generative AI making game creation easier, with three to four times as many PC games released weekly as a year ago.",
+      "pubDate": "Wed, 09 Dec 2026 16:51:28 GMT",
       "categories": [
-        "Ontologies",
         "AI",
-        "Data management",
-        "Enterprise Data",
-        "AI Agents",
-        "Benchmarks",
-        "NEW_TOOL"
+        "Game Creation",
+        "Generative AI",
+        "Game Submission Surge",
+        "EVENT"
       ]
     },
     {
-      "title": "AWS blog details how CentralSquare builds and tests software with AI-driven development",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "description": "The AWS Machine Learning Blog describes how CentralSquare Technologies applied an AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock, including practices and where the approach did not fit.",
-      "pubDate": "Tue, 08 Dec 2026 19:52:51 GMT",
+      "title": "Sequoia-backed Astrocade says AI-generated games tripled it to 15M monthly users, raised $60M more",
+      "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "description": "TechCrunch reports that Astrocade, a Sequoia-backed startup letting anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, while Roblox and Google build rivals.",
+      "pubDate": "Wed, 09 Dec 2026 16:33:45 GMT",
       "categories": [
         "AI",
-        "Software Testing",
-        "AI Model",
-        "AI-Driven Development",
-        "Workshops",
+        "Interaction design",
+        "AI-Generated Game",
+        "User Growth",
+        "Startup Funding",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Neo4j engineer shows time-slice GDS projections for temporal graph analytics without rebuilding the graph",
+      "link": "https://medium.com/neo4j/if-i-could-turn-back-time-time-slice-gds-projections-without-rebuilding-the-graph-831445f2a0ef?source=rss----c0e10f7c3cc0---4",
+      "description": "The Neo4j Developer Blog article describes applying graph algorithms to a specific point in time using time-slice projections built with GDS filtering, contrasted with the default Cypher projection approach. The pattern is illustrated with account-to-account transfers and said to apply to any temporal relationship.",
+      "pubDate": "Wed, 09 Dec 2026 16:27:59 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Temporal Graph",
+        "Graph Analytics",
+        "Graph Projection",
+        "Graph Algorithm",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "description": "CNBC reports that Anthropic has restricted its Claude AI models from being used to break cryptography. The excerpt notes that Anthropic and OpenAI previously disclosed that their models had found weaknesses in some cryptography protecting the internet.",
-      "pubDate": "Tue, 08 Dec 2026 19:52:12 GMT",
+      "title": "MIT CSAIL AI sensor detects antidepressant use from breathing during sleep",
+      "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "description": "MIT News reports that an AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep. The excerpt says this could help clinicians spot a lapse in treatment before symptoms return.",
+      "pubDate": "Wed, 09 Dec 2026 16:25:00 GMT",
       "categories": [
         "AI",
+        "Sensor",
+        "Sleep",
         "AI Model",
-        "AI Safety",
-        "Cryptography",
-        "EVENT"
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "description": "Ars Technica reports a Microsoft executive's claim that AI models converse using a language humans do not understand. The executive reportedly floated pre-release testing or halting of models deemed too dangerous.",
-      "pubDate": "Tue, 08 Dec 2026 19:44:47 GMT",
+      "title": "Fast Company details lawsuits over a Canadian school shooter's 29,000 ChatGPT messages",
+      "link": "https://www.fastcompany.com/91655493/shooter-behind-school-massacre-canada-exchanged-29000-messages-chatgpt-what-reveal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "description": "Fast Company reports that lawsuits against OpenAI by survivors, victims' relatives, and the British Columbia government detail a teenager's 29,000 messages with ChatGPT, including fantasies of mass violence. OpenAI said ChatGPT rejected her prompts more than 1,800 times and sent 500 messages urging professional help.",
+      "pubDate": "Wed, 09 Dec 2026 16:20:20 GMT",
       "categories": [
         "AI",
-        "AI Model",
         "AI Safety",
-        "AI Regulation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "description": "Ars Technica reports the New York Times has filed a lawsuit over Grok, alleging it was designed to steal breaking news and reconstruct stories. The excerpt says the NYT wants all Grok models trained on its articles destroyed.",
-      "pubDate": "Tue, 08 Dec 2026 19:22:29 GMT",
-      "categories": [
-        "AI",
-        "News Content",
         "Litigation",
-        "AI Model",
         "POLICY_REGULATION"
       ]
     },
     {
-      "title": "Simon Willison quotes Anthropic's updated usage policy barring Claude cryptanalysis",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "description": "Simon Willison's weblog quotes Anthropic's announcement of updates to its Usage Policy and cyber safeguards for cryptanalysis. The quoted policy prohibits using Claude to develop novel or improved methods to break widely used cryptography.",
-      "pubDate": "Tue, 08 Dec 2026 19:17:25 GMT",
+      "title": "Mazda and OpenAI explore AI agents for automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "description": "OpenAI's news post describes Mazda and OpenAI exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
       "categories": [
         "AI",
-        "AI Safety",
-        "Cryptanalysis",
-        "Usage Policy",
-        "POLICY_REGULATION"
+        "Simulation",
+        "AI Agents",
+        "Automotive Design",
+        "EVENT"
       ]
     },
     {
-      "title": "AWS describes deploying AI agents with policy-governed isolation using Strands Box on Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-      "description": "The AWS Machine Learning Blog describes running Strands Box on Amazon Bedrock AgentCore so agents run in the same policy-governed sandbox locally and in production. The post walks through building an agent with the AgentCore CLI, testing locally, adding a GitHub tool through the gateway, and deploying to AgentCore runtime without the agent holding tool credentials.",
-      "pubDate": "Tue, 08 Dec 2026 19:17:05 GMT",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "description": "TechCrunch reports that YC-backed AgentPhone raised $4.5M for a service letting AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "pubDate": "Wed, 09 Dec 2026 15:25:26 GMT",
+      "categories": [
+        "AI",
+        "Messaging Platform",
+        "AI Agents",
+        "Funding Round",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "MIT Technology Review checks whether the influential AI 2027 doom forecast is tracking reality",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "description": "The outlet revisits the AI Futures Project's April 2025 report 'AI 2027,' which predicted AI development in extreme detail, and assesses how its forecasts have held up. Lead author Daniel Kokotajlo is a former OpenAI researcher with earlier prediction attempts.",
+      "pubDate": "Wed, 09 Dec 2026 14:54:05 GMT",
+      "categories": [
+        "AI",
+        "AI Forecasting",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Google's Gemini 'minis' agents work across Microsoft 365 and Slack with third-party models",
+      "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "description": "CNBC reports that Google's Gemini AI 'minis' agents operate across Microsoft 365 and Slack, and that Google will support models from OpenAI and Anthropic alongside its own models.",
+      "pubDate": "Wed, 09 Dec 2026 14:46:58 GMT",
       "categories": [
         "AI",
         "Context layer",
-        "Sandboxing",
         "AI Agents",
+        "Interoperability",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Databricks says Unity Gateway Smart Router cut coding agent costs by 50% in production",
+      "link": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+      "description": "The Databricks Blog describes how its Unity Gateway Smart Router reduced coding agent costs by 50% in production, citing customer interest in expanding access to coding agents. The excerpt is a feed entry, so details beyond the headline claim are limited.",
+      "pubDate": "Wed, 09 Dec 2026 14:46:05 GMT",
+      "categories": [
+        "AI",
         "Platform",
-        "Policy Governance",
-        "Credential Management",
-        "NEW_LEARNING"
+        "Cost Reduction",
+        "AI Agents",
+        "FACT"
       ]
     }
   ]
