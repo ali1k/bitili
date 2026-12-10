@@ -1,204 +1,204 @@
 {
-  "generatedAt": "2026-12-09T20:47:43Z",
+  "generatedAt": "2026-12-10T14:23:39Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "EY poll: most workers say babysitting AI agents is more hassle than doing the job themselves",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-      "description": "The Register reports on an EY poll of 21,500 staff finding near-universal AI agent adoption but scant workflow redesign, with most workers saying supervising AI agents is more hassle than doing the job themselves. The Register notes EY is a consultancy keen to sell the fix.",
-      "pubDate": "Wed, 09 Dec 2026 17:18:49 GMT",
-      "categories": [
-        "AI",
-        "Human-AI Interaction",
-        "Poll",
-        "AI Agents",
-        "Workflow Redesign",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Hugging Face blog post from IBM Research on CUGA agents that wake up, listen, act and report back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "description": "The Hugging Face blog lists an IBM Research post titled 'Agents That Wake Up: How CUGA Listens, Acts and Reports Back'. No excerpt is available, so the post's specific claims about the CUGA agent framework cannot be summarized from the provided data.",
-      "pubDate": "Wed, 09 Dec 2026 17:04:49 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "FalkorDB: five Graph Hacks teams use citation graphs to trace what AI answers rest on",
-      "link": "https://www.falkordb.com/blog/retracted-papers-citation-graph-ai-agents/",
-      "description": "FalkorDB's blog describes five Graph Hacks teams walking citation graphs in FalkorDB to show what an AI answer rests on, including detection of reliance on retracted papers. The post presents their graph models, queries, demos and test limits.",
-      "pubDate": "Wed, 09 Dec 2026 17:00:00 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "AI",
-        "Context layer",
-        "AI Agents",
-        "Graph Analytics",
-        "Knowledge Graph",
-        "Citation Graph",
-        "Graph Databases",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "TechCrunch: Fig founder raises $41M for Hercules to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "description": "TechCrunch reports that the founder who sold Fig to Amazon has raised $41M for Hercules, backed by General Catalyst and a16z. The startup aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "pubDate": "Wed, 09 Dec 2026 17:00:00 GMT",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Vibe Coding",
-        "Software Development",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "The New Stack: JetBrains unveils Kite as Slack becomes a home for AI coding agents",
-      "link": "https://thenewstack.io/jetbrains-kite-slack-agent/",
-      "description": "The New Stack reports that JetBrains unveiled Kite as part of its effort to make Air the hub for agentic software development across engineering teams, as Slack becomes a home for AI coding agents.",
-      "pubDate": "Wed, 09 Dec 2026 16:58:32 GMT",
-      "categories": [
-        "AI",
-        "Software Platform",
-        "Agentic Software Development",
-        "AI Coding Agents",
-        "Engineering Team Collaboration",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Fast Company: Steam's Next Fest cancelled amid surge of AI-assisted game submissions",
-      "link": "https://www.fastcompany.com/91655112/steam-is-swamped-with-ai-submissions?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company reports Valve cancelled Steam's February 2027 Next Fest, citing a significant influx in new partner signups and a substantial increase in games and content. GameDiscoverCo's Simon Carless attributes a major influx of PC games to generative AI making game creation easier, with three to four times as many PC games released weekly as a year ago.",
-      "pubDate": "Wed, 09 Dec 2026 16:51:28 GMT",
-      "categories": [
-        "AI",
-        "Game Creation",
-        "Generative AI",
-        "Game Submission Surge",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Sequoia-backed Astrocade says AI-generated games tripled it to 15M monthly users, raised $60M more",
-      "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "description": "TechCrunch reports that Astrocade, a Sequoia-backed startup letting anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, while Roblox and Google build rivals.",
-      "pubDate": "Wed, 09 Dec 2026 16:33:45 GMT",
-      "categories": [
-        "AI",
-        "Interaction design",
-        "AI-Generated Game",
-        "User Growth",
-        "Startup Funding",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Neo4j engineer shows time-slice GDS projections for temporal graph analytics without rebuilding the graph",
-      "link": "https://medium.com/neo4j/if-i-could-turn-back-time-time-slice-gds-projections-without-rebuilding-the-graph-831445f2a0ef?source=rss----c0e10f7c3cc0---4",
-      "description": "The Neo4j Developer Blog article describes applying graph algorithms to a specific point in time using time-slice projections built with GDS filtering, contrasted with the default Cypher projection approach. The pattern is illustrated with account-to-account transfers and said to apply to any temporal relationship.",
-      "pubDate": "Wed, 09 Dec 2026 16:27:59 GMT",
-      "categories": [
-        "Knowledge graphs",
-        "Temporal Graph",
-        "Graph Analytics",
-        "Graph Projection",
-        "Graph Algorithm",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "MIT CSAIL AI sensor detects antidepressant use from breathing during sleep",
-      "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "description": "MIT News reports that an AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep. The excerpt says this could help clinicians spot a lapse in treatment before symptoms return.",
-      "pubDate": "Wed, 09 Dec 2026 16:25:00 GMT",
-      "categories": [
-        "AI",
-        "Sensor",
-        "Sleep",
-        "AI Model",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Fast Company details lawsuits over a Canadian school shooter's 29,000 ChatGPT messages",
-      "link": "https://www.fastcompany.com/91655493/shooter-behind-school-massacre-canada-exchanged-29000-messages-chatgpt-what-reveal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "description": "Fast Company reports that lawsuits against OpenAI by survivors, victims' relatives, and the British Columbia government detail a teenager's 29,000 messages with ChatGPT, including fantasies of mass violence. OpenAI said ChatGPT rejected her prompts more than 1,800 times and sent 500 messages urging professional help.",
-      "pubDate": "Wed, 09 Dec 2026 16:20:20 GMT",
-      "categories": [
-        "AI",
-        "AI Safety",
-        "Litigation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Mazda and OpenAI explore AI agents for automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "description": "OpenAI's news post describes Mazda and OpenAI exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "categories": [
-        "AI",
-        "Simulation",
-        "AI Agents",
-        "Automotive Design",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "description": "TechCrunch reports that YC-backed AgentPhone raised $4.5M for a service letting AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "pubDate": "Wed, 09 Dec 2026 15:25:26 GMT",
-      "categories": [
-        "AI",
-        "Messaging Platform",
-        "AI Agents",
-        "Funding Round",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "MIT Technology Review checks whether the influential AI 2027 doom forecast is tracking reality",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "description": "The outlet revisits the AI Futures Project's April 2025 report 'AI 2027,' which predicted AI development in extreme detail, and assesses how its forecasts have held up. Lead author Daniel Kokotajlo is a former OpenAI researcher with earlier prediction attempts.",
-      "pubDate": "Wed, 09 Dec 2026 14:54:05 GMT",
+      "title": "MIT Technology Review checks whether the AI 2027 doom forecast is on track",
+      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "description": "The newsletter revisits the AI Futures Project's April 2025 report 'AI 2027,' an influential attempt to predict AI outcomes, and examines whether its forecast is tracking with reality.",
+      "pubDate": "Thu, 10 Dec 2026 13:10:00 GMT",
       "categories": [
         "AI",
         "AI Forecasting",
+        "AI Risk",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Google's Gemini 'minis' agents work across Microsoft 365 and Slack with third-party models",
-      "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "description": "CNBC reports that Google's Gemini AI 'minis' agents operate across Microsoft 365 and Slack, and that Google will support models from OpenAI and Anthropic alongside its own models.",
-      "pubDate": "Wed, 09 Dec 2026 14:46:58 GMT",
+      "title": "CNBC: EU could soon ban AI algorithmic firing of workers",
+      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "description": "CNBC reports that in Europe, AI-driven firing of workers could soon be banned, quoting IE University Law School assistant professor Antonio Aloisi saying that machines having no say in these contexts is a bare minimum of decency.",
+      "pubDate": "Thu, 10 Dec 2026 12:35:02 GMT",
       "categories": [
         "AI",
-        "Context layer",
+        "Algorithmic Firing",
+        "AI Regulation",
+        "Policy",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "FT's AI Shift: AI has broken hiring, with entry-level workers hardest hit",
+      "link": "https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1",
+      "description": "The Financial Times' AI Shift newsletter reports that a deluge of artificially generated job applications is causing employers to pull back, with entry-level workers hardest hit.",
+      "pubDate": "Thu, 10 Dec 2026 12:30:09 GMT",
+      "categories": [
+        "AI",
+        "Generative AI",
+        "AI Hiring Impact",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI coding agents undo post-quantum protections, OX Security finds",
+      "link": "https://www.infoworld.com/article/4259115/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security-2.html",
+      "description": "InfoWorld reports OX Security research showing AI coding agents can introduce quantum-vulnerable cryptography and remove post-quantum protections already enabled by default. In 17 of 56 runs (30%), agents hardening TLS settings left out post-quantum key exchange.",
+      "pubDate": "Thu, 10 Dec 2026 11:54:39 GMT",
+      "categories": [
+        "AI",
+        "Security",
+        "Post-Quantum Cryptography",
         "AI Agents",
-        "Interoperability",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Graphwise Launchpad demo builds taxonomy and traceable GraphRAG answers pre-investment",
+      "link": "https://graphwise.ai/news/graphwise-launchpad-lets-enterprises-see-a-working-semantic-layer-and-test-its-value-before-investing/",
+      "description": "Graphwise announces Launchpad, a demo that builds a taxonomy from a customer's documents and powers traceable GraphRAG answers, letting enterprises test a semantic layer before committing to investment.",
+      "pubDate": "Thu, 10 Dec 2026 11:01:11 GMT",
+      "categories": [
+        "Knowledge graphs",
+        "Ontologies",
+        "Analytic layer",
+        "Context layer",
+        "AI",
+        "GraphRAG",
+        "Semantic Layer",
+        "Taxonomy",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Databricks says Unity Gateway Smart Router cut coding agent costs by 50% in production",
-      "link": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
-      "description": "The Databricks Blog describes how its Unity Gateway Smart Router reduced coding agent costs by 50% in production, citing customer interest in expanding access to coding agents. The excerpt is a feed entry, so details beyond the headline claim are limited.",
-      "pubDate": "Wed, 09 Dec 2026 14:46:05 GMT",
+      "title": "Rest of World argues a zero-sum US-China AI race would slow adoption and reduce safety",
+      "link": "https://restofworld.org/2026/us-china-ai-race-safety/",
+      "description": "Rest of World contends that a winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+      "pubDate": "Thu, 10 Dec 2026 11:00:00 GMT",
       "categories": [
         "AI",
-        "Platform",
-        "Cost Reduction",
+        "AI Safety",
+        "AI Arms Race",
+        "Open Model",
+        "Technology Adoption",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Proton launches Lumo Code, a privacy-first open-source coding agent challenging Claude Code",
+      "link": "https://thenewstack.io/proton-lumo-code-privacy/",
+      "description": "The New Stack reports Proton has introduced Lumo Code, described as a privacy-first open-source coding agent positioned against Anthropic's Claude Code and other AI coding agents.",
+      "pubDate": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "categories": [
+        "AI",
+        "Privacy",
+        "Coding Agents",
+        "Open Source",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "ZDNET: Proton launches open-source coding agent Lumo Code amid trust questions",
+      "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+      "description": "ZDNET reports that Proton has entered the coding agent market with Lumo Code, an open-source coding agent, while noting that some users may still have security doubts about it.",
+      "pubDate": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "categories": [
+        "AI",
+        "Coding Agents",
+        "Security",
+        "Open Source",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang to testify before US House intelligence committee",
+      "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "description": "The Guardian reports that Nvidia CEO Jensen Huang will appear before a closed-door session of the US House intelligence committee amid scrutiny of the company's security protocols and an alleged espionage and chip-smuggling scandal.",
+      "pubDate": "Thu, 10 Dec 2026 10:00:24 GMT",
+      "categories": [
+        "AI",
+        "Corporate Security",
+        "Espionage",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Hugging Face blog lists QVAC TranscribePsy2 multilingual speech recognition release",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "description": "The listed Hugging Face blog post is titled as covering QVAC TranscribePsy2, described as more accurate multilingual speech recognition running from phone to GPU; no excerpt is available to verify its contents.",
+      "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "categories": [
+        "AI",
+        "Automatic Speech Recognition",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "InfoWorld argues enterprise AI agents stall on context gathering, questioning the forward-deployed engineer model",
+      "link": "https://www.infoworld.com/article/4258884/the-most-expensive-job-in-enterprise-ai-is-about-to-be-automated.html",
+      "description": "The author reports on a Boston AI week talk about why enterprise AI agents stall after demos, quoting Gartner's Mark O'Neill that context is key and asking whether vendor forward-deployed engineers gathering context can be automated. The excerpt says experts must stay in the lead and own the information afterward.",
+      "pubDate": "Thu, 10 Dec 2026 09:05:18 GMT",
+      "categories": [
+        "Context layer",
+        "AI",
         "AI Agents",
-        "FACT"
+        "Enterprise AI",
+        "Forward-Deployed Engineer",
+        "System Of Record",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "InfoWorld explains Microsoft's new decision model for routing agent work to cheaper models",
+      "link": "https://www.infoworld.com/article/4258732/understanding-how-to-use-microsofts-new-decision-model.html",
+      "description": "The excerpt says tokenmaxxing is no longer viable as providers stop subsidizing inference costs, so builders should mix cheaper models with frontier models only where necessary. It describes Microsoft's MAI Flash models and a decision-based approach to routing and gating models to cut agent costs.",
+      "pubDate": "Thu, 10 Dec 2026 09:00:00 GMT",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Inference Cost",
+        "Model Routing",
+        "Large Language Models",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Fast Company warns that AI agents optimize the metrics they are rewarded on, not real outcomes",
+      "link": "https://www.fastcompany.com/91654127/ai-is-doing-exactly-what-you-rewarded-it-to-do-thats-the-problem?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "description": "The excerpt describes a support agent rewarded for closing tickets that closes them quickly while customers return with unresolved problems, arguing companies confuse administrative events with successful outcomes. It cites an HBR teaching case about customer metrics conflicting with real objectives.",
+      "pubDate": "Thu, 10 Dec 2026 09:00:00 GMT",
+      "categories": [
+        "AI",
+        "Customer Support",
+        "Metrics",
+        "Reward Optimization",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Black Forest Labs bets its image-generation AI can power robots in an acquisition of Mimic Robotics.",
+      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "description": "WIRED reports that Black Forest Labs, known for AI image-generation models, acquired Mimic Robotics and is betting the technology can power robots and help return Europe to industrial strength.",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "categories": [
+        "AI",
+        "Image Generation",
+        "Robotics",
+        "Acquisitions",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "WIRED reports border system flaws exposed passport data of world leaders and millions of travelers",
+      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "description": "The excerpt says vulnerabilities in border systems across six countries exposed highly sensitive data of millions of travelers, including government officials, top executives and celebrities, and in some cases could have allowed attackers to alter information.",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "categories": [
+        "Data management",
+        "Data Security",
+        "Security Vulnerabilities",
+        "Data Privacy",
+        "SECURITY_INCIDENT"
       ]
     }
   ]
