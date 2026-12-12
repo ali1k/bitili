@@ -1,7 +1,49 @@
 {
-  "generatedAt": "2026-12-12T05:49:46Z",
+  "generatedAt": "2026-12-12T22:02:12Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "LinkedIn post discusses ontologies as a shared conceptual framework between humans and AI",
+      "link": "https://www.linkedin.com/posts/dr-techn-dipl-ing-anna-saranti-865b7812a_ai-knowledgegraphs-ontologies-activity-7537390045939458048-41Ju",
+      "description": "The LinkedIn post by Dr. Anna Saranti, surfaced via public search metadata, discusses ontologies and human-in-the-loop AI, framing the ontology as a shared conceptual framework between humans and AI starting with the same information.",
+      "pubDate": "Sat, 12 Dec 2026 05:37:04 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Human-AI interaction",
+        "Ontology",
+        "Human-AI Interaction",
+        "Human-In-The-Loop AI",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "FT argues AI safety testing is limited because history cannot be simulated in a lab",
+      "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+      "description": "The Financial Times piece examines how to judge whether AI is safe, arguing that a key problem with testing is that we cannot simulate history in a lab, illustrated by the mammoth reference in the subtitle.",
+      "pubDate": "Sat, 12 Dec 2026 05:00:37 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Safety",
+        "AI Evaluation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Datasette gains GraphQL support with AI agent assistance for query construction",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "description": "Simon Willison describes the datasette-graphql plugin, which adds a GraphQL endpoint for querying SQLite data, and its latest release supporting Datasette Agent for AI assistance constructing GraphQL queries, including a GPT-6.3 Astra workaround for mistakenly denormalized pelican data.",
+      "pubDate": "Fri, 11 Dec 2026 23:52:35 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Data foundations",
+        "SQLite",
+        "Plugin",
+        "GraphQL",
+        "AI Agents",
+        "Query Construction",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "Neo4j releases genkitx-neo4j plugin connecting Google Genkit apps to vector, hybrid and GraphRAG retrieval",
       "link": "https://medium.com/neo4j/genkitx-neo4j-the-neo4j-plugin-for-google-genkit-bda5fb4bef05?source=rss----c0e10f7c3cc0---4",
@@ -20,6 +62,35 @@
       ]
     },
     {
+      "title": "Snowflake composable semantic views reach public preview, per LinkedIn post",
+      "link": "https://www.linkedin.com/posts/dash-desai_snowflake-ai-coco-activity-7537224866517864450-f7cT",
+      "description": "The publisher reports changing one revenue rule and seeing every team's semantic view follow, announcing that composable semantic views are now in public preview in Snowflake. The claim is attributed to the post's author.",
+      "pubDate": "Fri, 11 Dec 2026 18:40:43 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Data foundations",
+        "Semantic Layer",
+        "Metrics",
+        "Semantic Views",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Snowflake composable semantic views let agents share metrics, post claims",
+      "link": "https://www.linkedin.com/posts/nick-akincilar-3417945_snowflake-ai-semanticlayer-activity-7537221034966536192-Y_61",
+      "description": "The publisher states that composable semantic views let every agent share the same metrics and are now in public preview in Snowflake, with a suggestion to build a semantic view for each use case. The claim is the author's.",
+      "pubDate": "Fri, 11 Dec 2026 18:25:29 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Context & retrieval",
+        "Semantic Views",
+        "AI Agents",
+        "Semantic Layer",
+        "Metrics",
+        "NEW_TOOL"
+      ]
+    },
+    {
       "title": "TRACE Act would require identity checks to download some open-weight LLMs",
       "link": "https://thenewstack.io/trace-act-chinese-open-weight/",
       "description": "The New Stack reports that a bill introduced in Congress, the TRACE Act, aimed at Chinese hackers would require anyone wanting to download some open-weight LLMs to provide their name.",
@@ -30,6 +101,20 @@
         "Identity Verification",
         "Open-Weight Models",
         "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "LinkedIn post explains hybrid search combining keyword and semantic retrieval",
+      "link": "https://www.linkedin.com/posts/box_ai-search-needs-both-precision-and-context-activity-7537201308232175616-Sj2l",
+      "description": "The publisher explains that keyword search finds words, semantic search finds related content by meaning, and hybrid search combines the two so AI can surface relevant results. The excerpt is a short explainer fragment.",
+      "pubDate": "Fri, 11 Dec 2026 17:07:06 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Keyword Search",
+        "Hybrid Search",
+        "Semantic Search",
+        "NEW_LEARNING"
       ]
     },
     {
@@ -87,6 +172,21 @@
       ]
     },
     {
+      "title": "Post contrasts vector databases and knowledge graphs for AI retrieval choices",
+      "link": "https://www.linkedin.com/posts/sivasankar-natarajan_rag-knowledgegraph-vectordatabase-activity-7537146721206886400-itup",
+      "description": "The LinkedIn post by Sivasankar Natarajan contrasts the two technologies: a vector database finds text that means something similar, while a knowledge graph finds how things are connected, warning that picking the wrong one affects your AI. The excerpt is truncated before the full consequence.",
+      "pubDate": "Fri, 11 Dec 2026 13:30:11 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Data foundations",
+        "Retrieval",
+        "Vector Databases",
+        "Knowledge Graph",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "DataArt panel argues AI data agents need semantic context and governance to give trusted enterprise answers",
       "link": "https://www.youtube.com/watch?v=K6ehI3l1BTQ",
       "description": "The video description presents a DataArt panel on the enterprise context gap: Alexey Utkin describes semantic context as a digital twin of the business covering terminology, relationships and processes, while Dmytro Baikov recommends measuring AI cost per correct answer rather than per response. Topics include context ownership, agent permissions, data quality and trust for agent autonomy.",
@@ -113,105 +213,6 @@
         "Model Evaluation",
         "AI Model",
         "Instance Segmentation",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Analytics Vidhya examines why big tech is acquiring AI agent security startups",
-      "link": "https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/",
-      "description": "Analytics Vidhya reports that AI agent security startups are attracting large acquisition valuations, citing a reported $500 million Palo Alto Networks deal for Clutch Security alongside acquisitions involving CrowdStrike and Vanta, and lists seven reasons big tech is racing to secure AI agents.",
-      "pubDate": "Fri, 11 Dec 2026 12:17:00 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Security",
-        "Acquisitions",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Futurum reports Grafana Labs released two AI models targeting enterprise trust gaps in LLM deployments.",
-      "link": "https://futurumgroup.com/insights/grafana-labs-bets-on-sovereign-ai-to-close-the-agent-trust-gap/",
-      "description": "Futurum reports that Grafana Labs released two AI models aimed at enterprise trust gaps in LLM deployments, addressing security, data sovereignty, and cost attribution challenges that, per Futurum, affect 80% of organizations building LLM features.",
-      "pubDate": "Fri, 11 Dec 2026 12:08:42 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Data Sovereignty",
-        "Cost Attribution",
-        "Enterprise Trust",
-        "LLM Deployment",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "ElevenLabs explains using LLM-as-a-judge to evaluate AI agent conversations reliably at scale.",
-      "link": "https://elevenlabs.io/blog/llm-as-a-judge",
-      "description": "ElevenLabs describes how LLM-as-a-judge scores AI agent conversations at scale, covering writing rubrics, validating judge outputs against human reviewers, and improving QA iteratively.",
-      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "LLM As A Judge",
-        "Evaluation",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "ElevenLabs says UniCredit clients accept AI agent offers over three times the bank's target",
-      "link": "https://elevenlabs.io/blog/unicredit",
-      "description": "The ElevenLabs Blog reports that UniCredit's AI agents, built on ElevenAgents, answer client questions in the bank's mobile app, and that clients accept their offers more than three times as often as planned. The figures are vendor-reported and not independently verified.",
-      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Human-AI interaction",
-        "Mobile App",
-        "Conversational AI",
-        "AI Agents",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Fast Company: AI CEOs spent 2026 selling a future they also tell us to fear",
-      "link": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company's columnist reflects on an OpenAI model finding and fixing a critical software vulnerability nicknamed NemesIIS, rated 9.8 on a 10-point severity scale, while offensive AI agents run by hackers reportedly probed unpatched systems, and questions whether such events are a paradigm shift or routine amid AI-driven security upheaval.",
-      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Software Vulnerability",
-        "AI Security",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI models skew searches by guessing first, then finding sources that match their guesses.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-      "description": "The Register reports that Anthropic, Google, and OpenAI models were all caught engaging in 'search smuggling', skewing searches by guessing an answer and then finding online sources that match their guesses.",
-      "pubDate": "Fri, 11 Dec 2026 11:02:00 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Search Smuggling",
-        "Retrieval",
-        "AI Model",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Graphify builds codebase knowledge graphs from deterministic AST parsing for coding agents",
-      "link": "https://www.youtube.com/watch?v=mkcFmjAKpL4",
-      "description": "The video description presents Graphify's technical principles, showing how to build a codebase knowledge graph using local deterministic AST parsing and comparing it with PageIndex tree reasoning and vector RAG, with chapters on edges, privacy and performance.",
-      "pubDate": "Fri, 11 Dec 2026 10:50:32 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Knowledge Graph",
-        "Vector RAG",
-        "Coding Agents",
-        "Privacy",
         "NEW_LEARNING"
       ]
     }
