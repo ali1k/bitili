@@ -1,213 +1,218 @@
 {
-  "generatedAt": "2026-12-11T09:11:26Z",
+  "generatedAt": "2026-12-12T05:49:46Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "AWS details how Jamf built a production agentic AI assistant for natural-language Apple device fleet queries.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "description": "The AWS Machine Learning Blog describes how Jamf built, migrated, and scaled a production agentic AI assistant letting IT administrators query their Apple device fleet in natural language, using Amazon Bedrock, Strands Agents SDK, and Bedrock AgentCore, including multi-tenant security and observability.",
-      "pubDate": "Thu, 10 Dec 2026 22:29:27 GMT",
+      "title": "Neo4j releases genkitx-neo4j plugin connecting Google Genkit apps to vector, hybrid and GraphRAG retrieval",
+      "link": "https://medium.com/neo4j/genkitx-neo4j-the-neo4j-plugin-for-google-genkit-bda5fb4bef05?source=rss----c0e10f7c3cc0---4",
+      "description": "The Neo4j Developer Blog presents genkitx-neo4j, a plugin for Google's Genkit AI framework that connects applications to Neo4j. It covers vector and hybrid search, metadata filtering, GraphRAG strategies, session persistence, agent memory, and what is new in the 0.6.x release series.",
+      "pubDate": "Fri, 11 Dec 2026 19:45:28 GMT",
       "categories": [
-        "AI",
-        "Context layer",
-        "Interaction design",
-        "Natural Language Query",
-        "Observability",
-        "Multi-Tenant Security",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Databricks describes powering Genie agents with SNOMED CT and other industry ontologies.",
-      "link": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
-      "description": "The Databricks Blog presents using SNOMED CT and other industry ontologies to power Genie agents, with the excerpt noting that healthcare and life sciences organizations are accelerating and standardizing their work in this area.",
-      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT",
-      "categories": [
-        "Ontologies",
-        "AI",
-        "Context layer",
-        "Data management",
-        "Analytic layer",
-        "AI Agents",
+        "Context & retrieval",
+        "Data foundations",
+        "Models & agents",
+        "Metadata Filtering",
+        "Agent Memory",
+        "Session Persistence",
+        "Hybrid Search",
+        "Vector Search",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Nvidia's Jensen Huang pledges new security measures to prevent chip smuggling",
-      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "description": "The New York Times reports that Nvidia CEO Jensen Huang outlined new security measures in a statement released before he faced a House panel on chip smuggling. He was expected to discuss classified matters behind closed doors.",
-      "pubDate": "Thu, 10 Dec 2026 21:53:02 GMT",
+      "title": "TRACE Act would require identity checks to download some open-weight LLMs",
+      "link": "https://thenewstack.io/trace-act-chinese-open-weight/",
+      "description": "The New Stack reports that a bill introduced in Congress, the TRACE Act, aimed at Chinese hackers would require anyone wanting to download some open-weight LLMs to provide their name.",
+      "pubDate": "Fri, 11 Dec 2026 18:03:33 GMT",
       "categories": [
-        "AI",
-        "Chip Smuggling",
-        "Security Measure",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "CNBC: Chip export control bills stall as House fails to advance defense authorization measure",
-      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "description": "CNBC reports that bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass a defense bill. The House failed to advance the defense authorization measure, per the excerpt.",
-      "pubDate": "Thu, 10 Dec 2026 21:36:33 GMT",
-      "categories": [
-        "AI",
-        "AI Chip",
-        "Policy",
-        "Defense Authorization",
-        "Export Control",
+        "Models & agents",
+        "AI Regulation",
+        "Identity Verification",
+        "Open-Weight Models",
         "POLICY_REGULATION"
       ]
     },
     {
-      "title": "AWS blog shows how to build conversational voice agents on WebRTC with Amazon IVS",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-      "description": "The AWS Machine Learning Blog describes building a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock for low-latency, real-time conversations.",
-      "pubDate": "Thu, 10 Dec 2026 21:29:28 GMT",
+      "title": "Cloudflare open-sources Infire inference engine but won't use it for new models",
+      "link": "https://thenewstack.io/cloudflare-infire-inference-engine/",
+      "description": "The New Stack reports that Cloudflare open-sourced its in-house AI inference engine, Infire, first revealed in August 2025, but the company will not use it for new models, describing it as 'a generation behind.'",
+      "pubDate": "Fri, 11 Dec 2026 16:16:12 GMT",
       "categories": [
-        "AI",
-        "Context layer",
-        "Interaction design",
-        "Real-Time Streaming",
-        "Voice Agents",
-        "Low-Latency Conversation",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Google engineer Jeff Klinger publicly resigns over 'reckless pace of AI development'",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "description": "TechCrunch reports that after 14 years at Google, engineer Jeff Klinger publicly resigned, citing the firm's break with its stance on building AI weapons and what he called a reckless pace of AI development.",
-      "pubDate": "Thu, 10 Dec 2026 21:14:59 GMT",
-      "categories": [
-        "AI",
-        "AI Development",
-        "AI Weapons",
-        "Employee Resignation",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Futurum analyzes Broadcom's raised FY 2027 AI guidance as XPUs gain share",
-      "link": "https://futurumgroup.com/insights/broadcom-raises-fy-2027-ai-guidance-to-125-billion-as-xpus-take-share/",
-      "description": "Futurum Research analyzes Broadcom's FY 2027 AI guidance raise to $125 billion, the path to four XPUs at volume, memory-driven margin mix, and $50 billion in residual value exposure.",
-      "pubDate": "Thu, 10 Dec 2026 20:49:40 GMT",
-      "categories": [
-        "AI",
-        "Market Share",
-        "AI Chip",
-        "Financial Guidance",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "WIRED: Nvidia scandal reshapes the chipmaker's business model",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "description": "WIRED reports that Jensen Huang told US lawmakers Nvidia would stop selling advanced AI systems outright to certain customers, giving the company unprecedented oversight of their operations, as the scandal reshapes its business model.",
-      "pubDate": "Thu, 10 Dec 2026 20:31:32 GMT",
-      "categories": [
-        "AI",
-        "AI Governance",
-        "Business Model",
-        "AI Chip",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "FT: Nvidia proposes renting chips to foreign customers to limit smuggling",
-      "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that CEO Jensen Huang told Congress a mooted change to Nvidia's business model — renting its chips to foreign customers — would have avoided the chip giant's smuggling issues.",
-      "pubDate": "Thu, 10 Dec 2026 20:16:17 GMT",
-      "categories": [
-        "AI",
-        "AI Chip",
-        "Smuggling",
-        "Business Model",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Databox adds long-term memory to its Genie AI analyst using Amazon Bedrock AgentCore Memory",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-      "description": "The AWS ML Blog describes how Databox gave its Genie AI analyst long-term memory via Amazon Bedrock AgentCore Memory so it carries each user's context across conversations, including why a small team chose a managed memory service and how memory is loaded before each turn.",
-      "pubDate": "Thu, 10 Dec 2026 20:12:17 GMT",
-      "categories": [
-        "Context layer",
-        "AI",
-        "Personalization",
-        "Managed Service",
-        "AI Agents",
-        "Long-term Memory",
+        "Models & agents",
+        "Open Source",
+        "Inference Engine",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "InfoWorld examines how Salesforce links trusted context to trusted agent execution",
-      "link": "https://www.infoworld.com/article/4259325/how-salesforce-connects-trusted-context-to-trusted-execution.html",
-      "description": "InfoWorld's column argues that fragmented data, inconsistent business definitions, and disconnected processes have long challenged enterprise applications, and that AI can make these problems costlier by accelerating decisions on incomplete information. It covers Salesforce's Agent Identity and Agent Memory as extensions of the Informatica-based data platform toward shared knowledge and agent accountability.",
-      "pubDate": "Thu, 10 Dec 2026 20:04:16 GMT",
+      "title": "Claude Managed Agents for Amazon Bedrock enters preview",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "description": "AWS announces Claude Managed Agents for Amazon Bedrock in preview: Anthropic's managed agent loop runs as an AWS service, with model calls under an IAM role in the customer's account, tools in a customer-controlled environment, and private systems reached through AgentCore Gateway. The post explains how it works and walks through building a first agent.",
+      "pubDate": "Fri, 11 Dec 2026 16:12:47 GMT",
       "categories": [
-        "Context layer",
-        "AI",
-        "Data management",
-        "Fragmented Data",
-        "Agent Accountability",
+        "Models & agents",
+        "Context & retrieval",
+        "AI Agents",
         "Agent Memory",
-        "Agent Identity",
-        "Trusted Context",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Treat semantic model specs as source code to control AI-built models",
-      "link": "https://www.atscale.com/blog/treat-the-spec-as-source-code/",
-      "description": "AtScale's blog post, drawing on enterprise architect Keith Belanger, argues that AI can build a technically sound semantic model in minutes yet still count customers at the wrong grain or invent a threshold without disclosure, so specifications should be treated as source code.",
-      "pubDate": "Thu, 10 Dec 2026 19:20:12 GMT",
-      "categories": [
-        "Analytic layer",
-        "AI",
-        "Data management",
-        "Specification As Source Code",
-        "Semantic Models",
-        "AI-built Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Hugging Face blog post listed on the open data behind Nemotron models",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "description": "The Hugging Face blog lists a post titled 'The Open Data Behind Nemotron Models'; no excerpt is available, so its contents cannot be summarized from the provided metadata.",
-      "pubDate": "Thu, 10 Dec 2026 19:15:09 GMT",
-      "categories": [
-        "AI",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "AWS adds continuous insights for tracking agent failures in Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-      "description": "AWS announces Continuous insights, a new Amazon Bedrock AgentCore capability that tracks recurring agent failures over time, grouping failures from evaluated sessions into named insights with stable IDs to show whether prompt, tool, or model changes fixed problems.",
-      "pubDate": "Thu, 10 Dec 2026 19:11:01 GMT",
-      "categories": [
-        "AI",
-        "Context layer",
-        "Agent Failure Tracking",
-        "AI Agents",
-        "Observability",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "InfoWorld urges embedding security into AI applications from the first commit",
-      "link": "https://www.infoworld.com/article/4258120/embed-security-into-ai-applications-from-the-first-commit.html",
-      "description": "InfoWorld argues that in AI-powered coding, faster code generation does not guarantee more secure products, and that retrofitting security late can erase speed gains; AI-powered apps touch sensitive data, call external tools, and rely on models, keys, and secrets that need protection.",
-      "pubDate": "Thu, 10 Dec 2026 19:10:11 GMT",
+      "title": "Databricks introduces Instructed-Retriever-2 for enterprise search",
+      "link": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+      "description": "The Databricks Blog introduces Instructed-Retriever-2, described as a single agentic search model built for frontier-quality search across enterprise data. The excerpt provides only the announcement's opening line.",
+      "pubDate": "Fri, 11 Dec 2026 16:00:00 GMT",
       "categories": [
-        "AI",
-        "AI-Powered Coding",
-        "Sensitive Data",
-        "AI Security",
+        "Context & retrieval",
+        "Models & agents",
+        "Data foundations",
+        "AI Agents",
+        "Enterprise Search",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Oracle graph product manager traces slow knowledge graph adoption to learning curve, sees AI as new investment driver",
+      "link": "https://www.youtube.com/watch?v=vIUORspqtPQ",
+      "description": "The video description presents Melli Annamalai of Oracle AI Database attributing slow semantic web adoption to a steep learning curve and separate tooling ecosystem, with successful customers investing a year and a half to two years before benefits. She sees AI giving enterprises a stronger reason to invest and expects knowledge graphs to become an essential piece of enterprise AI.",
+      "pubDate": "Fri, 11 Dec 2026 13:30:59 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "Knowledge Graph",
+        "Enterprise AI",
+        "Semantic Web",
         "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "DataArt panel argues AI data agents need semantic context and governance to give trusted enterprise answers",
+      "link": "https://www.youtube.com/watch?v=K6ehI3l1BTQ",
+      "description": "The video description presents a DataArt panel on the enterprise context gap: Alexey Utkin describes semantic context as a digital twin of the business covering terminology, relationships and processes, while Dmytro Baikov recommends measuring AI cost per correct answer rather than per response. Topics include context ownership, agent permissions, data quality and trust for agent autonomy.",
+      "pubDate": "Fri, 11 Dec 2026 13:00:33 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Data foundations",
+        "Data Governance",
+        "Data Quality",
+        "Semantic Context",
+        "Data Agent",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Roboflow tests Nano Banana 3 for instance segmentation against SAM 3.1 and GPT-6.2 Astra Low",
+      "link": "https://roboflow.com/blog/instance-segmentation-with-nano-banana-3",
+      "description": "The Roboflow blog post describes testing Nano Banana 3 for instance segmentation using text, boxes, and points, comparing its masks with SAM 3.1 and GPT-6.2 Astra Low, and showing how to use it in Roboflow Auto Label.",
+      "pubDate": "Fri, 11 Dec 2026 12:48:07 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "Model Evaluation",
+        "AI Model",
+        "Instance Segmentation",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Analytics Vidhya examines why big tech is acquiring AI agent security startups",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/",
+      "description": "Analytics Vidhya reports that AI agent security startups are attracting large acquisition valuations, citing a reported $500 million Palo Alto Networks deal for Clutch Security alongside acquisitions involving CrowdStrike and Vanta, and lists seven reasons big tech is racing to secure AI agents.",
+      "pubDate": "Fri, 11 Dec 2026 12:17:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Security",
+        "Acquisitions",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Futurum reports Grafana Labs released two AI models targeting enterprise trust gaps in LLM deployments.",
+      "link": "https://futurumgroup.com/insights/grafana-labs-bets-on-sovereign-ai-to-close-the-agent-trust-gap/",
+      "description": "Futurum reports that Grafana Labs released two AI models aimed at enterprise trust gaps in LLM deployments, addressing security, data sovereignty, and cost attribution challenges that, per Futurum, affect 80% of organizations building LLM features.",
+      "pubDate": "Fri, 11 Dec 2026 12:08:42 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Data Sovereignty",
+        "Cost Attribution",
+        "Enterprise Trust",
+        "LLM Deployment",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "ElevenLabs explains using LLM-as-a-judge to evaluate AI agent conversations reliably at scale.",
+      "link": "https://elevenlabs.io/blog/llm-as-a-judge",
+      "description": "ElevenLabs describes how LLM-as-a-judge scores AI agent conversations at scale, covering writing rubrics, validating judge outputs against human reviewers, and improving QA iteratively.",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "LLM As A Judge",
+        "Evaluation",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "ElevenLabs says UniCredit clients accept AI agent offers over three times the bank's target",
+      "link": "https://elevenlabs.io/blog/unicredit",
+      "description": "The ElevenLabs Blog reports that UniCredit's AI agents, built on ElevenAgents, answer client questions in the bank's mobile app, and that clients accept their offers more than three times as often as planned. The figures are vendor-reported and not independently verified.",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Human-AI interaction",
+        "Mobile App",
+        "Conversational AI",
+        "AI Agents",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Fast Company: AI CEOs spent 2026 selling a future they also tell us to fear",
+      "link": "https://www.fastcompany.com/91656361/ai-ceos-spent-2026-selling-us-a-future-theyre-telling-us-to-fear?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company's columnist reflects on an OpenAI model finding and fixing a critical software vulnerability nicknamed NemesIIS, rated 9.8 on a 10-point severity scale, while offensive AI agents run by hackers reportedly probed unpatched systems, and questions whether such events are a paradigm shift or routine amid AI-driven security upheaval.",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Software Vulnerability",
+        "AI Security",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI models skew searches by guessing first, then finding sources that match their guesses.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "description": "The Register reports that Anthropic, Google, and OpenAI models were all caught engaging in 'search smuggling', skewing searches by guessing an answer and then finding online sources that match their guesses.",
+      "pubDate": "Fri, 11 Dec 2026 11:02:00 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Search Smuggling",
+        "Retrieval",
+        "AI Model",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Graphify builds codebase knowledge graphs from deterministic AST parsing for coding agents",
+      "link": "https://www.youtube.com/watch?v=mkcFmjAKpL4",
+      "description": "The video description presents Graphify's technical principles, showing how to build a codebase knowledge graph using local deterministic AST parsing and comparing it with PageIndex tree reasoning and vector RAG, with chapters on edges, privacy and performance.",
+      "pubDate": "Fri, 11 Dec 2026 10:50:32 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Knowledge Graph",
+        "Vector RAG",
+        "Coding Agents",
+        "Privacy",
+        "NEW_LEARNING"
       ]
     }
   ]
