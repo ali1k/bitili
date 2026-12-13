@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-12T22:02:12Z",
+  "generatedAt": "2026-12-13T13:20:05Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders urge lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "description": "Former safety employees at OpenAI and Anthropic are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined safety efforts, per TechCrunch.",
+      "pubDate": "Sat, 12 Dec 2026 18:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Policy",
+        "AI Safety",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "RAG failures often trace back to database problems, not the model itself",
+      "link": "https://thenewstack.io/rag-failures-database-problems/",
+      "description": "The article argues that when a RAG assistant gives confident but wrong answers, teams' first instinct to blame the model is misplaced, framing the failure as rooted in database problems such as stale or deleted documents still being quoted.",
+      "pubDate": "Sat, 12 Dec 2026 16:20:00 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Data foundations",
+        "Database",
+        "Retrieval-Augmented Generation",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Jen Easterly describes AI security risks as creating a 'closing window of peril'",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "description": "Former CISA chief Jen Easterly tells WIRED how she is thinking about the current moment of hacks, outages, and fear, framing AI security risks as a 'closing window of peril'.",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Security",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Tracing how US and Chinese LLM architectures borrow and build on each other's ideas",
+      "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "description": "Sebastian Raschka's piece examines where components in modern LLM architectures came from and how these ideas traveled between US and Chinese research labs.",
+      "pubDate": "Sat, 12 Dec 2026 12:21:28 GMT",
+      "categories": [
+        "Models & agents",
+        "Large Language Models",
+        "Model Architecture",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "LinkedIn post discusses ontologies as a shared conceptual framework between humans and AI",
       "link": "https://www.linkedin.com/posts/dr-techn-dipl-ing-anna-saranti-865b7812a_ai-knowledgegraphs-ontologies-activity-7537390045939458048-41Ju",
@@ -154,66 +202,6 @@
         "AI Agents",
         "Enterprise Search",
         "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Oracle graph product manager traces slow knowledge graph adoption to learning curve, sees AI as new investment driver",
-      "link": "https://www.youtube.com/watch?v=vIUORspqtPQ",
-      "description": "The video description presents Melli Annamalai of Oracle AI Database attributing slow semantic web adoption to a steep learning curve and separate tooling ecosystem, with successful customers investing a year and a half to two years before benefits. She sees AI giving enterprises a stronger reason to invest and expects knowledge graphs to become an essential piece of enterprise AI.",
-      "pubDate": "Fri, 11 Dec 2026 13:30:59 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "Knowledge Graph",
-        "Enterprise AI",
-        "Semantic Web",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post contrasts vector databases and knowledge graphs for AI retrieval choices",
-      "link": "https://www.linkedin.com/posts/sivasankar-natarajan_rag-knowledgegraph-vectordatabase-activity-7537146721206886400-itup",
-      "description": "The LinkedIn post by Sivasankar Natarajan contrasts the two technologies: a vector database finds text that means something similar, while a knowledge graph finds how things are connected, warning that picking the wrong one affects your AI. The excerpt is truncated before the full consequence.",
-      "pubDate": "Fri, 11 Dec 2026 13:30:11 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Data foundations",
-        "Retrieval",
-        "Vector Databases",
-        "Knowledge Graph",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "DataArt panel argues AI data agents need semantic context and governance to give trusted enterprise answers",
-      "link": "https://www.youtube.com/watch?v=K6ehI3l1BTQ",
-      "description": "The video description presents a DataArt panel on the enterprise context gap: Alexey Utkin describes semantic context as a digital twin of the business covering terminology, relationships and processes, while Dmytro Baikov recommends measuring AI cost per correct answer rather than per response. Topics include context ownership, agent permissions, data quality and trust for agent autonomy.",
-      "pubDate": "Fri, 11 Dec 2026 13:00:33 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Data foundations",
-        "Data Governance",
-        "Data Quality",
-        "Semantic Context",
-        "Data Agent",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Roboflow tests Nano Banana 3 for instance segmentation against SAM 3.1 and GPT-6.2 Astra Low",
-      "link": "https://roboflow.com/blog/instance-segmentation-with-nano-banana-3",
-      "description": "The Roboflow blog post describes testing Nano Banana 3 for instance segmentation using text, boxes, and points, comparing its masks with SAM 3.1 and GPT-6.2 Astra Low, and showing how to use it in Roboflow Auto Label.",
-      "pubDate": "Fri, 11 Dec 2026 12:48:07 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Model Evaluation",
-        "AI Model",
-        "Instance Segmentation",
-        "NEW_LEARNING"
       ]
     }
   ]
