@@ -1,7 +1,114 @@
 {
-  "generatedAt": "2026-12-13T13:20:05Z",
+  "generatedAt": "2026-12-14T07:48:36Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Simon Willison finds OpenAI's new GPT-6.3 Astra impressive at 2D/3D animation and modeling.",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "description": "Simon Willison writes that OpenAI's GPT-6.3 Astra, generally available for about 48 hours, shows notable talent for 2D and 3D animation and modeling. He shares his own experiments, including a deliberately 'AI-slop' video prompt, and digs into how it achieved these results.",
+      "pubDate": "Sun, 13 Dec 2026 22:16:51 GMT",
+      "categories": [
+        "Models & agents",
+        "2D Animation",
+        "3D Modeling",
+        "Prompt Engineering",
+        "AI Model",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Post claims a year of incidents reviewed against OWASP Top 10 for Agentic Applications",
+      "link": "https://www.linkedin.com/posts/jsotiropoulos_agenticai-aisecurity-owasp-activity-7537895822957379585-lbEw",
+      "description": "The LinkedIn post by John Sotiropoulos describes reviewing a year of incidents and references the OWASP Top 10 for Agentic Applications, citing overlapping waves of attacks on deployed agents, AI-assisted cybercrime, and agentic escapes.",
+      "pubDate": "Sun, 13 Dec 2026 15:06:51 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "AI Security",
+        "Agent Swarm",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Microsoft's AI risk warning highlights 'neuralese', AI-invented language beyond human comprehension",
+      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "description": "CNBC reports that Microsoft's recent warning about mounting AI risks included the term 'neuralese', described as AI invention of language beyond human comprehension, and examines why Microsoft is worried about how AI agents communicate.",
+      "pubDate": "Sun, 13 Dec 2026 14:50:37 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "AI Risk",
+        "Neuralese",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Tutorial builds a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+      "link": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/",
+      "description": "The New Stack describes building a zero-shot time series forecast using Chronos-2 with InfluxDB 3, framed around Texas grid electricity demand reaching a record 91.1 GW on July 22.",
+      "pubDate": "Sun, 13 Dec 2026 14:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Analytics & metrics",
+        "Database",
+        "Forecasting",
+        "Zero-Shot Learning",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "WIRED hands-on: Google's Nano Banana 3 brings precise AI image editing",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "description": "WIRED reports trying Google's Nano Banana 3 image model, which lets users adjust lighting, separate layers, and edit text with surgical precision, making it easier to pass off synthetic tweaks as real.",
+      "pubDate": "Sun, 13 Dec 2026 11:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Generative AI",
+        "Image Editing",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Post distinguishes ontologies derived from data structures from ontologies of the business domain",
+      "link": "https://www.linkedin.com/posts/makostamas_ontologies-dataagents-knowledgegraphs-activity-7537833700252782592-5_gX",
+      "description": "In a LinkedIn post, Tamás Diósi-Mákos argues for distinguishing between an ontology derived from existing data structures and an ontology representing the actual business domain.",
+      "pubDate": "Sun, 13 Dec 2026 11:00:00 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Business Domain",
+        "Data Structure",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post describes an agent swarm coordinating sessions via a task board",
+      "link": "https://www.linkedin.com/posts/amantinband_ever-worked-with-jira-azure-devops-monday-activity-7537825435674361856-P_VI",
+      "description": "Amichai Mantinband's LinkedIn post describes an agent swarm using a task board to coordinate hundreds of thousands of agent sessions, framed as a coordinated attack on a project management setup.",
+      "pubDate": "Sun, 13 Dec 2026 10:27:09 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Agent Swarm",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Post shares an Ontology for Biomedical Investigations poster and OBO Foundry context",
+      "link": "https://www.linkedin.com/posts/tanyagrayj_ontology-for-biomedical-investigations-poster-activity-7537667200850149376-QP-c",
+      "description": "Tanya G.'s LinkedIn post shares an Ontology for Biomedical Investigations poster, referencing J Bittner's mention of the OBO Foundry in a comment on a post by Adrian Gschwend about Palantir's stated invention of ontologies.",
+      "pubDate": "Sat, 12 Dec 2026 23:58:23 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Knowledge Graph",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Ex-OpenAI and Anthropic safety insiders urge lawmakers to rein in former employers",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -12,6 +119,19 @@
         "AI Policy",
         "AI Safety",
         "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Post introduces a text on designing ontologies and knowledge graphs for injection into systems",
+      "link": "https://www.linkedin.com/posts/ippei-akiya-17027236_i-would-like-to-introduce-a-text-i-have-been-activity-7537566269714350080-DVYO",
+      "description": "Ippei Akiya's LinkedIn post introduces a text about how to design and implement ontologies and knowledge graphs so that ontology and knowledge can be injected into systems.",
+      "pubDate": "Sat, 12 Dec 2026 17:17:19 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Knowledge Graph",
+        "Ontology",
+        "NEW_LEARNING"
       ]
     },
     {
@@ -28,6 +148,21 @@
       ]
     },
     {
+      "title": "LinkedIn post lists legal informatics topics spanning legal knowledge graphs, neuro-symbolic AI and agentic AI.",
+      "link": "https://www.linkedin.com/posts/stefan-eder_jurix2026-jurix2026-legalinformatics-activity-7537538166677827584-74cL",
+      "description": "The search snippet shows Stefan Eder's LinkedIn post referencing JURIX 2026 topics, from computational legal reasoning, neuro-symbolic AI and legal knowledge graphs to executable legislation, agentic AI and regulatory compliance. Only the topic list is visible.",
+      "pubDate": "Sat, 12 Dec 2026 15:25:39 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Models & agents",
+        "Neuro-Symbolic AI",
+        "Knowledge Graph",
+        "Legal Informatics",
+        "Agent",
+        "EVENT"
+      ]
+    },
+    {
       "title": "Jen Easterly describes AI security risks as creating a 'closing window of peril'",
       "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "description": "Former CISA chief Jen Easterly tells WIRED how she is thinking about the current moment of hacks, outages, and fear, framing AI security risks as a 'closing window of peril'.",
@@ -39,169 +174,31 @@
       ]
     },
     {
-      "title": "Tracing how US and Chinese LLM architectures borrow and build on each other's ideas",
-      "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "description": "Sebastian Raschka's piece examines where components in modern LLM architectures came from and how these ideas traveled between US and Chinese research labs.",
-      "pubDate": "Sat, 12 Dec 2026 12:21:28 GMT",
-      "categories": [
-        "Models & agents",
-        "Large Language Models",
-        "Model Architecture",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post discusses ontologies as a shared conceptual framework between humans and AI",
-      "link": "https://www.linkedin.com/posts/dr-techn-dipl-ing-anna-saranti-865b7812a_ai-knowledgegraphs-ontologies-activity-7537390045939458048-41Ju",
-      "description": "The LinkedIn post by Dr. Anna Saranti, surfaced via public search metadata, discusses ontologies and human-in-the-loop AI, framing the ontology as a shared conceptual framework between humans and AI starting with the same information.",
-      "pubDate": "Sat, 12 Dec 2026 05:37:04 GMT",
+      "title": "LinkedIn post announces a Data Exchange session on ontologies in Microsoft Fabric IQ.",
+      "link": "https://www.linkedin.com/posts/rajendra-ongole_everyone-data-smooth-activity-7537500887028715520-TWA-",
+      "description": "The search snippet shows Rajendra Ongole announcing he wrapped up a session at The Data Exchange by Data Discourse titled \"From Data Platform to Intelligence Platform: Ontologies in Fabric IQ\". Only the announcement text is visible.",
+      "pubDate": "Sat, 12 Dec 2026 12:57:31 GMT",
       "categories": [
         "Knowledge & semantics",
-        "Human-AI interaction",
+        "Data foundations",
+        "Data Platform",
+        "Intelligence Platform",
         "Ontology",
-        "Human-AI Interaction",
-        "Human-In-The-Loop AI",
-        "OPINION_ANALYSIS"
+        "EVENT"
       ]
     },
     {
-      "title": "FT argues AI safety testing is limited because history cannot be simulated in a lab",
-      "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
-      "description": "The Financial Times piece examines how to judge whether AI is safe, arguing that a key problem with testing is that we cannot simulate history in a lab, illustrated by the mammoth reference in the subtitle.",
-      "pubDate": "Sat, 12 Dec 2026 05:00:37 GMT",
+      "title": "LinkedIn discussion debates whether ontology work delivers business value or is buzzword naval-gazing.",
+      "link": "https://www.linkedin.com/posts/juansequeda_if-2026-has-been-the-year-of-context-and-activity-7537494157246898176-yBJ6",
+      "description": "The search snippet shows Juan Sequeda's LinkedIn post urging practitioners to deliver value rather than debate buzzwords like ontology and semantics, with commenters predicting 2027 will reveal that enterprise information architecture needs ontologies and that building real, scalable ontologies is harder than expected.",
+      "pubDate": "Sat, 12 Dec 2026 12:30:46 GMT",
       "categories": [
-        "Models & agents",
-        "AI Safety",
-        "AI Evaluation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Datasette gains GraphQL support with AI agent assistance for query construction",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "description": "Simon Willison describes the datasette-graphql plugin, which adds a GraphQL endpoint for querying SQLite data, and its latest release supporting Datasette Agent for AI assistance constructing GraphQL queries, including a GPT-6.3 Astra workaround for mistakenly denormalized pelican data.",
-      "pubDate": "Fri, 11 Dec 2026 23:52:35 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Data foundations",
-        "SQLite",
-        "Plugin",
-        "GraphQL",
-        "AI Agents",
-        "Query Construction",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Neo4j releases genkitx-neo4j plugin connecting Google Genkit apps to vector, hybrid and GraphRAG retrieval",
-      "link": "https://medium.com/neo4j/genkitx-neo4j-the-neo4j-plugin-for-google-genkit-bda5fb4bef05?source=rss----c0e10f7c3cc0---4",
-      "description": "The Neo4j Developer Blog presents genkitx-neo4j, a plugin for Google's Genkit AI framework that connects applications to Neo4j. It covers vector and hybrid search, metadata filtering, GraphRAG strategies, session persistence, agent memory, and what is new in the 0.6.x release series.",
-      "pubDate": "Fri, 11 Dec 2026 19:45:28 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Data foundations",
-        "Models & agents",
-        "Metadata Filtering",
-        "Agent Memory",
-        "Session Persistence",
-        "Hybrid Search",
-        "Vector Search",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Snowflake composable semantic views reach public preview, per LinkedIn post",
-      "link": "https://www.linkedin.com/posts/dash-desai_snowflake-ai-coco-activity-7537224866517864450-f7cT",
-      "description": "The publisher reports changing one revenue rule and seeing every team's semantic view follow, announcing that composable semantic views are now in public preview in Snowflake. The claim is attributed to the post's author.",
-      "pubDate": "Fri, 11 Dec 2026 18:40:43 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Data foundations",
-        "Semantic Layer",
-        "Metrics",
-        "Semantic Views",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Snowflake composable semantic views let agents share metrics, post claims",
-      "link": "https://www.linkedin.com/posts/nick-akincilar-3417945_snowflake-ai-semanticlayer-activity-7537221034966536192-Y_61",
-      "description": "The publisher states that composable semantic views let every agent share the same metrics and are now in public preview in Snowflake, with a suggestion to build a semantic view for each use case. The claim is the author's.",
-      "pubDate": "Fri, 11 Dec 2026 18:25:29 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Context & retrieval",
-        "Semantic Views",
-        "AI Agents",
-        "Semantic Layer",
-        "Metrics",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "TRACE Act would require identity checks to download some open-weight LLMs",
-      "link": "https://thenewstack.io/trace-act-chinese-open-weight/",
-      "description": "The New Stack reports that a bill introduced in Congress, the TRACE Act, aimed at Chinese hackers would require anyone wanting to download some open-weight LLMs to provide their name.",
-      "pubDate": "Fri, 11 Dec 2026 18:03:33 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Regulation",
-        "Identity Verification",
-        "Open-Weight Models",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "LinkedIn post explains hybrid search combining keyword and semantic retrieval",
-      "link": "https://www.linkedin.com/posts/box_ai-search-needs-both-precision-and-context-activity-7537201308232175616-Sj2l",
-      "description": "The publisher explains that keyword search finds words, semantic search finds related content by meaning, and hybrid search combines the two so AI can surface relevant results. The excerpt is a short explainer fragment.",
-      "pubDate": "Fri, 11 Dec 2026 17:07:06 GMT",
-      "categories": [
-        "Context & retrieval",
         "Knowledge & semantics",
-        "Keyword Search",
-        "Hybrid Search",
-        "Semantic Search",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Cloudflare open-sources Infire inference engine but won't use it for new models",
-      "link": "https://thenewstack.io/cloudflare-infire-inference-engine/",
-      "description": "The New Stack reports that Cloudflare open-sourced its in-house AI inference engine, Infire, first revealed in August 2025, but the company will not use it for new models, describing it as 'a generation behind.'",
-      "pubDate": "Fri, 11 Dec 2026 16:16:12 GMT",
-      "categories": [
-        "Models & agents",
-        "Open Source",
-        "Inference Engine",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Claude Managed Agents for Amazon Bedrock enters preview",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "description": "AWS announces Claude Managed Agents for Amazon Bedrock in preview: Anthropic's managed agent loop runs as an AWS service, with model calls under an IAM role in the customer's account, tools in a customer-controlled environment, and private systems reached through AgentCore Gateway. The post explains how it works and walks through building a first agent.",
-      "pubDate": "Fri, 11 Dec 2026 16:12:47 GMT",
-      "categories": [
-        "Models & agents",
         "Context & retrieval",
-        "AI Agents",
-        "Agent Memory",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Databricks introduces Instructed-Retriever-2 for enterprise search",
-      "link": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
-      "description": "The Databricks Blog introduces Instructed-Retriever-2, described as a single agentic search model built for frontier-quality search across enterprise data. The excerpt provides only the announcement's opening line.",
-      "pubDate": "Fri, 11 Dec 2026 16:00:00 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Data foundations",
-        "AI Agents",
-        "Enterprise Search",
-        "NEW_TOOL"
+        "Enterprise Information Architecture",
+        "Ontology",
+        "Semantics",
+        "OPINION_ANALYSIS"
       ]
     }
   ]
