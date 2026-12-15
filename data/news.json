@@ -1,204 +1,219 @@
 {
-  "generatedAt": "2026-12-14T07:48:36Z",
+  "generatedAt": "2026-12-15T10:00:56Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Simon Willison finds OpenAI's new GPT-6.3 Astra impressive at 2D/3D animation and modeling.",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "description": "Simon Willison writes that OpenAI's GPT-6.3 Astra, generally available for about 48 hours, shows notable talent for 2D and 3D animation and modeling. He shares his own experiments, including a deliberately 'AI-slop' video prompt, and digs into how it achieved these results.",
-      "pubDate": "Sun, 13 Dec 2026 22:16:51 GMT",
+      "title": "metaphactory 6.2 adds AI-assisted semantic layer modeling, mapping and governance",
+      "link": "https://metaphactory.com/evolve-your-semantic-layer-through-ai-assisted-modeling-mapping-and-governance-with-metaphactory-6-2",
+      "description": "The metaphacts blog post describes metaphactory 6.2 as helping teams build, govern and evolve their semantic layer with AI assistance. New capabilities include connecting data-lake files, extracting relationships from documents and reviewing vocabulary mappings.",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "categories": [
-        "Models & agents",
-        "2D Animation",
-        "3D Modeling",
-        "Prompt Engineering",
-        "AI Model",
+        "Knowledge & semantics",
+        "Data foundations",
+        "Analytics & metrics",
+        "Semantic Layer",
+        "Data Governance",
+        "Knowledge Graph",
+        "Human-AI Interaction",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Post claims a year of incidents reviewed against OWASP Top 10 for Agentic Applications",
-      "link": "https://www.linkedin.com/posts/jsotiropoulos_agenticai-aisecurity-owasp-activity-7537895822957379585-lbEw",
-      "description": "The LinkedIn post by John Sotiropoulos describes reviewing a year of incidents and references the OWASP Top 10 for Agentic Applications, citing overlapping waves of attacks on deployed agents, AI-assisted cybercrime, and agentic escapes.",
-      "pubDate": "Sun, 13 Dec 2026 15:06:51 GMT",
+      "title": "Episode uses food-safety traceability to teach knowledge graphs and hybrid retrieval",
+      "link": "https://www.youtube.com/watch?v=VWR_4YYdWG4",
+      "description": "The video description presents a food cooperative scenario tracing a mislabeled ingredient lot through processors, warehouses and shipments, where no single document holds the full connection. It introduces knowledge graphs with typed, traceable relationships and compares graph traversal with keyword and semantic search in a hybrid approach.",
+      "pubDate": "Tue, 15 Dec 2026 06:35:28 GMT",
       "categories": [
-        "Models & agents",
-        "AI Agents",
-        "AI Security",
-        "Agent Swarm",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Microsoft's AI risk warning highlights 'neuralese', AI-invented language beyond human comprehension",
-      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "description": "CNBC reports that Microsoft's recent warning about mounting AI risks included the term 'neuralese', described as AI invention of language beyond human comprehension, and examines why Microsoft is worried about how AI agents communicate.",
-      "pubDate": "Sun, 13 Dec 2026 14:50:37 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Risk",
-        "Neuralese",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Tutorial builds a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
-      "link": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/",
-      "description": "The New Stack describes building a zero-shot time series forecast using Chronos-2 with InfluxDB 3, framed around Texas grid electricity demand reaching a record 91.1 GW on July 22.",
-      "pubDate": "Sun, 13 Dec 2026 14:30:00 GMT",
-      "categories": [
-        "Models & agents",
+        "Knowledge & semantics",
+        "Context & retrieval",
         "Data foundations",
-        "Analytics & metrics",
-        "Database",
-        "Forecasting",
-        "Zero-Shot Learning",
+        "Traceability",
+        "Knowledge Graph",
+        "Semantic Search",
+        "Hybrid Search",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "WIRED hands-on: Google's Nano Banana 3 brings precise AI image editing",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "description": "WIRED reports trying Google's Nano Banana 3 image model, which lets users adjust lighting, separate layers, and edit text with surgical precision, making it easier to pass off synthetic tweaks as real.",
-      "pubDate": "Sun, 13 Dec 2026 11:30:00 GMT",
+      "title": "GitLab drops hidden agent-directed page text after users call it prompt injection",
+      "link": "https://www.infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html",
+      "description": "InfoWorld reports GitLab reversed course after hiding instructions on work item pages that only AI agents would read, directing them to GitLab tools; users compared the practice to a prompt injection attack after a developer publicized the code in versions 19.2 and later.",
+      "pubDate": "Tue, 15 Dec 2026 01:35:38 GMT",
       "categories": [
-        "Models & agents",
+        "Context & retrieval",
         "Human-AI interaction",
-        "Generative AI",
-        "Image Editing",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Post distinguishes ontologies derived from data structures from ontologies of the business domain",
-      "link": "https://www.linkedin.com/posts/makostamas_ontologies-dataagents-knowledgegraphs-activity-7537833700252782592-5_gX",
-      "description": "In a LinkedIn post, Tamás Diósi-Mákos argues for distinguishing between an ontology derived from existing data structures and an ontology representing the actual business domain.",
-      "pubDate": "Sun, 13 Dec 2026 11:00:00 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Business Domain",
-        "Data Structure",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post describes an agent swarm coordinating sessions via a task board",
-      "link": "https://www.linkedin.com/posts/amantinband_ever-worked-with-jira-azure-devops-monday-activity-7537825435674361856-P_VI",
-      "description": "Amichai Mantinband's LinkedIn post describes an agent swarm using a task board to coordinate hundreds of thousands of agent sessions, framed as a coordinated attack on a project management setup.",
-      "pubDate": "Sun, 13 Dec 2026 10:27:09 GMT",
-      "categories": [
         "Models & agents",
         "AI Agents",
-        "Agent Swarm",
+        "Human-AI Interaction",
+        "Prompt Injection",
         "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Post shares an Ontology for Biomedical Investigations poster and OBO Foundry context",
-      "link": "https://www.linkedin.com/posts/tanyagrayj_ontology-for-biomedical-investigations-poster-activity-7537667200850149376-QP-c",
-      "description": "Tanya G.'s LinkedIn post shares an Ontology for Biomedical Investigations poster, referencing J Bittner's mention of the OBO Foundry in a comment on a post by Adrian Gschwend about Palantir's stated invention of ontologies.",
-      "pubDate": "Sat, 12 Dec 2026 23:58:23 GMT",
+      "title": "Roboflow shows how to automate PII redaction for images with a SAM 3 Workflow.",
+      "link": "https://roboflow.com/blog/screen-uploads-for-pii",
+      "description": "The Roboflow blog post describes building a SAM 3 Workflow that blurs faces and license plates or rejects ID cards, screening every image upload for PII automatically.",
+      "pubDate": "Tue, 15 Dec 2026 00:36:38 GMT",
       "categories": [
-        "Knowledge & semantics",
-        "Knowledge Graph",
-        "Ontology",
-        "OPINION_ANALYSIS"
+        "Data foundations",
+        "Models & agents",
+        "PII Redaction",
+        "Workflow",
+        "Image Screening",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders urge lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "description": "Former safety employees at OpenAI and Anthropic are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined safety efforts, per TechCrunch.",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 GMT",
+      "title": "OpenAI Skydive pitches streaming your screen to an AI model that operates your computer",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "description": "The Register reports on OpenAI's Skydive, described as an agentic PC offering in which the user's screen is streamed to an AI model that operates the computer on the user's behalf.",
+      "pubDate": "Tue, 15 Dec 2026 00:02:29 GMT",
       "categories": [
         "Models & agents",
-        "AI Policy",
+        "Human-AI interaction",
+        "Screen Streaming",
+        "AI Agents",
+        "Computer Operation",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Datasette adds an \"extract columns\" UI for refactoring denormalized tables",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "description": "The author describes a newly landed, unreleased Datasette feature that adds a UI for refactoring a denormalized table by extracting columns into a separate foreign key relationship table, built over the sqlite-utils extract mechanism as part of a push toward data-cleaning features.",
+      "pubDate": "Mon, 14 Dec 2026 23:52:55 GMT",
+      "categories": [
+        "Data foundations",
+        "Database",
+        "Foreign Key",
+        "Data Cleaning",
+        "User Interface",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Burnham opens G20 push for global AI safety deal, calling US and China agreement a challenge",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "description": "The Guardian reports that PM Andy Burnham has begun lobbying G20 leaders to sign up to global AI safety standards, ahead of the UK-hosted G20 meeting next year. He called it a challenge to get the US and China onboard and was due to meet Xi Jinping.",
+      "pubDate": "Mon, 14 Dec 2026 22:54:36 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Regulation",
+        "International Agreement",
         "AI Safety",
         "POLICY_REGULATION"
       ]
     },
     {
-      "title": "Post introduces a text on designing ontologies and knowledge graphs for injection into systems",
-      "link": "https://www.linkedin.com/posts/ippei-akiya-17027236_i-would-like-to-introduce-a-text-i-have-been-activity-7537566269714350080-DVYO",
-      "description": "Ippei Akiya's LinkedIn post introduces a text about how to design and implement ontologies and knowledge graphs so that ontology and knowledge can be injected into systems.",
-      "pubDate": "Sat, 12 Dec 2026 17:17:19 GMT",
+      "title": "sqlite-utils 4.4 adds before_swap callback for table.transform and table.extract",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "description": "The release notes describe a new before_swap= callback for sqlite-utils 4.4's table.transform() and table.extract(), letting users inspect or modify a replacement table after rows are copied but before it replaces the original. The feature was suggested by GPT-6.3 Astra.",
+      "pubDate": "Mon, 14 Dec 2026 22:41:58 GMT",
       "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Knowledge Graph",
-        "Ontology",
+        "Data foundations",
+        "Data Transformation",
+        "Software Release",
+        "Callback",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Meta reportedly dismantling books to scan them in bid to catch up with AI competitors",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "description": "The Register reports that Meta is taking apart books to scan them as it struggles to catch up with AI competitors, taking what it calls a page from Anthropic's approach.",
+      "pubDate": "Mon, 14 Dec 2026 22:02:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "AI Competition",
+        "Training Data",
+        "Programmatic Inference",
+        "Self-Verifying Programs",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Hugging Face publishes IBM Research post on programmatic inference",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "description": "The Hugging Face blog lists an IBM Research post titled 'Programmatic Inference: Compiling Requests into Self-Verifying Programs'; no excerpt content is available to describe its claims.",
+      "pubDate": "Mon, 14 Dec 2026 21:49:44 GMT",
+      "categories": [
+        "Models & agents",
+        "Programmatic Inference",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Databricks explains implementing data retention policies with Auto-TTL",
+      "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+      "description": "The Databricks Blog presents how to implement data retention policies using Auto-TTL, noting that every table eventually needs a retention rule and citing regulations such as the EU's General Data Protection Regulation.",
+      "pubDate": "Mon, 14 Dec 2026 21:45:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Analytics & metrics",
+        "Regulatory Compliance",
+        "Time To Live",
+        "Data Retention",
+        "Data Governance",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "RAG failures often trace back to database problems, not the model itself",
-      "link": "https://thenewstack.io/rag-failures-database-problems/",
-      "description": "The article argues that when a RAG assistant gives confident but wrong answers, teams' first instinct to blame the model is misplaced, framing the failure as rooted in database problems such as stale or deleted documents still being quoted.",
-      "pubDate": "Sat, 12 Dec 2026 16:20:00 GMT",
+      "title": "OpenAI announces Skydive, a voice-driven computer-use interface within ChatGPT",
+      "link": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports OpenAI announced Skydive, an AI-powered computer-use interface in ChatGPT that sees the screen, hears commands, and operates desktop software in real time. OpenAI researchers demonstrated it playing games, writing emails, and using Adobe in a Monday livestream.",
+      "pubDate": "Mon, 14 Dec 2026 21:34:03 GMT",
       "categories": [
-        "Context & retrieval",
+        "Human-AI interaction",
+        "Models & agents",
+        "AI Agents",
+        "User Interface",
+        "Computer Use",
+        "Voice Interface",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Using statistics and case studies to decide when taxonomies still fit changing content corpora",
+      "link": "https://enterprise-knowledge.com/how-to-augment-taxonomy-change-management-with-statistics-with-case-studies/",
+      "description": "Enterprise Knowledge argues that with ever-changing content corpora it is hard to tell whether a taxonomy remains relevant, especially in auto-tagging applications, and presents case studies of augmenting taxonomy change management with statistics.",
+      "pubDate": "Mon, 14 Dec 2026 19:41:29 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Analytics & metrics",
         "Data foundations",
+        "Statistics",
+        "Auto-Tagging",
+        "Change Management",
+        "Taxonomy",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "description": "TechCrunch reports ClickHouse, described as a database-for-agents startup, raised $500 million from Goldman Sachs, with its valuation leaping from $15 billion to $25 billion in about a year.",
+      "pubDate": "Mon, 14 Dec 2026 19:20:57 GMT",
+      "categories": [
+        "Data foundations",
+        "Analytics & metrics",
         "Database",
-        "Retrieval-Augmented Generation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post lists legal informatics topics spanning legal knowledge graphs, neuro-symbolic AI and agentic AI.",
-      "link": "https://www.linkedin.com/posts/stefan-eder_jurix2026-jurix2026-legalinformatics-activity-7537538166677827584-74cL",
-      "description": "The search snippet shows Stefan Eder's LinkedIn post referencing JURIX 2026 topics, from computational legal reasoning, neuro-symbolic AI and legal knowledge graphs to executable legislation, agentic AI and regulatory compliance. Only the topic list is visible.",
-      "pubDate": "Sat, 12 Dec 2026 15:25:39 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
-        "Neuro-Symbolic AI",
-        "Knowledge Graph",
-        "Legal Informatics",
-        "Agent",
+        "Funding Round",
+        "AI Agents",
         "EVENT"
       ]
     },
     {
-      "title": "Jen Easterly describes AI security risks as creating a 'closing window of peril'",
-      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "description": "Former CISA chief Jen Easterly tells WIRED how she is thinking about the current moment of hacks, outages, and fear, framing AI security risks as a 'closing window of peril'.",
-      "pubDate": "Sat, 12 Dec 2026 13:00:00 GMT",
+      "title": "DeepSeek V4.1-Flash trained on a mix of Nvidia GPUs and Huawei NPUs",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "description": "The Register reports that Chinese model house DeepSeek revealed DeepSeek V4.1-Flash was trained on a combination of Nvidia GPUs and Huawei NPUs, though it hasn't kicked its Nvidia habit yet.",
+      "pubDate": "Mon, 14 Dec 2026 19:15:00 GMT",
       "categories": [
         "Models & agents",
-        "AI Security",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post announces a Data Exchange session on ontologies in Microsoft Fabric IQ.",
-      "link": "https://www.linkedin.com/posts/rajendra-ongole_everyone-data-smooth-activity-7537500887028715520-TWA-",
-      "description": "The search snippet shows Rajendra Ongole announcing he wrapped up a session at The Data Exchange by Data Discourse titled \"From Data Platform to Intelligence Platform: Ontologies in Fabric IQ\". Only the announcement text is visible.",
-      "pubDate": "Sat, 12 Dec 2026 12:57:31 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Data Platform",
-        "Intelligence Platform",
-        "Ontology",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn discussion debates whether ontology work delivers business value or is buzzword naval-gazing.",
-      "link": "https://www.linkedin.com/posts/juansequeda_if-2026-has-been-the-year-of-context-and-activity-7537494157246898176-yBJ6",
-      "description": "The search snippet shows Juan Sequeda's LinkedIn post urging practitioners to deliver value rather than debate buzzwords like ontology and semantics, with commenters predicting 2027 will reveal that enterprise information architecture needs ontologies and that building real, scalable ontologies is harder than expected.",
-      "pubDate": "Sat, 12 Dec 2026 12:30:46 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Enterprise Information Architecture",
-        "Ontology",
-        "Semantics",
-        "OPINION_ANALYSIS"
+        "AI Model Training",
+        "AI Model",
+        "AI Chip",
+        "FACT"
       ]
     }
   ]
