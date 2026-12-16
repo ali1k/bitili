@@ -1,210 +1,218 @@
 {
-  "generatedAt": "2026-12-16T05:54:10Z",
+  "generatedAt": "2026-12-16T17:07:45Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "As the US-China AI race heats up, analysts say Beijing may be playing a different game than chasing AGI first",
-      "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
-      "description": "The SCMP reports that while Silicon Valley and Washington often judge victory in the US-China AI race by who first achieves artificial general intelligence, some analysts argue Beijing is prioritizing rapid deployment of affordable, open-weight AI systems rather than matching US spending on cutting-edge models.",
-      "pubDate": "Tue, 15 Dec 2026 22:00:15 GMT",
-      "categories": [
-        "Models & agents",
-        "Open-Weight Models",
-        "AI Policy",
-        "Artificial General Intelligence",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Nvidia ships its first open weight decision model, joining a challenge to Jev",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "description": "TechCrunch reports that Nvidia has released its first open weight decision model, positioning the company as the latest to challenge Jev. The piece notes that despite attention on the Nvidia CEO's fall from grace, employees continue shipping products.",
-      "pubDate": "Tue, 15 Dec 2026 21:34:10 GMT",
-      "categories": [
-        "Models & agents",
-        "Decision Model",
-        "Open-Weight Models",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Nebius argues model selection should be treated as a measurement problem, not benchmark shorthand",
-      "link": "https://thenewstack.io/open-model-inference-economics/",
-      "description": "The New Stack reports Nebius's argument that public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems they answer only part of the question. Nebius frames model selection as a measurement problem.",
-      "pubDate": "Tue, 15 Dec 2026 21:26:23 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Benchmarks",
-        "Model Selection",
-        "Open-Weight Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "TechCrunch reports a new cyberattack targeting coding agents via their configuration files.",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "description": "TechCrunch reports on a new kind of cyberattack aimed at coding agents, in which a virus alters targets' configuration files that are read every time an AI agent begins a session.",
-      "pubDate": "Tue, 15 Dec 2026 20:49:47 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Coding Agents",
-        "Configuration File",
-        "Cyberattack",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Churchill Downs scaled its agentic AI wagering assistant Paddock PRO on Amazon Bedrock for Derby demand",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "description": "The AWS Machine Learning Blog reports that Churchill Downs prepared its agentic AI wagering assistant Paddock PRO for Kentucky Derby scale on Amazon Bedrock. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, and designed the next version on Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "pubDate": "Tue, 15 Dec 2026 20:43:18 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Agent Evaluation",
-        "Tool Calling",
-        "Prompt Engineering",
-        "AI Agents",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "TechCrunch: AI agent swarms face a busywork problem in showing real output",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "description": "TechCrunch reports that AI agent swarms have accomplished incredible things, but it can be hard to tell how much they are actually getting done, framing a busywork problem for multi-agent systems.",
-      "pubDate": "Tue, 15 Dec 2026 19:48:51 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Agent Swarm",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Amazon Bedrock Guardrails adds four new effects for policy authoring in Amazon Bedrock AgentCore.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "description": "The AWS Machine Learning Blog announces that Bedrock Guardrails now supports redactInput, redactOutput, suppressOutput, and interruptOutput effects in AgentCore Policy, with controls expressed in natural language and translated into Dogwood policies acting on tool outputs and model inputs and outputs.",
-      "pubDate": "Tue, 15 Dec 2026 19:38:01 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Data foundations",
-        "AI Guardrails",
-        "Policy Authoring",
-        "Natural Language Interface",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "GitHub announces Noodles, a shared workspace for development teams and their AI coding agents.",
-      "link": "https://thenewstack.io/github-noodles-coding-agents/",
-      "description": "The New Stack reports that GitHub has announced Noodles, a collaboration tool that promises to help software development teams and their AI coding agents plan work together in a shared workspace.",
-      "pubDate": "Tue, 15 Dec 2026 19:30:23 GMT",
+      "title": "Using Roboflow Cloud Streaming to detect vehicle damage at rental check-in and check-out",
+      "link": "https://roboflow.com/blog/ai-vehicle-inspection",
+      "description": "The Roboflow blog describes how rental yards and auto auctions can use Roboflow Cloud Streaming with lane cameras to detect dents and scratches at check-in and check-out. Before and after images are saved in Vision Events, records matched by licence plate, and a Python script flags possible new damage for staff review.",
+      "pubDate": "Wed, 16 Dec 2026 14:22:02 GMT",
       "categories": [
         "Models & agents",
         "Human-AI interaction",
-        "Context & retrieval",
-        "Shared Workspace",
-        "AI Coding Agents",
-        "NEW_TOOL"
+        "Data foundations",
+        "Object Detection",
+        "Vehicle Damage Detection",
+        "Real-Time Video Streaming",
+        "Computer Vision",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "SageMaker AI adds online model monitoring that scores live generative AI answers without ground-truth labels.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "description": "The AWS Machine Learning Blog describes SageMaker AI online model monitoring, which scores a model's live answers against a quality bar every few minutes without ground-truth labels, set up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-      "pubDate": "Tue, 15 Dec 2026 19:22:56 GMT",
+      "title": "Gradient Flow: the missing layer between GPUs and storage for AI work",
+      "link": "https://gradientflow.com/the-missing-layer-between-gpus-and-storage/",
+      "description": "Ben Lorica's Gradient Flow post follows earlier writing on the agent data runtime and the judgment layer, and now examines the plumbing that moves data from storage to GPUs for AI work. The excerpt frames this as going further down the stack toward infrastructure.",
+      "pubDate": "Wed, 16 Dec 2026 13:55:17 GMT",
       "categories": [
+        "Data foundations",
         "Models & agents",
         "Context & retrieval",
-        "Analytics & metrics",
-        "Fine-Tuning",
-        "Model Evaluation",
-        "Retrieval",
-        "Model Monitoring",
+        "AI Agents",
+        "Data Pipelines",
+        "Data Infrastructure",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "States led by New Mexico sue AI companies over 'ultrahazardous activity'",
+      "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "description": "The New York Times reports that a group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology the states compared to nuclear weapons.",
+      "pubDate": "Wed, 16 Dec 2026 13:52:29 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Regulation",
+        "AI Safety",
+        "Litigation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Databricks introduces Unity Ontology as an open, governed context layer for enterprise AI",
+      "link": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+      "description": "Databricks announces Unity Ontology, described by the vendor as an open, governed context layer for enterprise AI, arguing that the gap in enterprise AI is business context rather than model intelligence.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:12 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "Enterprise AI",
+        "Context Layer",
+        "Ontology",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Enterprise Knowledge presents on designing taxonomies for humans and machines in the AI era",
-      "link": "https://enterprise-knowledge.com/semantics-in-the-age-of-ai-taxonomy-bootcamp-2026/",
-      "description": "The blog post describes Bonnie Griffin's Taxonomy Bootcamp 2026 presentation, 'Semantics in the Age of AI,' arguing AI increases demand for taxonomies, ontologies, and other semantic models and changes how organizations design, maintain, and use them.",
-      "pubDate": "Tue, 15 Dec 2026 18:07:23 GMT",
+      "title": "Databricks introduces Ontology Manager as a control plane for enterprise ontologies",
+      "link": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+      "description": "Databricks announces Ontology Manager, described by the vendor as the control plane for an enterprise ontology, arguing that the quality of an agent's answers depends on how well it understands the business.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:07 GMT",
       "categories": [
         "Knowledge & semantics",
         "Context & retrieval",
         "Data foundations",
         "Ontology",
-        "Taxonomy",
-        "Semantic Models",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "NVIDIA Kumo-Labs model brings tabular in-context learning to LLMs, per Hugging Face blog listing.",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "description": "The listed item is a Hugging Face blog post describing an NVIDIA Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs. No excerpt is available, so the post's claims cannot be verified from the supplied data.",
-      "pubDate": "Tue, 15 Dec 2026 18:00:53 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "In-Context Learning",
-        "Tabular Data",
+        "AI Agents",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "OpenAI says GPT-6 Cyber and dynamic weird machine programming assessed an NGINX HTTP/2 vulnerability.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "description": "OpenAI reports it used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, stating some flaws may be more reliably exploitable than previously thought.",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "title": "IT leaders reassess cloud-first strategy as hybrid computing reshapes enterprise infrastructure",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "description": "MIT Technology Review reports that after 15 years of cloud-first presumption, IT leaders are reassessing the strategy and seeking to keep business-critical systems closer to home, with Gartner naming hybrid computing a top reshaping trend.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Enterprise Infrastructure",
+        "Hybrid Computing",
+        "Cloud Computing",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Making data security an advantage as AI expands enterprise data access",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "description": "MIT Technology Review argues that as enterprises expand AI use for analytics and model training alongside post-quantum cryptography mandates, they must make more data accessible without increasing exposure of sensitive information.",
+      "pubDate": "Wed, 16 Dec 2026 13:00:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "Post-Quantum Cryptography",
+        "Enterprise Data Access",
+        "Data Security",
+        "Enterprise AI",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI oversight bill proposes an FDA-like regulatory agency for the industry",
+      "link": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+      "description": "CNBC reports that Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress, with a bill proposing an FDA-like regulatory agency for the industry.",
+      "pubDate": "Wed, 16 Dec 2026 12:50:01 GMT",
       "categories": [
         "Models & agents",
+        "AI Regulation",
+        "Government Oversight",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "ElevenLabs blog explains connecting its MCP to Claude, ChatGPT, or Codex for audio creation",
+      "link": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+      "description": "The ElevenLabs blog describes getting started with the ElevenLabs MCP, connecting it to Claude, ChatGPT, or Codex with one sign-in to create voiceovers, sound effects, music, and dubs from chat.",
+      "pubDate": "Wed, 16 Dec 2026 12:00:00 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Human-AI interaction",
+        "Model Context Protocol",
+        "Audio Generation",
         "AI Agents",
-        "Vulnerability Assessment",
-        "SECURITY_INCIDENT"
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Google DeepMind posts on how Gemini 4 is helping scientists accelerate research.",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "description": "The listed item is a Google DeepMind blog post titled 'How Gemini 4 is helping scientists accelerate their research'. No excerpt is available, so the post's claims cannot be verified from the supplied data.",
-      "pubDate": "Tue, 15 Dec 2026 17:53:30 GMT",
+      "title": "LinkedIn post argues AI quality depends on governed context architecture",
+      "link": "https://www.linkedin.com/posts/digitalprocessarchitect_your-ai-is-only-as-good-as-the-context-it-activity-7538923579292291072-B9HM",
+      "description": "The LinkedIn post by Vaibhav Aggarwal argues that AI is only as good as its context and advocates building a data architecture that delivers relevant, reliable and governed context, with graphs connecting entities for relationship-based use.",
+      "pubDate": "Wed, 16 Dec 2026 11:10:47 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Data foundations",
+        "Context",
+        "Knowledge Graph",
+        "Governance",
+        "Data Architecture",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Apple rolls out software protections to curb agentic AI overreach on personal computers",
+      "link": "https://www.fastcompany.com/91658182/apple-just-gave-users-a-firewall-against-agentic-ai-running-amok-heres-how-to-use-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "description": "Fast Company reports that agentic AI tools such as Meta's Muse, Google's Gemini, and Anthropic's Claude Code run autonomously on personal computers, bringing productivity gains but also risks to data and privacy. Apple is introducing software protections designed to keep users safe from agentic AI overreach, and the article explains how to use them.",
+      "pubDate": "Wed, 16 Dec 2026 10:00:00 GMT",
       "categories": [
         "Models & agents",
-        "Scientific Research",
-        "HYPE"
+        "Human-AI interaction",
+        "Privacy",
+        "Agentic AI",
+        "AI Safety",
+        "NEW_TOOL"
       ]
     },
     {
-      "title": "AWS post maps the shift from knowledge-base Q&A to chat agents in AWS Quick",
-      "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-      "description": "The AWS Machine Learning Blog describes moving from a Q&A box wired to a knowledge base to AWS Quick chat agents, covering what changes, what carries over, where the engineering effort goes, and how the economics shift when users demand action rather than answers.",
-      "pubDate": "Tue, 15 Dec 2026 16:39:10 GMT",
+      "title": "InfoWorld explains harness engineering for controlling agentic coding teams",
+      "link": "https://www.infoworld.com/article/4261260/what-is-a-coding-harness-exactly.html",
+      "description": "InfoWorld explains 'harness engineering': building a harness to corral and control what coding agents and models can do, so a team of agentic developers becomes productive. It credits Ryan Lopopolo at OpenAI with popularizing the term, with further definition by Birgitta Böckeler at Thoughtworks and Vivek Trivedy at LangChain.",
+      "pubDate": "Wed, 16 Dec 2026 09:02:22 GMT",
       "categories": [
         "Models & agents",
         "Context & retrieval",
-        "Knowledge Base",
-        "Human-AI Interaction",
-        "AI Agents",
+        "Human-AI interaction",
+        "Software Development Team",
+        "Coding Agents",
+        "Harness Engineering",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "AWS details productionizing the Deep Insight agent with Fargate, S3 and layered VPC security",
-      "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-      "description": "The AWS Machine Learning Blog describes how the Deep Insight agent moved from prototype to production, answering where to run generated code (AWS Fargate), how to keep session state across components (Amazon S3 as a shared data hub), and how to keep sensitive data off the internet via a layered VPC security design.",
-      "pubDate": "Tue, 15 Dec 2026 16:34:45 GMT",
+      "title": "Why full-reload data pipelines fail at scale, per InfoWorld",
+      "link": "https://www.infoworld.com/article/4260999/why-full-reloads-fail-at-scale.html",
+      "description": "InfoWorld argues that full-reload architectures, which extract, transform and reload entire datasets each run, become costly and slow as data volumes and dependency chains grow. It presents delta processing, which handles only changed data, as a scalable alternative that reduces workload and speeds reporting and financial analytics.",
+      "pubDate": "Wed, 16 Dec 2026 09:01:01 GMT",
       "categories": [
-        "Models & agents",
         "Data foundations",
-        "Session State",
-        "Cloud Security",
-        "AI Agents",
-        "NEW_LEARNING"
+        "Analytics & metrics",
+        "Delta Processing",
+        "Data Pipelines",
+        "Financial Analytics",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post describes Ontology-RAG compiling documents into structured ontologies",
+      "link": "https://www.linkedin.com/posts/thenextgentechinsider_ontology-multi-graph-activity-7538864442332274688-Hljk",
+      "description": "The LinkedIn post from TheNextGenTechInsider.com describes Ontology-RAG as a retrieval architecture that compiles raw document repositories into structured ontologies without any offline LLM calls.",
+      "pubDate": "Wed, 16 Dec 2026 07:15:48 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Document Repository",
+        "Retrieval-Augmented Generation",
+        "Ontology",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Datasette 1.0a49 adds column extraction, API explorer and permission-check debugging",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "description": "The release notes describe Datasette 1.0a49's column extraction to new foreign-key-referenced tables, a new API explorer, and improved tracking and debugging of permission checks, with a hook for plugins to act on used checks.",
+      "pubDate": "Wed, 16 Dec 2026 05:30:37 GMT",
+      "categories": [
+        "Data foundations",
+        "Analytics & metrics",
+        "API Explorer",
+        "Permission Checks",
+        "Column Extraction",
+        "NEW_TOOL"
       ]
     }
   ]
