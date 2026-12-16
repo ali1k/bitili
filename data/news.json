@@ -1,219 +1,210 @@
 {
-  "generatedAt": "2026-12-15T10:00:56Z",
+  "generatedAt": "2026-12-16T05:54:10Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "metaphactory 6.2 adds AI-assisted semantic layer modeling, mapping and governance",
-      "link": "https://metaphactory.com/evolve-your-semantic-layer-through-ai-assisted-modeling-mapping-and-governance-with-metaphactory-6-2",
-      "description": "The metaphacts blog post describes metaphactory 6.2 as helping teams build, govern and evolve their semantic layer with AI assistance. New capabilities include connecting data-lake files, extracting relationships from documents and reviewing vocabulary mappings.",
-      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Analytics & metrics",
-        "Semantic Layer",
-        "Data Governance",
-        "Knowledge Graph",
-        "Human-AI Interaction",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Episode uses food-safety traceability to teach knowledge graphs and hybrid retrieval",
-      "link": "https://www.youtube.com/watch?v=VWR_4YYdWG4",
-      "description": "The video description presents a food cooperative scenario tracing a mislabeled ingredient lot through processors, warehouses and shipments, where no single document holds the full connection. It introduces knowledge graphs with typed, traceable relationships and compares graph traversal with keyword and semantic search in a hybrid approach.",
-      "pubDate": "Tue, 15 Dec 2026 06:35:28 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "Traceability",
-        "Knowledge Graph",
-        "Semantic Search",
-        "Hybrid Search",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "GitLab drops hidden agent-directed page text after users call it prompt injection",
-      "link": "https://www.infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html",
-      "description": "InfoWorld reports GitLab reversed course after hiding instructions on work item pages that only AI agents would read, directing them to GitLab tools; users compared the practice to a prompt injection attack after a developer publicized the code in versions 19.2 and later.",
-      "pubDate": "Tue, 15 Dec 2026 01:35:38 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Human-AI interaction",
-        "Models & agents",
-        "AI Agents",
-        "Human-AI Interaction",
-        "Prompt Injection",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Roboflow shows how to automate PII redaction for images with a SAM 3 Workflow.",
-      "link": "https://roboflow.com/blog/screen-uploads-for-pii",
-      "description": "The Roboflow blog post describes building a SAM 3 Workflow that blurs faces and license plates or rejects ID cards, screening every image upload for PII automatically.",
-      "pubDate": "Tue, 15 Dec 2026 00:36:38 GMT",
-      "categories": [
-        "Data foundations",
-        "Models & agents",
-        "PII Redaction",
-        "Workflow",
-        "Image Screening",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "OpenAI Skydive pitches streaming your screen to an AI model that operates your computer",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "description": "The Register reports on OpenAI's Skydive, described as an agentic PC offering in which the user's screen is streamed to an AI model that operates the computer on the user's behalf.",
-      "pubDate": "Tue, 15 Dec 2026 00:02:29 GMT",
+      "title": "As the US-China AI race heats up, analysts say Beijing may be playing a different game than chasing AGI first",
+      "link": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+      "description": "The SCMP reports that while Silicon Valley and Washington often judge victory in the US-China AI race by who first achieves artificial general intelligence, some analysts argue Beijing is prioritizing rapid deployment of affordable, open-weight AI systems rather than matching US spending on cutting-edge models.",
+      "pubDate": "Tue, 15 Dec 2026 22:00:15 GMT",
       "categories": [
         "Models & agents",
-        "Human-AI interaction",
-        "Screen Streaming",
-        "AI Agents",
-        "Computer Operation",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Datasette adds an \"extract columns\" UI for refactoring denormalized tables",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "description": "The author describes a newly landed, unreleased Datasette feature that adds a UI for refactoring a denormalized table by extracting columns into a separate foreign key relationship table, built over the sqlite-utils extract mechanism as part of a push toward data-cleaning features.",
-      "pubDate": "Mon, 14 Dec 2026 23:52:55 GMT",
-      "categories": [
-        "Data foundations",
-        "Database",
-        "Foreign Key",
-        "Data Cleaning",
-        "User Interface",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Burnham opens G20 push for global AI safety deal, calling US and China agreement a challenge",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "description": "The Guardian reports that PM Andy Burnham has begun lobbying G20 leaders to sign up to global AI safety standards, ahead of the UK-hosted G20 meeting next year. He called it a challenge to get the US and China onboard and was due to meet Xi Jinping.",
-      "pubDate": "Mon, 14 Dec 2026 22:54:36 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Regulation",
-        "International Agreement",
-        "AI Safety",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "sqlite-utils 4.4 adds before_swap callback for table.transform and table.extract",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "description": "The release notes describe a new before_swap= callback for sqlite-utils 4.4's table.transform() and table.extract(), letting users inspect or modify a replacement table after rows are copied but before it replaces the original. The feature was suggested by GPT-6.3 Astra.",
-      "pubDate": "Mon, 14 Dec 2026 22:41:58 GMT",
-      "categories": [
-        "Data foundations",
-        "Data Transformation",
-        "Software Release",
-        "Callback",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Meta reportedly dismantling books to scan them in bid to catch up with AI competitors",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "description": "The Register reports that Meta is taking apart books to scan them as it struggles to catch up with AI competitors, taking what it calls a page from Anthropic's approach.",
-      "pubDate": "Mon, 14 Dec 2026 22:02:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "AI Competition",
-        "Training Data",
-        "Programmatic Inference",
-        "Self-Verifying Programs",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Hugging Face publishes IBM Research post on programmatic inference",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "description": "The Hugging Face blog lists an IBM Research post titled 'Programmatic Inference: Compiling Requests into Self-Verifying Programs'; no excerpt content is available to describe its claims.",
-      "pubDate": "Mon, 14 Dec 2026 21:49:44 GMT",
-      "categories": [
-        "Models & agents",
-        "Programmatic Inference",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Databricks explains implementing data retention policies with Auto-TTL",
-      "link": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-      "description": "The Databricks Blog presents how to implement data retention policies using Auto-TTL, noting that every table eventually needs a retention rule and citing regulations such as the EU's General Data Protection Regulation.",
-      "pubDate": "Mon, 14 Dec 2026 21:45:00 GMT",
-      "categories": [
-        "Data foundations",
-        "Analytics & metrics",
-        "Regulatory Compliance",
-        "Time To Live",
-        "Data Retention",
-        "Data Governance",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "OpenAI announces Skydive, a voice-driven computer-use interface within ChatGPT",
-      "link": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company reports OpenAI announced Skydive, an AI-powered computer-use interface in ChatGPT that sees the screen, hears commands, and operates desktop software in real time. OpenAI researchers demonstrated it playing games, writing emails, and using Adobe in a Monday livestream.",
-      "pubDate": "Mon, 14 Dec 2026 21:34:03 GMT",
-      "categories": [
-        "Human-AI interaction",
-        "Models & agents",
-        "AI Agents",
-        "User Interface",
-        "Computer Use",
-        "Voice Interface",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Using statistics and case studies to decide when taxonomies still fit changing content corpora",
-      "link": "https://enterprise-knowledge.com/how-to-augment-taxonomy-change-management-with-statistics-with-case-studies/",
-      "description": "Enterprise Knowledge argues that with ever-changing content corpora it is hard to tell whether a taxonomy remains relevant, especially in auto-tagging applications, and presents case studies of augmenting taxonomy change management with statistics.",
-      "pubDate": "Mon, 14 Dec 2026 19:41:29 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Data foundations",
-        "Statistics",
-        "Auto-Tagging",
-        "Change Management",
-        "Taxonomy",
+        "Open-Weight Models",
+        "AI Policy",
+        "Artificial General Intelligence",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "description": "TechCrunch reports ClickHouse, described as a database-for-agents startup, raised $500 million from Goldman Sachs, with its valuation leaping from $15 billion to $25 billion in about a year.",
-      "pubDate": "Mon, 14 Dec 2026 19:20:57 GMT",
+      "title": "Nvidia ships its first open weight decision model, joining a challenge to Jev",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "description": "TechCrunch reports that Nvidia has released its first open weight decision model, positioning the company as the latest to challenge Jev. The piece notes that despite attention on the Nvidia CEO's fall from grace, employees continue shipping products.",
+      "pubDate": "Tue, 15 Dec 2026 21:34:10 GMT",
       "categories": [
-        "Data foundations",
+        "Models & agents",
+        "Decision Model",
+        "Open-Weight Models",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Nebius argues model selection should be treated as a measurement problem, not benchmark shorthand",
+      "link": "https://thenewstack.io/open-model-inference-economics/",
+      "description": "The New Stack reports Nebius's argument that public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems they answer only part of the question. Nebius frames model selection as a measurement problem.",
+      "pubDate": "Tue, 15 Dec 2026 21:26:23 GMT",
+      "categories": [
+        "Models & agents",
         "Analytics & metrics",
-        "Database",
-        "Funding Round",
+        "Benchmarks",
+        "Model Selection",
+        "Open-Weight Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "TechCrunch reports a new cyberattack targeting coding agents via their configuration files.",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "description": "TechCrunch reports on a new kind of cyberattack aimed at coding agents, in which a virus alters targets' configuration files that are read every time an AI agent begins a session.",
+      "pubDate": "Tue, 15 Dec 2026 20:49:47 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Coding Agents",
+        "Configuration File",
+        "Cyberattack",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Churchill Downs scaled its agentic AI wagering assistant Paddock PRO on Amazon Bedrock for Derby demand",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "description": "The AWS Machine Learning Blog reports that Churchill Downs prepared its agentic AI wagering assistant Paddock PRO for Kentucky Derby scale on Amazon Bedrock. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, and designed the next version on Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "pubDate": "Tue, 15 Dec 2026 20:43:18 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Agent Evaluation",
+        "Tool Calling",
+        "Prompt Engineering",
         "AI Agents",
         "EVENT"
       ]
     },
     {
-      "title": "DeepSeek V4.1-Flash trained on a mix of Nvidia GPUs and Huawei NPUs",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "description": "The Register reports that Chinese model house DeepSeek revealed DeepSeek V4.1-Flash was trained on a combination of Nvidia GPUs and Huawei NPUs, though it hasn't kicked its Nvidia habit yet.",
-      "pubDate": "Mon, 14 Dec 2026 19:15:00 GMT",
+      "title": "TechCrunch: AI agent swarms face a busywork problem in showing real output",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "description": "TechCrunch reports that AI agent swarms have accomplished incredible things, but it can be hard to tell how much they are actually getting done, framing a busywork problem for multi-agent systems.",
+      "pubDate": "Tue, 15 Dec 2026 19:48:51 GMT",
       "categories": [
         "Models & agents",
-        "AI Model Training",
-        "AI Model",
-        "AI Chip",
-        "FACT"
+        "Analytics & metrics",
+        "Agent Swarm",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Amazon Bedrock Guardrails adds four new effects for policy authoring in Amazon Bedrock AgentCore.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "description": "The AWS Machine Learning Blog announces that Bedrock Guardrails now supports redactInput, redactOutput, suppressOutput, and interruptOutput effects in AgentCore Policy, with controls expressed in natural language and translated into Dogwood policies acting on tool outputs and model inputs and outputs.",
+      "pubDate": "Tue, 15 Dec 2026 19:38:01 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Data foundations",
+        "AI Guardrails",
+        "Policy Authoring",
+        "Natural Language Interface",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "GitHub announces Noodles, a shared workspace for development teams and their AI coding agents.",
+      "link": "https://thenewstack.io/github-noodles-coding-agents/",
+      "description": "The New Stack reports that GitHub has announced Noodles, a collaboration tool that promises to help software development teams and their AI coding agents plan work together in a shared workspace.",
+      "pubDate": "Tue, 15 Dec 2026 19:30:23 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Context & retrieval",
+        "Shared Workspace",
+        "AI Coding Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "SageMaker AI adds online model monitoring that scores live generative AI answers without ground-truth labels.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "description": "The AWS Machine Learning Blog describes SageMaker AI online model monitoring, which scores a model's live answers against a quality bar every few minutes without ground-truth labels, set up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "pubDate": "Tue, 15 Dec 2026 19:22:56 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Analytics & metrics",
+        "Fine-Tuning",
+        "Model Evaluation",
+        "Retrieval",
+        "Model Monitoring",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Enterprise Knowledge presents on designing taxonomies for humans and machines in the AI era",
+      "link": "https://enterprise-knowledge.com/semantics-in-the-age-of-ai-taxonomy-bootcamp-2026/",
+      "description": "The blog post describes Bonnie Griffin's Taxonomy Bootcamp 2026 presentation, 'Semantics in the Age of AI,' arguing AI increases demand for taxonomies, ontologies, and other semantic models and changes how organizations design, maintain, and use them.",
+      "pubDate": "Tue, 15 Dec 2026 18:07:23 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "Ontology",
+        "Taxonomy",
+        "Semantic Models",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "NVIDIA Kumo-Labs model brings tabular in-context learning to LLMs, per Hugging Face blog listing.",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "description": "The listed item is a Hugging Face blog post describing an NVIDIA Kumo-Labs tabular language prediction model that brings tabular in-context learning to LLMs. No excerpt is available, so the post's claims cannot be verified from the supplied data.",
+      "pubDate": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "In-Context Learning",
+        "Tabular Data",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "OpenAI says GPT-6 Cyber and dynamic weird machine programming assessed an NGINX HTTP/2 vulnerability.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "description": "OpenAI reports it used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, stating some flaws may be more reliably exploitable than previously thought.",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Vulnerability Assessment",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Google DeepMind posts on how Gemini 4 is helping scientists accelerate research.",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "description": "The listed item is a Google DeepMind blog post titled 'How Gemini 4 is helping scientists accelerate their research'. No excerpt is available, so the post's claims cannot be verified from the supplied data.",
+      "pubDate": "Tue, 15 Dec 2026 17:53:30 GMT",
+      "categories": [
+        "Models & agents",
+        "Scientific Research",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "AWS post maps the shift from knowledge-base Q&A to chat agents in AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "description": "The AWS Machine Learning Blog describes moving from a Q&A box wired to a knowledge base to AWS Quick chat agents, covering what changes, what carries over, where the engineering effort goes, and how the economics shift when users demand action rather than answers.",
+      "pubDate": "Tue, 15 Dec 2026 16:39:10 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Knowledge Base",
+        "Human-AI Interaction",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AWS details productionizing the Deep Insight agent with Fargate, S3 and layered VPC security",
+      "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "description": "The AWS Machine Learning Blog describes how the Deep Insight agent moved from prototype to production, answering where to run generated code (AWS Fargate), how to keep session state across components (Amazon S3 as a shared data hub), and how to keep sensitive data off the internet via a layered VPC security design.",
+      "pubDate": "Tue, 15 Dec 2026 16:34:45 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Session State",
+        "Cloud Security",
+        "AI Agents",
+        "NEW_LEARNING"
       ]
     }
   ]
