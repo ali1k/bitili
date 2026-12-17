@@ -1,211 +1,220 @@
 {
-  "generatedAt": "2026-12-17T05:45:07Z",
+  "generatedAt": "2026-12-17T12:55:40Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Four state attorneys general file group lawsuit alleging leading AI labs are acting unsafely.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "description": "The Register reports that four state AGs filed a group lawsuit arguing that if OpenAI, Anthropic and other leading labs cannot manage 'high-risk AI' themselves, a court may compel them to do so.",
-      "pubDate": "Wed, 16 Dec 2026 22:06:52 GMT",
+      "title": "Inside the labs racing to build intelligent robots: real data versus simulation",
+      "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "description": "The New York Times reports on two labs pursuing different ideas for building intelligent robots, examining whether they need reams of real-world data or can be trained largely in AI simulations.",
+      "pubDate": "Thu, 17 Dec 2026 10:02:36 GMT",
       "categories": [
         "Models & agents",
-        "Lawsuit",
-        "AI Regulation",
-        "AI Safety",
+        "Data foundations",
+        "AI Simulation",
+        "Training Data",
+        "Intelligent Robots",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Researcher behind EU AI watermarking rulebook argues labeling AI content defends against disinformation.",
+      "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
+      "description": "The Conversation publishes an argument by a researcher who helped define the EU's AI watermarking rulebook, contending that labeling machine-created or altered content supports democratic resilience against manipulation.",
+      "pubDate": "Thu, 17 Dec 2026 09:50:21 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "AI Watermarking",
+        "Disinformation",
+        "AI Content Labeling",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Year of the Graph: semantic renaissance moves from data engineering to AI agents and SemOps",
+      "link": "https://yearofthegraph.xyz/newsletter/2026/12/from-data-engineering-to-the-semantic-renaissance-ontologies-ai-agents-semops-and-the-8-3b-context-layer-market-the-year-of-the-graph-newsletter-vol-33-winter-2026-2027/",
+      "description": "The newsletter argues that fast pipelines without explicit meaning deliver context drift at scale, and that making semantics reliable for AI agents requires governance, decision layers and durable infrastructure beyond auto-generated schemas. It frames a 'semantic renaissance' reaching the engineering floor and discusses the context layer market.",
+      "pubDate": "Thu, 17 Dec 2026 09:23:16 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Models & agents",
+        "Context Layer",
+        "Semantics",
+        "AI Agents",
+        "Data Pipelines",
+        "Governance",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Neo4j blog explains using decision models in graph traversal",
+      "link": "https://medium.com/neo4j/graph-traversal-with-decisions-1d8a4fa54850?source=rss----c0e10f7c3cc0---4",
+      "description": "The Neo4j developer blog post introduces using decision models in Neo4j graph traversal, opening with an analogy about how directions should be phrased and framed to be understandable and unambiguous to the person receiving them.",
+      "pubDate": "Thu, 17 Dec 2026 09:09:50 GMT",
+      "categories": [
+        "Data foundations",
+        "Knowledge & semantics",
+        "Graph Traversal",
+        "Decision Model",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "W3C invites implementations of Recognized Entities v1.0 specification",
+      "link": "https://www.w3.org/news/2026/w3c-invites-implementations-of-recognized-entities-v1-0/",
+      "description": "W3C invites implementations of Recognized Entities v1.0, a specification describing a data model for describing one or more recognized entities, such as persons or organizations, as known to perform specific actions like issuing or verifying a verifiable credential.",
+      "pubDate": "Thu, 17 Dec 2026 07:17:00 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Verifiable Credential",
+        "Data Model",
+        "Entity Recognition",
+        "Standard",
         "POLICY_REGULATION"
       ]
     },
     {
-      "title": "Google launches Titanium, described as its first dedicated frontier cyber model.",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "description": "TechCrunch reports Google launched Titanium, its first dedicated frontier cyber model, which the company says boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems.",
-      "pubDate": "Wed, 16 Dec 2026 22:01:11 GMT",
+      "title": "Self-improving rubric-generation agent automates evaluation criteria for ML paper reproduction",
+      "link": "https://arxiv.org/abs/2612.25198",
+      "description": "The preprint describes a rubric-generation agent that improves itself from experience: starting from a minimal single-pass generator, an editor proposes revisions to a shared generation policy with model weights fixed, and a validation gate accepts only candidates improving an objective combining score calibration, requirement coverage and matched-leaf agreement.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
       "categories": [
         "Models & agents",
-        "AI Model",
-        "Zero-day Vulnerability",
-        "Cybersecurity",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "The risks of giving ChatGPT access to your computer",
-      "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-      "description": "Engadget examines the risks of letting ChatGPT run your computer, saying OpenAI's Skydive is fast and impressive but comes with security and privacy concerns worth knowing first.",
-      "pubDate": "Wed, 16 Dec 2026 21:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Agents",
-        "Security",
-        "Privacy",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "WIRED writer finds proactive AI agents anticipating needs unsettling",
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "description": "WIRED describes AI agents becoming increasingly capable and proactive, with the author expressing unease as agents start anticipating needs, and notes a race to take control of them.",
-      "pubDate": "Wed, 16 Dec 2026 20:45:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Agents",
-        "Human-AI Interaction",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AWS shows how to build agentic customer research workflows with Quick and Listen Labs",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "description": "The AWS Machine Learning Blog describes connecting the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation, including an AI-moderated concept test with a human approval step and saving the process as a reusable Skill.",
-      "pubDate": "Wed, 16 Dec 2026 20:36:31 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "AI Agents",
-        "Customer Research",
-        "MCP",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "FT reports researcher used OpenAI model to probe elliptic curve encryption weaknesses",
-      "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
-      "description": "The Financial Times reports a Chinese researcher says he used OpenAI's new model to find a theoretical way to attack elliptic curve encryption, which underpins modern digital systems.",
-      "pubDate": "Wed, 16 Dec 2026 20:25:34 GMT",
-      "categories": [
-        "Models & agents",
-        "Encryption",
-        "AI Model",
+        "Self-Improvement",
+        "Rubric Generation",
+        "Agent",
+        "Evaluation",
         "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "LinkedIn post discusses mapping natural language to real medical ontologies",
-      "link": "https://www.linkedin.com/posts/maryammiradi_i-went-down-the-ontology-engineering-activity-7539059744368644096-EZVW",
-      "description": "In a LinkedIn post, Maryam Miradi describes the fun problem of mapping natural language to real medical ontologies, noting that while metformin is clear in an example, real clinical notes are more complicated.",
-      "pubDate": "Wed, 16 Dec 2026 20:11:52 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Medical Ontology",
-        "Ontology",
-        "Clinical Notes",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post asks whether BI is losing ground in web analytics",
-      "link": "https://www.linkedin.com/posts/marco-giordano96_is-bi-losing-ground-in-web-analytics-spoiler-activity-7539056650402451456-pyr0",
-      "description": "In a LinkedIn post, Marco Giordano questions whether BI is losing ground in web analytics, noting that today one can easily store and model data, create templates, use a semantic layer with calculations and definitions, and adopt BI-as-code solutions.",
-      "pubDate": "Wed, 16 Dec 2026 19:59:34 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Data foundations",
-        "Web Analytics",
-        "Business Intelligence",
-        "Semantic Layer",
-        "BI-as-code",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Sevii builds autonomous cyber defense agents on Amazon Bedrock, AWS blog explains",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "description": "The AWS Machine Learning Blog describes how Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. The post covers Sevii's architecture, a customer deployment, and security controls for evaluating autonomous remediation.",
-      "pubDate": "Wed, 16 Dec 2026 19:53:32 GMT",
+      "title": "Study probes whether LLM performance on educational tasks depends on math ability",
+      "link": "https://arxiv.org/abs/2612.25177",
+      "description": "The preprint introduces GradeDescent, which progressively removes grade-level math ability from a pre-trained model to study its role in downstream educational tasks. The authors report math ability correlates with zero-shot performance mainly when data is scarce, and that with sufficient finetuning models converge without recovering the removed ability.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
       "categories": [
         "Models & agents",
-        "Context & retrieval",
-        "Security Controls",
-        "Autonomous Remediation",
-        "Cyber Defense",
-        "AI Agents",
-        "NEW_LEARNING"
+        "Math Ability",
+        "Zero-Shot Performance",
+        "Finetuning",
+        "Educational Tasks",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "AtScale explains metric drift between Snowflake, Power BI, and Excel and how to end it",
-      "link": "https://www.atscale.com/blog/metric-drift-snowflake-power-bi-excel/",
-      "description": "AtScale's blog describes metric drift: when finance changes how revenue is computed and the data team updates Snowflake, Power BI reports and Excel workbooks keep the old rule, and nobody notices until the numbers disagree. The post presents the semantic layer as the way to end such drift.",
-      "pubDate": "Wed, 16 Dec 2026 19:35:16 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Data foundations",
-        "Knowledge & semantics",
-        "Semantic Layer",
-        "Data Warehouse",
-        "Business Intelligence",
-        "Metric Drift",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Cindi Howson post discusses a semantic and context layer for distributed knowledge",
-      "link": "https://www.linkedin.com/posts/biscorecard_of-course-im-excited-and-honored-that-atlan-activity-7539009559709806592-C2tU",
-      "description": "In a LinkedIn post, Cindi Howson writes about a semantic layer and context layer to rule them all, observing that context is naturally distributed and often tribal knowledge, and that thinking on this needs to mature.",
-      "pubDate": "Wed, 16 Dec 2026 16:52:27 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Tribal Knowledge",
-        "Semantic Layer",
-        "Context Layer",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AWS post shows how Trust in Depth lets AI agents take on more responsibility safely",
-      "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "description": "The AWS Machine Learning Blog describes how AI agents can act on a company's behalf, and walks one airline-rebooking rule through four questions of Trust in Depth, using AWS Greenlight, AWS IAM for agents, and enforcement outside the agent to delegate hard-to-undo work.",
-      "pubDate": "Wed, 16 Dec 2026 16:43:51 GMT",
+      "title": "arXiv paper introduces RSIGraph, a recursively self-improving planner for graph reasoning",
+      "link": "https://arxiv.org/abs/2612.25152",
+      "description": "The paper observes that LLMs struggle with graph algorithmic tasks as graph size and topological complexity increase, and that divide-and-conquer multi-agent strategies depend critically on graph partitioning and task decomposition. It proposes RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback, producing task-aware partitions and decomposing problems into subgraph-specific questions.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
       "categories": [
         "Models & agents",
-        "Data foundations",
-        "Access Control",
-        "AI Agents",
-        "Trust In Depth",
-        "NEW_LEARNING"
+        "Analytics & metrics",
+        "Knowledge & semantics",
+        "Graph-Based Reasoning",
+        "Multi-Agent Strategy",
+        "Self-Improvement",
+        "Graph Partitioning",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "The New Stack: Gemini Decision 2 tops AI leaderboard while Nvidia's open rival lands mid-table",
-      "link": "https://thenewstack.io/gemini-decision-2-model-leaderboard/",
-      "description": "The New Stack reports that Google's Gemini Decision 2 model reached joint first on an AI leaderboard while Nvidia's open rival placed mid-table, noting that decision models are gaining attention alongside traditional LLMs built to generate content and reason.",
-      "pubDate": "Wed, 16 Dec 2026 16:41:57 GMT",
+      "title": "arXiv paper proposes C2Align framework to calibrate agentic LLMs for clinical prediction",
+      "link": "https://arxiv.org/abs/2612.25160",
+      "description": "The paper notes that agentic LLMs show promise in clinical prediction from real-world clinical data, but their calibration — whether predicted probabilities reflect absolute clinical risk — remains largely unknown. The authors offer theoretical analyses of how agentic architectures, task knowledge and tool use affect calibration, and propose C2Align, a Calibrated and Clinically Aligned framework that aligns an ensemble of task-homogeneous LLM agents with a complementary agent branch.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
       "categories": [
         "Models & agents",
-        "Decision Model",
+        "Analytics & metrics",
+        "Agent",
+        "Clinical Prediction",
+        "Tool Use",
+        "Calibration",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "AIDE: multi-agent LLM framework automates inverse structural design of stretchable electronics",
+      "link": "https://arxiv.org/abs/2612.25217",
+      "description": "The preprint presents AIDE, an autonomous multi-agent framework where LLMs and vision-language models drive a reasoning-simulation-optimization loop coupling finite-element analysis with active-learning optimization. The authors report an AIDE-designed serpentine interconnect reaching 121.6% measured stretchability and more Pareto-optimal geometries than random sampling within the same simulation budget.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
         "Large Language Models",
-        "AI Leaderboard",
-        "FACT"
+        "Active Learning",
+        "Multi-Agent Framework",
+        "Simulation Optimization",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "LinkedIn post argues business logic should live in a vendor-independent semantic layer",
-      "link": "https://www.linkedin.com/posts/shmidtk_i-think-dax-is-dead-and-honestly-most-activity-7539006823446507520-h2kh",
-      "description": "In a LinkedIn post, Kirill Shmidt argues that while a semantic layer is absolutely needed, it should not belong to Power BI; business logic should instead be centralized, vendor-independent, Git-controlled, and tested.",
-      "pubDate": "Wed, 16 Dec 2026 16:41:34 GMT",
+      "title": "The Register: Redis recovering after attackers compromised credentials and boosted backups",
+      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "description": "The Register reports that Redis is recovering after attackers compromised credentials and boosted backups, with the database company confident the incident did not escalate to a supply chain attack.",
+      "pubDate": "Thu, 17 Dec 2026 03:56:04 GMT",
       "categories": [
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Semantic Layer",
-        "Business Logic",
-        "OPINION_ANALYSIS"
+        "Data foundations",
+        "Credential Compromise",
+        "Supply Chain Attack",
+        "Security Incident",
+        "Database",
+        "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "ZDNET: Google launches Gemini Titanium cyber model with a stricter access tier",
-      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-      "description": "ZDNET reports Google launched a new Gemini Titanium cybersecurity model with a stricter tier for access, and says DeepMind researchers spoke more about the company's use of recursive self-improvement.",
-      "pubDate": "Wed, 16 Dec 2026 16:04:42 GMT",
+      "title": "Meta details a framework for anonymizing unstructured text data",
+      "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "description": "Meta's engineering blog describes a set of data transformation techniques that reduce identifiability rates of unstructured text, aiming to make re-identification by external intruders or internal reversal attempts very low.",
+      "pubDate": "Thu, 17 Dec 2026 00:30:37 GMT",
+      "categories": [
+        "Data foundations",
+        "Unstructured Text",
+        "Re-identification Risk",
+        "Data Transformation",
+        "Anonymization",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards under competition",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "description": "TechCrunch reports that sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and competition undermine the companies' ability to police their own AI safety practices.",
+      "pubDate": "Thu, 17 Dec 2026 00:21:58 GMT",
       "categories": [
         "Models & agents",
-        "Cybersecurity",
-        "Recursive Self-Improvement",
-        "Access Tier",
+        "AI Safety",
+        "AI Regulation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Datasette Enrichments adds agent support for suggesting and configuring data transformations",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "description": "Simon Willison's blog post describes Datasette Enrichments, which applies row-by-row transformations to a table for tasks like geocoding or regex-based extraction, with a new release adding Datasette Agent support so an agent can suggest and configure enrichments to run against your data.",
+      "pubDate": "Wed, 16 Dec 2026 23:54:15 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "Human-AI interaction",
+        "AI Agents",
+        "Geocoding",
+        "Data Transformation",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1 models for real-time voice AI",
+      "link": "https://thenewstack.io/gemini-live-duplex-voice/",
+      "description": "The New Stack reports that Google launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice, with Duplex 1 able to listen, watch, and talk at the same time.",
+      "pubDate": "Wed, 16 Dec 2026 23:01:14 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Voice AI",
+        "AI Model",
+        "Real-Time Interaction",
         "NEW_TOOL"
       ]
     }
