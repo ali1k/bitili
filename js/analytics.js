@@ -1,14 +1,13 @@
 (function () {
   'use strict';
 
-  // Google Tag Manager container; Google Analytics is configured inside it.
-  // The container loads only after the visitor allows analytics.
-  var CONTAINER_ID = 'GTM-M3BBN8PQ';
+  // GA4 measurement ID. Google Analytics loads only after the visitor allows analytics.
+  var MEASUREMENT_ID = 'G-N6FXHVNC9M';
   var STORAGE_KEY = 'bitili-analytics-consent';
 
   var settingsLink = document.getElementById('cookie-settings');
 
-  if (!/^GTM-[A-Z0-9]+$/.test(CONTAINER_ID)) return;
+  if (!/^G-[A-Z0-9]+$/.test(MEASUREMENT_ID)) return;
 
   window.dataLayer = window.dataLayer || [];
   function gtag() {
@@ -48,11 +47,12 @@
   function load() {
     if (loaded) return;
     loaded = true;
-    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     var script = document.createElement('script');
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(CONTAINER_ID);
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(MEASUREMENT_ID);
     document.head.appendChild(script);
+    gtag('js', new Date());
+    gtag('config', MEASUREMENT_ID);
   }
 
   function clearAnalyticsCookies() {
@@ -124,14 +124,8 @@
     if (returnFocus === settingsLink) actions.lastChild.focus();
   }
 
-  // Custom events for Tag Manager triggers (Trigger type: Custom Event).
   function track(name, params) {
-    if (!granted) return;
-    var payload = { event: name };
-    Object.keys(params || {}).forEach(function (key) {
-      payload[key] = params[key];
-    });
-    window.dataLayer.push(payload);
+    if (granted) gtag('event', name, params || {});
   }
 
   if (settingsLink) {
@@ -144,7 +138,7 @@
   else openBanner();
 
   // Key interactions, sent only after consent. Page views, scrolls, and outbound clicks
-  // come from GA4 enhanced measurement once the GA4 tag fires in the container.
+  // come from GA4 enhanced measurement.
   document.addEventListener('click', function (event) {
     var target = event.target.closest ? event.target : null;
     if (!target) return;
