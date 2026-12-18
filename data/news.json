@@ -1,221 +1,211 @@
 {
-  "generatedAt": "2026-12-17T21:59:48Z",
+  "generatedAt": "2026-12-18T05:13:23Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Inside the labs racing to build intelligent robots: real data versus simulation",
-      "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "description": "The New York Times reports on two labs pursuing different ideas for building intelligent robots, examining whether they need reams of real-world data or can be trained largely in AI simulations.",
-      "pubDate": "Thu, 17 Dec 2026 10:02:36 GMT",
+      "title": "Hugging Face blog post on fine-tuning NVIDIA Nemotron 3.5 for model handoff decisions in agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "description": "The listed blog post covers fine-tuning NVIDIA Nemotron 3.5 for deciding model handoff in agents; no excerpt is available to verify its contents.",
+      "pubDate": "Thu, 17 Dec 2026 22:51:03 GMT",
       "categories": [
         "Models & agents",
-        "Data foundations",
-        "AI Simulation",
-        "Training Data",
-        "Intelligent Robots",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Researcher behind EU AI watermarking rulebook argues labeling AI content defends against disinformation.",
-      "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
-      "description": "The Conversation publishes an argument by a researcher who helped define the EU's AI watermarking rulebook, contending that labeling machine-created or altered content supports democratic resilience against manipulation.",
-      "pubDate": "Thu, 17 Dec 2026 09:50:21 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Watermarking",
-        "Disinformation",
-        "AI Content Labeling",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Year of the Graph: semantic renaissance moves from data engineering to AI agents and SemOps",
-      "link": "https://yearofthegraph.xyz/newsletter/2026/12/from-data-engineering-to-the-semantic-renaissance-ontologies-ai-agents-semops-and-the-8-3b-context-layer-market-the-year-of-the-graph-newsletter-vol-33-winter-2026-2027/",
-      "description": "The newsletter argues that fast pipelines without explicit meaning deliver context drift at scale, and that making semantics reliable for AI agents requires governance, decision layers and durable infrastructure beyond auto-generated schemas. It frames a 'semantic renaissance' reaching the engineering floor and discusses the context layer market.",
-      "pubDate": "Thu, 17 Dec 2026 09:23:16 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Models & agents",
-        "Context Layer",
-        "Semantics",
-        "AI Agents",
-        "Data Pipelines",
-        "Governance",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Neo4j blog explains using decision models in graph traversal",
-      "link": "https://medium.com/neo4j/graph-traversal-with-decisions-1d8a4fa54850?source=rss----c0e10f7c3cc0---4",
-      "description": "The Neo4j developer blog post introduces using decision models in Neo4j graph traversal, opening with an analogy about how directions should be phrased and framed to be understandable and unambiguous to the person receiving them.",
-      "pubDate": "Thu, 17 Dec 2026 09:09:50 GMT",
-      "categories": [
-        "Data foundations",
-        "Knowledge & semantics",
-        "Graph Traversal",
-        "Decision Model",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "W3C invites implementations of Recognized Entities v1.0 specification",
-      "link": "https://www.w3.org/news/2026/w3c-invites-implementations-of-recognized-entities-v1-0/",
-      "description": "W3C invites implementations of Recognized Entities v1.0, a specification describing a data model for describing one or more recognized entities, such as persons or organizations, as known to perform specific actions like issuing or verifying a verifiable credential.",
-      "pubDate": "Thu, 17 Dec 2026 07:17:00 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Verifiable Credential",
-        "Data Model",
-        "Entity Recognition",
-        "Standard",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Self-improving rubric-generation agent automates evaluation criteria for ML paper reproduction",
-      "link": "https://arxiv.org/abs/2612.25198",
-      "description": "The preprint describes a rubric-generation agent that improves itself from experience: starting from a minimal single-pass generator, an editor proposes revisions to a shared generation policy with model weights fixed, and a validation gate accepts only candidates improving an objective combining score calibration, requirement coverage and matched-leaf agreement.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "title": "Roboflow guide picks the best vision models for edge deployment on Jetson and Raspberry Pi",
+      "link": "https://roboflow.com/blog/best-vision-models-for-edge-deployment-2",
+      "description": "The Roboflow blog post guides readers on choosing vision models for edge deployment on Jetson or Raspberry Pi hardware, including training RF-DETR and running it with Roboflow Inference.",
+      "pubDate": "Thu, 17 Dec 2026 22:28:00 GMT",
       "categories": [
         "Models & agents",
-        "Self-Improvement",
-        "Rubric Generation",
-        "Agent",
-        "Evaluation",
-        "SCIENTIFIC_DISCOVERY"
+        "AI Model Training",
+        "Edge Deployment",
+        "Vision Model",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Study probes whether LLM performance on educational tasks depends on math ability",
-      "link": "https://arxiv.org/abs/2612.25177",
-      "description": "The preprint introduces GradeDescent, which progressively removes grade-level math ability from a pre-trained model to study its role in downstream educational tasks. The authors report math ability correlates with zero-shot performance mainly when data is scarce, and that with sufficient finetuning models converge without recovering the removed ability.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Math Ability",
-        "Zero-Shot Performance",
-        "Finetuning",
-        "Educational Tasks",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "arXiv paper introduces RSIGraph, a recursively self-improving planner for graph reasoning",
-      "link": "https://arxiv.org/abs/2612.25152",
-      "description": "The paper observes that LLMs struggle with graph algorithmic tasks as graph size and topological complexity increase, and that divide-and-conquer multi-agent strategies depend critically on graph partitioning and task decomposition. It proposes RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback, producing task-aware partitions and decomposing problems into subgraph-specific questions.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Graph-Based Reasoning",
-        "Multi-Agent Strategy",
-        "Self-Improvement",
-        "Graph Partitioning",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "arXiv paper proposes C2Align framework to calibrate agentic LLMs for clinical prediction",
-      "link": "https://arxiv.org/abs/2612.25160",
-      "description": "The paper notes that agentic LLMs show promise in clinical prediction from real-world clinical data, but their calibration — whether predicted probabilities reflect absolute clinical risk — remains largely unknown. The authors offer theoretical analyses of how agentic architectures, task knowledge and tool use affect calibration, and propose C2Align, a Calibrated and Clinically Aligned framework that aligns an ensemble of task-homogeneous LLM agents with a complementary agent branch.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Agent",
-        "Clinical Prediction",
-        "Tool Use",
-        "Calibration",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "AIDE: multi-agent LLM framework automates inverse structural design of stretchable electronics",
-      "link": "https://arxiv.org/abs/2612.25217",
-      "description": "The preprint presents AIDE, an autonomous multi-agent framework where LLMs and vision-language models drive a reasoning-simulation-optimization loop coupling finite-element analysis with active-learning optimization. The authors report an AIDE-designed serpentine interconnect reaching 121.6% measured stretchability and more Pareto-optimal geometries than random sampling within the same simulation budget.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Large Language Models",
-        "Active Learning",
-        "Multi-Agent Framework",
-        "Simulation Optimization",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "The Register: Redis recovering after attackers compromised credentials and boosted backups",
-      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-      "description": "The Register reports that Redis is recovering after attackers compromised credentials and boosted backups, with the database company confident the incident did not escalate to a supply chain attack.",
-      "pubDate": "Thu, 17 Dec 2026 03:56:04 GMT",
+      "title": "Databricks explains how it swaps the Paxos quorum behind every Lakebase Postgres commit",
+      "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+      "description": "The Databricks Blog describes how high availability in Lakebase Postgres starts in storage, with every commit written through a Paxos quorum, and explains how that quorum is swapped.",
+      "pubDate": "Thu, 17 Dec 2026 22:04:44 GMT",
       "categories": [
         "Data foundations",
-        "Credential Compromise",
-        "Supply Chain Attack",
-        "Security Incident",
         "Database",
-        "SECURITY_INCIDENT"
+        "Consensus Protocol",
+        "Data Storage",
+        "High Availability",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Meta details a framework for anonymizing unstructured text data",
-      "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-      "description": "Meta's engineering blog describes a set of data transformation techniques that reduce identifiability rates of unstructured text, aiming to make re-identification by external intruders or internal reversal attempts very low.",
-      "pubDate": "Thu, 17 Dec 2026 00:30:37 GMT",
+      "title": "Datasette Paper plugin adds collaborative markdown documents with embedded tables and SQL",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "description": "Simon Willison's blog describes Datasette Paper, a guest-presented collaborative document editing plugin for Datasette that lets multiple authors edit markdown documents live, embed filtered tables via URL, run custom SQL queries through slash commands, and embed custom widgets such as a Leaflet-powered view of earthquake table rows.",
+      "pubDate": "Thu, 17 Dec 2026 21:14:21 GMT",
       "categories": [
         "Data foundations",
-        "Unstructured Text",
-        "Re-identification Risk",
-        "Data Transformation",
-        "Anonymization",
+        "Analytics & metrics",
+        "Human-AI interaction",
+        "Collaborative Editing",
+        "SQL",
+        "Data Visualization",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "AWS Quick adds conversational building and refining of multi-sheet dashboards",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "description": "The AWS Machine Learning Blog describes how AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation and publish it as a dashboard, walking through one category review from first prompt to finished analysis.",
+      "pubDate": "Thu, 17 Dec 2026 21:02:54 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Human-AI interaction",
+        "Natural Language Interface",
+        "Conversational Analytics",
+        "Dashboard",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "MIT method summarizes AI models' training calculations to fit small devices",
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "description": "MIT News reports a new method that helps AI models summarize the calculations they would otherwise write out during training, saving memory on hardware with limited computing power when adapting models to small devices.",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Edge Deployment",
+        "AI Model Training",
+        "Memory Optimization",
         "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards under competition",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "description": "TechCrunch reports that sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and competition undermine the companies' ability to police their own AI safety practices.",
-      "pubDate": "Thu, 17 Dec 2026 00:21:58 GMT",
+      "title": "Neo4j describes customer context graphs giving AI agents a 360-degree view of customers",
+      "link": "https://neo4j.com/blog/agentic-ai/customer-context-graph/",
+      "description": "The Neo4j Blog post presents customer context graphs that give AI agents a 360-degree view of customers, opening with a support scenario where an agent must draw on prior chat logs, tickets, and account and purchase details.",
+      "pubDate": "Thu, 17 Dec 2026 20:38:34 GMT",
       "categories": [
-        "Models & agents",
-        "AI Safety",
-        "AI Regulation",
-        "POLICY_REGULATION"
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Data foundations",
+        "Customer Context",
+        "Knowledge Graph",
+        "AI Agents",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Datasette Enrichments adds agent support for suggesting and configuring data transformations",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "description": "Simon Willison's blog post describes Datasette Enrichments, which applies row-by-row transformations to a table for tasks like geocoding or regex-based extraction, with a new release adding Datasette Agent support so an agent can suggest and configure enrichments to run against your data.",
-      "pubDate": "Wed, 16 Dec 2026 23:54:15 GMT",
+      "title": "Neo4j names winners of Relate Hackathon 2026 with 2,000 participants and 800 projects",
+      "link": "https://medium.com/neo4j/announcing-the-winners-of-the-relate-hackathon-2026-6ee0984af71c?source=rss----c0e10f7c3cc0---4",
+      "description": "Neo4j announces the winners of the Relate Hackathon 2026, run on Devpost with the theme 'Context, Connected,' saying 2,000 participants built almost 800 projects using its embedded database, including agent memory tools, health apps, games, and MCP-server-backed builds.",
+      "pubDate": "Thu, 17 Dec 2026 20:01:51 GMT",
       "categories": [
         "Data foundations",
+        "Context & retrieval",
+        "Models & agents",
+        "Model Context Protocol",
+        "Graph Databases",
+        "Agent Memory",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Databricks and NVIDIA go beyond retrieval to improve document reasoning",
+      "link": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+      "description": "A Databricks blog post, co-published with NVIDIA, describes moving beyond retrieval for document reasoning, noting that much enterprise knowledge lives in unstructured documents such as financial ones.",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Retrieval",
+        "Document Reasoning",
+        "Unstructured Documents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Hydrolix argues affordable access to historical security data is key to AI-driven threat detection and investigation.",
+      "link": "https://thenewstack.io/hydrolix-searchable-security-data/",
+      "description": "The New Stack describes Hydrolix Field CISO Matteo Rebeschini explaining why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations. The piece is framed around giving AI security agents a longer, searchable memory.",
+      "pubDate": "Thu, 17 Dec 2026 19:25:40 GMT",
+      "categories": [
+        "Data foundations",
+        "Context & retrieval",
+        "Models & agents",
+        "Threat Detection",
+        "Agent Memory",
+        "Historical Security Data",
+        "Agentic Security Operations",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Mistral says its new open-weight models are cheap enough to compete with China's offerings",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "description": "WIRED reports Mistral released new open-weight models, described as Nano and Flash 5 in the headline, that are not as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "pubDate": "Thu, 17 Dec 2026 18:42:51 GMT",
+      "categories": [
+        "Models & agents",
+        "Pricing",
+        "Open-Weight Models",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "GS Caltex uses an agent built on Claude Code and Amazon Bedrock to streamline MLOps onboarding",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "description": "The AWS blog describes how GS Caltex and GS Neotek standardized their ML models onto one template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once, cutting new-model onboarding from a week to a median of 4.3 hours.",
+      "pubDate": "Thu, 17 Dec 2026 18:31:34 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Analytics & metrics",
+        "Model Onboarding",
+        "Agent",
+        "MLOps",
+        "Machine Learning",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Databricks describes upgrading thousands of MySQL database instances to MySQL 8.4",
+      "link": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+      "description": "The Databricks blog describes operating thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS and how the company upgraded them to MySQL 8.4.",
+      "pubDate": "Thu, 17 Dec 2026 18:30:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Cloud Regions",
+        "Database Migration",
+        "OLTP Databases",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Meta opens its Muse Realtime Voice speech-to-speech model to developers",
+      "link": "https://thenewstack.io/meta-muse-realtime-voice/",
+      "description": "The New Stack reports that Meta made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers as of Thursday, per the outlet's feed summary.",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 GMT",
+      "categories": [
         "Models & agents",
         "Human-AI interaction",
         "AI Agents",
-        "Geocoding",
-        "Data Transformation",
+        "Speech-To-Speech Model",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1 models for real-time voice AI",
-      "link": "https://thenewstack.io/gemini-live-duplex-voice/",
-      "description": "The New Stack reports that Google launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice, with Duplex 1 able to listen, watch, and talk at the same time.",
-      "pubDate": "Wed, 16 Dec 2026 23:01:14 GMT",
+      "title": "Roboflow publishes a step-by-step guide to connecting an Amazon S3 bucket",
+      "link": "https://roboflow.com/blog/connect-your-amazon-s3-bucket-to-roboflow",
+      "description": "Roboflow's blog offers a click-by-click guide to mirroring an S3 bucket into Roboflow using an IAM role, an External ID, and a bucket-scoped read policy.",
+      "pubDate": "Thu, 17 Dec 2026 17:48:17 GMT",
       "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Voice AI",
-        "AI Model",
-        "Real-Time Interaction",
-        "NEW_TOOL"
+        "Data foundations",
+        "Data Integration",
+        "Cloud Storage",
+        "Access Control",
+        "NEW_LEARNING"
       ]
     }
   ]
