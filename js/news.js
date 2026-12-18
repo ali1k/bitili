@@ -4,12 +4,24 @@
   var FEED_URL = 'https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50';
   var SNAPSHOT_URL = 'data/news.json';
   var MAX_ITEMS = 15;
+  var VISIBLE_ITEMS = 6;
+
+  // Story types assigned by the news intelligence graph.
+  var KINDS = {
+    NEW_TOOL: 'New tool',
+    SCIENTIFIC_DISCOVERY: 'Research',
+    OPINION_ANALYSIS: 'Analysis',
+    NEW_LEARNING: 'Learning',
+    EVENT: 'Event',
+    FACT: 'Fact'
+  };
 
   // Broad labels that do not help readers scan the list.
   var HIDDEN_TAGS = { ai: true, news: true };
 
   var list = document.getElementById('news-list');
   var status = document.getElementById('news-status');
+  var more = document.getElementById('news-more');
   if (!list) return;
 
   var dateFormatter = new Intl.DateTimeFormat('en-GB', {
@@ -39,11 +51,19 @@
       })
       .filter(function (category) {
         if (!category || category.length > 32) return false;
-        // Skip taxonomy codes such as SCIENTIFIC_DISCOVERY or EVENT.
-        if (/^[A-Z0-9_\s-]+$/.test(category)) return false;
+        // Story types are shown separately; skip them and any other taxonomy codes.
+        if (KINDS[category] || /^[A-Z0-9]+(_[A-Z0-9]+)+$/.test(category)) return false;
         return !HIDDEN_TAGS[category.toLowerCase()];
       })
       .slice(0, 3);
+  }
+
+  function kindFor(categories) {
+    for (var i = 0; i < (categories || []).length; i++) {
+      var kind = KINDS[(categories[i] || '').trim()];
+      if (kind) return kind;
+    }
+    return '';
   }
 
   function normalize(item) {
@@ -92,16 +112,16 @@
 
   function buildItem(item) {
     var li = document.createElement('li');
-    li.className = 'news-item';
+    li.className = 'signal';
 
     var link = document.createElement('a');
-    link.className = 'news-link';
+    link.className = 'signal-link';
     link.href = item.link;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
 
-    var meta = document.createElement('div');
-    meta.className = 'news-meta';
+    var meta = document.createElement('span');
+    meta.className = 'signal-meta';
 
     var time = document.createElement('time');
     var published = item.pubDate ? new Date(item.pubDate) : null;
@@ -113,34 +133,42 @@
     }
     meta.appendChild(time);
 
+    var kind = kindFor(item.categories);
+    if (kind) {
+      var kindLabel = document.createElement('span');
+      kindLabel.className = 'signal-kind';
+      kindLabel.textContent = kind;
+      meta.appendChild(kindLabel);
+    }
+
     var source = document.createElement('span');
-    source.className = 'news-source';
+    source.className = 'signal-source';
     source.textContent = hostOf(item.link);
     source.title = source.textContent;
     meta.appendChild(source);
 
-    var body = document.createElement('div');
-    body.className = 'news-body';
+    var body = document.createElement('span');
+    body.className = 'signal-body';
 
     var title = document.createElement('h3');
-    title.className = 'news-title';
+    title.className = 'signal-title';
     title.textContent = item.title;
     body.appendChild(title);
 
     if (item.description) {
       var description = document.createElement('p');
-      description.className = 'news-desc';
+      description.className = 'signal-desc';
       description.textContent = item.description;
       body.appendChild(description);
     }
 
     var topics = topicsFor(item.categories);
     if (topics.length) {
-      var tags = document.createElement('div');
-      tags.className = 'news-tags';
+      var tags = document.createElement('span');
+      tags.className = 'signal-tags';
       topics.forEach(function (topic) {
         var tag = document.createElement('span');
-        tag.className = 'news-tag';
+        tag.className = 'signal-tag';
         tag.textContent = topic;
         tags.appendChild(tag);
       });
@@ -148,7 +176,7 @@
     }
 
     var arrow = document.createElement('span');
-    arrow.className = 'news-arrow';
+    arrow.className = 'signal-arrow';
     arrow.setAttribute('aria-hidden', 'true');
     arrow.innerHTML = '<svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 
@@ -158,6 +186,30 @@
     li.appendChild(link);
 
     return li;
+  }
+
+  function collapse() {
+    var count = list.children.length;
+    if (!more) return;
+    if (count > VISIBLE_ITEMS) {
+      list.classList.add('is-collapsed');
+      more.hidden = false;
+      more.textContent = 'Show ' + (count - VISIBLE_ITEMS) + ' more stories';
+    } else {
+      list.classList.remove('is-collapsed');
+      more.hidden = true;
+    }
+  }
+
+  if (more) {
+    more.addEventListener('click', function () {
+      list.classList.remove('is-collapsed');
+      more.hidden = true;
+      var next = list.children[VISIBLE_ITEMS];
+      var nextLink = next && next.querySelector('a');
+      if (nextLink) nextLink.focus({ preventScroll: true });
+      document.dispatchEvent(new CustomEvent('news:rendered'));
+    });
   }
 
   function render(items) {
@@ -176,9 +228,17 @@
 
     list.setAttribute('aria-busy', 'false');
     if (status) status.hidden = true;
+    collapse();
+    document.dispatchEvent(new CustomEvent('news:rendered'));
   }
 
   function showError() {
+    // Keep the stories pre-rendered into the page when live sources fail.
+    if (list.querySelector('.signal')) {
+      list.setAttribute('aria-busy', 'false');
+      collapse();
+      return;
+    }
     list.innerHTML = '';
     list.setAttribute('aria-busy', 'false');
     if (!status) return;
@@ -224,6 +284,17 @@
       .catch(function () {
         next(index + 1);
       });
+  }
+
+  if (!list.querySelector('.signal')) {
+    list.setAttribute('aria-busy', 'true');
+    for (var i = 0; i < 3; i++) {
+      var placeholder = document.createElement('li');
+      placeholder.className = 'signal-skeleton';
+      list.appendChild(placeholder);
+    }
+  } else {
+    collapse();
   }
 
   next(0);

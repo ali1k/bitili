@@ -14,6 +14,31 @@ Allow: /
 User-agent: Yandex
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+# Allow link-preview bots so shared links show the title and image
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
 # Block AI crawlers and scrapers
 User-agent: GPTBot
 Disallow: /

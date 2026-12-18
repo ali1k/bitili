@@ -2,292 +2,375 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bitili — Knowledge Intelligence | AI-Powered Knowledge Graph Exploration</title>
-  <meta name="description" content="Bitili is an AI platform for exploring knowledge graphs through natural conversation. Query complex data, automate workflows, and search documents — no queries required.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bitili — Semantic Knowledge Graphs for People &amp; AI Agents</title>
+  <meta name="description" content="Bitili gives your data meaning: semantic knowledge graphs that people and AI agents both understand, with ontologies, reasoning, and answers traced to sources.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Bitili">
-  <meta name="keywords" content="knowledge intelligence, knowledge graphs, AI platform, natural language queries, semantic search, automated workflows, graph exploration, agentic AI">
   <link rel="canonical" href="https://bitili.com/">
+  <link rel="alternate" type="application/rss+xml" title="Bitili news intelligence" href="https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&amp;minRelevance=50">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bitili.com/">
-  <meta property="og:title" content="Bitili — Knowledge Intelligence">
-  <meta property="og:description" content="An AI platform for exploring knowledge graphs through natural conversation — no queries required.">
-  <meta property="og:image" content="https://bitili.com/img/favicon-512x512.png">
   <meta property="og:site_name" content="Bitili">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Bitili — Give your data meaning for people and AI agents">
+  <meta property="og:description" content="Semantic knowledge graphs that make your data understandable to people and machine-readable for AI agents, with every answer traced to its source.">
+  <meta property="og:image" content="https://bitili.com/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bitili — give your data meaning for people and AI agents">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Bitili — Knowledge Intelligence">
-  <meta name="twitter:description" content="An AI platform for exploring knowledge graphs through natural conversation — no queries required.">
-  <meta name="twitter:image" content="https://bitili.com/img/favicon-512x512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bitili — Give your data meaning for people and AI agents">
+  <meta name="twitter:description" content="Semantic knowledge graphs that make your data understandable to people and machine-readable for AI agents, with every answer traced to its source.">
+  <meta name="twitter:image" content="https://bitili.com/img/og-image.png">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-  <meta name="theme-color" content="#3d5afe">
+  <link rel="icon" type="image/svg+xml" href="/img/logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#070b1f">
+  <meta name="color-scheme" content="dark">
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..900&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="/css/site.css">
 
-  <link rel="stylesheet" href="css/creative.css">
-
-  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Bitili",
-    "url": "https://bitili.com",
-    "description": "AI platform for exploring knowledge graphs through natural conversation. Query complex data, automate workflows, and search documents semantically.",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web",
-    "offers": {
-      "@type": "Offer",
-      "url": "https://platform.bitili.com"
-    },
-    "author": {
-      "@type": "Organization",
-      "name": "Bitili",
-      "url": "https://bitili.com",
-      "email": "ali@bitili.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Amstelveen",
-        "addressCountry": "NL"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://bitili.com/#organization",
+        "name": "Bitili",
+        "url": "https://bitili.com/",
+        "logo": "https://bitili.com/img/favicon-512x512.png",
+        "email": "ali@bitili.com",
+        "slogan": "Where every bit of intelligence matters.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Amstelveen",
+          "addressCountry": "NL"
+        },
+        "knowsAbout": ["Knowledge graphs", "Semantic web", "Ontology engineering", "Linked data", "RDF", "SPARQL", "SHACL", "Datalog", "Semantic search", "Knowledge-enriched AI", "AI agents", "News intelligence"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://bitili.com/#website",
+        "url": "https://bitili.com/",
+        "name": "Bitili",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://bitili.com/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://bitili.com/#platform",
+        "name": "Bitili platform",
+        "url": "https://platform.bitili.com",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Knowledge graph and semantic AI platform",
+        "operatingSystem": "Web",
+        "description": "A semantic knowledge graph platform that gives data shared meaning for people and AI agents: ontology modelling, machine-readable RDF, natural-language and SPARQL querying, reasoning with Datalog rules and SHACL constraints, semantic search, and automated AI workflows.",
+        "featureList": [
+          "Ontology modelling",
+          "Machine-readable RDF using standard vocabularies such as SKOS, PROV, and Dublin Core",
+          "Natural-language graph querying with SPARQL",
+          "Semantic search across documents and graph data",
+          "Inference with Datalog rules",
+          "Validation with SHACL constraints",
+          "Automated AI workflows delivered to web, Telegram, and WhatsApp"
+        ],
+        "publisher": { "@id": "https://bitili.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://bitili.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a knowledge graph?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A knowledge graph stores facts as typed connections between things: an article covers a story, a quoted passage supports a claim, a concept sits under a broader topic. Because every connection has a defined meaning, people can read it and software, including AI agents, can query it and reason over it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do AI agents need semantics?",
+            "acceptedAnswer": { "@type": "Answer", "text": "AI agents work best when data says what it means. A knowledge graph gives every record a type, every link a defined relationship, and every fact a source, so agents can interpret data without guessing, follow the same definitions as your team, and show where each answer came from." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is knowledge-enriched AI?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Knowledge-enriched AI combines a language model with a knowledge graph. The model handles language; the graph supplies the facts, definitions, and rules. Answers come from your data and can be traced back to the facts and steps that produced them." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to know SPARQL or ontology design to use Bitili?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. You ask questions in plain language and the agent writes and runs the graph query for you. If you do know SPARQL, Datalog, or SHACL, you can work with them directly." }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Bitili reason over data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Bitili stores knowledge as a graph, queries it with SPARQL, infers new facts with Datalog rules, and validates data against SHACL constraints." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I receive results?",
+            "acceptedAnswer": { "@type": "Answer", "text": "On the web, in Telegram, and in WhatsApp. Workflows can run on demand, on a schedule, or when an event happens." }
+          }
+        ]
       }
-    }
+    ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav">
-    <a href="/" class="nav-brand">
-      <img src="img/logo.svg" alt="Bitili" class="nav-logo">
-      Bitili
+  <div class="space" aria-hidden="true">
+    <canvas id="graph-space"></canvas>
+    <div class="horizon"></div>
+  </div>
+
+  <header class="site-header">
+    <a href="/" class="brand" aria-label="Bitili home">
+      <img src="/img/logo.svg" alt="" width="28" height="28">
+      <span>Bitili</span>
     </a>
-    <a href="https://platform.bitili.com" class="nav-link">Sign In</a>
-  </nav>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#platform">Platform</a>
+      <a href="#signals">News</a>
+      <a href="#questions">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="https://platform.bitili.com" class="header-cta">Sign in</a>
+  </header>
 
-  <main>
-    <section class="hero">
-      <canvas id="particles"></canvas>
-      <div class="hero-eyebrow">Knowledge Intelligence</div>
-      <h1>Every bit of intelligence, at your fingertips</h1>
-      <p>An AI platform for exploring knowledge graphs through natural conversation — no queries required.</p>
-      <a href="https://platform.bitili.com" class="btn-primary">
-        Explore the Platform
-        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow motto">Where every bit of intelligence matters</p>
+        <h1 id="hero-title">Give your data meaning <em>for people and AI&nbsp;agents.</em></h1>
+        <p class="lede">Bitili turns documents and databases into a semantic knowledge graph, so people can explore your data and AI agents can reason over it — with every answer traced to its source.</p>
+        <div class="actions">
+          <a href="https://platform.bitili.com" class="btn btn-amber">
+            Open the platform
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#platform" class="btn btn-ghost">See what it does</a>
+        </div>
+      </div>
+
+      <div class="query" id="query" aria-label="Example questions answered by the News Intelligence graph">
+        <p class="query-caption">Live example · Bitili's News Intelligence graph</p>
+        <div class="query-line">
+          <span class="query-prompt" aria-hidden="true">ask</span>
+          <span class="query-text" id="query-text">Which sources reported the semantic layer story?</span>
+          <span class="caret" aria-hidden="true"></span>
+        </div>
+        <p class="query-answer" id="query-answer" aria-live="polite">
+          <span class="answer-value">One industry newsletter</span>
+          <span class="answer-trace">inferred from PUBLISHED → COVERS</span>
+        </p>
+        <div class="query-chips" role="group" aria-label="Try a question">
+          <button type="button" class="chip" data-question="0" aria-pressed="true">Sources</button>
+          <button type="button" class="chip" data-question="1" aria-pressed="false">Evidence</button>
+          <button type="button" class="chip" data-question="2" aria-pressed="false">Stack layer</button>
+        </div>
+      </div>
+
     </section>
 
-    <section class="news" id="news">
-      <div class="news-inner">
-        <div class="section-head">
-          <p class="section-label">News intelligence</p>
-          <h2>What is happening in the knowledge-enriched AI domain</h2>
-          <p class="section-sub">The latest stories collected, classified, and enriched by Bitili's news intelligence graph — updated continuously.</p>
+    <section class="platform" id="platform" aria-labelledby="platform-title">
+      <div class="section-head">
+        <p class="eyebrow">What the platform does</p>
+        <h2 id="platform-title">Knowledge-enriched AI services, built on meaning</h2>
+        <p class="section-lede">Model your domain once. People, applications, and AI agents then work from the same definitions, facts, and rules.</p>
+      </div>
+
+      <ul class="capabilities">
+        <li class="capability">
+          <h3>Give data shared meaning</h3>
+          <p>Define the classes, relationships, and constraints of your domain, so a term means the same thing to every team, system, and agent.</p>
+          <p class="under-hood"><span>Under the hood</span> Ontology model · SKOS</p>
+        </li>
+        <li class="capability">
+          <h3>Make it machine-readable</h3>
+          <p>Publish your graph as RDF with standard vocabularies, so AI agents and other systems can interpret it without custom mapping.</p>
+          <p class="under-hood"><span>Under the hood</span> RDF · PROV · Dublin Core · schema.org</p>
+        </li>
+        <li class="capability">
+          <h3>Ask in plain language</h3>
+          <p>The agent writes and runs the graph query, then explains the result with tables and charts.</p>
+          <p class="under-hood"><span>Under the hood</span> SPARQL</p>
+        </li>
+        <li class="capability">
+          <h3>Reason and validate</h3>
+          <p>Infer new facts from the ones you have, and catch records that break the rules of your model.</p>
+          <p class="under-hood"><span>Under the hood</span> Datalog rules · SHACL</p>
+        </li>
+        <li class="capability">
+          <h3>Search by meaning</h3>
+          <p>Search documents and graph data together, ranked by what they mean rather than which keywords they share.</p>
+          <p class="under-hood"><span>Under the hood</span> Semantic search</p>
+        </li>
+        <li class="capability">
+          <h3>Automate and deliver</h3>
+          <p>Run governed workflows that collect, classify, and enrich data, then deliver results to the channels your team already uses.</p>
+          <p class="under-hood"><span>Delivers to</span> Web · Telegram · WhatsApp</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="contrast" aria-labelledby="contrast-title">
+      <div class="section-head">
+        <p class="eyebrow">Why semantics</p>
+        <h2 id="contrast-title">From data that needs explaining to data that explains itself</h2>
+      </div>
+
+      <div class="contrast-table" role="table" aria-label="Data without semantics compared with data in a knowledge graph on Bitili">
+        <div class="contrast-row contrast-headings" role="row">
+          <span role="columnheader" class="visually-hidden">Aspect</span>
+          <span role="columnheader">Data without semantics</span>
+          <span role="columnheader">With a knowledge graph on Bitili</span>
         </div>
+        <div class="contrast-row" role="row">
+          <span role="rowheader">For people</span>
+          <span role="cell">Column names only their author understands</span>
+          <span role="cell">Plain-language definitions, sources, and context</span>
+        </div>
+        <div class="contrast-row" role="row">
+          <span role="rowheader">For AI agents</span>
+          <span role="cell">Guesses what fields mean</span>
+          <span role="cell">Reads types, relationships, and rules it can reason over</span>
+        </div>
+        <div class="contrast-row" role="row">
+          <span role="rowheader">Checking an answer</span>
+          <span role="cell">Hard to verify</span>
+          <span role="cell">Traced back to sources and evidence</span>
+        </div>
+        <div class="contrast-row" role="row">
+          <span role="rowheader">What words mean</span>
+          <span role="cell">Interpreted differently by every team and prompt</span>
+          <span role="cell">Defined once, reused by every person and agent</span>
+        </div>
+        <div class="contrast-row" role="row">
+          <span role="rowheader">Business rules</span>
+          <span role="cell">Written into prompts and hoped for</span>
+          <span role="cell">Enforced with rules and constraints</span>
+        </div>
+      </div>
+    </section>
 
-        <ul class="news-list" id="news-list" aria-live="polite" aria-busy="true">
-          <li class="news-skeleton"></li>
-          <li class="news-skeleton"></li>
-          <li class="news-skeleton"></li>
-        </ul>
+    <section class="signals" id="signals" aria-labelledby="signals-title">
+      <div class="section-head">
+        <p class="eyebrow">News intelligence</p>
+        <h2 id="signals-title">What's happening in knowledge-enriched AI</h2>
+        <p class="section-lede">Stories collected, classified, and enriched by Bitili's own news intelligence graph — a live example of the platform at work.</p>
+        <a class="text-link" href="https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&amp;minRelevance=50" target="_blank" rel="noopener">
+          Subscribe to the RSS feed
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
 
+      <div class="signal-panel">
+        <ol class="signal-list" id="news-list" aria-busy="false">
+<!-- news:start -->
+<li class="signal"><a class="signal-link" href="https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T11:00:00Z">18 Dec 2026</time><span class="signal-kind">Fact</span><span class="signal-source" title="theregister.com">theregister.com</span></span><span class="signal-body"><h3 class="signal-title">Enterprises eye PostgreSQL as an escape route from Oracle, survey finds</h3><p class="signal-desc">The Register reports on a survey finding strong enterprise interest in the open source PostgreSQL database as an alternative to Oracle. However, skills gaps and application compatibility issues complicate migration efforts.</p><span class="signal-tags"><span class="signal-tag">Data foundations</span><span class="signal-tag">Database Migration</span><span class="signal-tag">Open Source</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://neo4j.com/blog/graph-database/introducing-neo4j-graph-analytics-for-self-managed-deployments/" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T10:09:12Z">18 Dec 2026</time><span class="signal-kind">New tool</span><span class="signal-source" title="neo4j.com">neo4j.com</span></span><span class="signal-body"><h3 class="signal-title">Neo4j introduces Graph Analytics for self-managed deployments</h3><p class="signal-desc">The Neo4j Blog announces Graph Analytics for self-managed deployments, noting that as teams run more Graph Data Science (GDS) jobs, their biggest workloads start to need more room.</p><span class="signal-tags"><span class="signal-tag">Analytics &amp; metrics</span><span class="signal-tag">Data foundations</span><span class="signal-tag">Graph Databases</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T07:10:13Z">18 Dec 2026</time><span class="signal-kind">New tool</span><span class="signal-source" title="simonwillison.net">simonwillison.net</span></span><span class="signal-body"><h3 class="signal-title">Simon Willison releases llm-openai-via-codex 0.1a1 plugin for subscription-billed model access</h3><p class="signal-desc">Simon Willison announces llm-openai-via-codex 0.1a1, a plugin fixed for compatibility with the latest LLM releases that uses an existing OpenAI Codex/ChatGPT session to access models billed to the user&#x27;s subscription.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Context &amp; retrieval</span><span class="signal-tag">AI Model</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T07:06:04Z">18 Dec 2026</time><span class="signal-kind">Event</span><span class="signal-source" title="bbc.co.uk">bbc.co.uk</span></span><span class="signal-body"><h3 class="signal-title">BBC: Anthropic unveils hundreds of potential biological AI discoveries with $100m in research grants</h3><p class="signal-desc">The BBC reports Anthropic has unveiled hundreds of potential biological AI discoveries and is offering scientists up to $100m in grants to investigate its findings.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Research Funding</span><span class="signal-tag">AI Model</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://ontologist.substack.com/p/shapes-events-and-boundaries-the" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:57:59Z">18 Dec 2026</time><span class="signal-kind">Analysis</span><span class="signal-source" title="ontologist.substack.com">ontologist.substack.com</span></span><span class="signal-body"><h3 class="signal-title">The Ontologist recaps 71 posts on how the RDF stack evolved to model context, not just things</h3><p class="signal-desc">The excerpt describes a retrospective of seventy-one posts tracing how the RDF stack learned to model context rather than just things, framing the publication&#x27;s 2026 thematic direction around shapes, events and boundaries.</p><span class="signal-tags"><span class="signal-tag">Knowledge &amp; semantics</span><span class="signal-tag">Context &amp; retrieval</span><span class="signal-tag">Data foundations</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://www.linkedin.com/posts/g-vikram-40130914b_your-ai-can-access-factory-data-does-it-activity-7539563545697345536-rQ0O" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:33:47Z">18 Dec 2026</time><span class="signal-kind">Analysis</span><span class="signal-source" title="linkedin.com">linkedin.com</span></span><span class="signal-body"><h3 class="signal-title">LinkedIn post argues a semantic layer helps analytics and AI agents share business definitions for factory data.</h3><p class="signal-desc">The publisher argues that AI accessing factory data is not the same as understanding it, and that questions about understanding belong in the AI conversation. A semantic layer is presented as helping analytics and AI agents work with shared business definitions.</p><span class="signal-tags"><span class="signal-tag">Analytics &amp; metrics</span><span class="signal-tag">Knowledge &amp; semantics</span><span class="signal-tag">Context &amp; retrieval</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:30:30Z">18 Dec 2026</time><span class="signal-kind">New tool</span><span class="signal-source" title="databricks.com">databricks.com</span></span><span class="signal-body"><h3 class="signal-title">Databricks announces general availability of Search Optimization for faster full-text search in the lakehouse</h3><p class="signal-desc">The Databricks Blog announces the general availability of Search Optimization, which the publisher says speeds up full-text search in the lakehouse.</p><span class="signal-tags"><span class="signal-tag">Data foundations</span><span class="signal-tag">Context &amp; retrieval</span><span class="signal-tag">Analytics &amp; metrics</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://arxiv.org/abs/2612.27282" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:00:00Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="arxiv.org">arxiv.org</span></span><span class="signal-body"><h3 class="signal-title">arXiv preprint finds activation steering methods unreliable under repeated sampling</h3><p class="signal-desc">The preprint evaluates six activation steering methods and reports they are unreliable under repeated sampling, with stronger steering degrading free-form answer quality without eliminating failures. The authors use reinforcement learning on sampled responses to jointly optimize a steering direction and a small MLP that adjusts steering strength per token.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Activation Steering</span><span class="signal-tag">Model Evaluation</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://arxiv.org/abs/2612.27331" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:00:00Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="arxiv.org">arxiv.org</span></span><span class="signal-body"><h3 class="signal-title">Agent Arena preprint reports large-scale randomized controlled trials of AI agents in real work</h3><p class="signal-desc">The preprint describes Agent Arena, a platform that randomly assigns AI agents to users performing real tasks and tracks outcomes from task completion to user satisfaction. The authors develop factorial regression methods to estimate causal effects of individual agent components such as the model and the harness.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Human-AI interaction</span><span class="signal-tag">Analytics &amp; metrics</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://arxiv.org/abs/2612.27408" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:00:00Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="arxiv.org">arxiv.org</span></span><span class="signal-body"><h3 class="signal-title">EviMem proposes evidence-governed memory for self-evolving clinical diagnostic agents</h3><p class="signal-desc">The preprint argues that stored experience from past cases does not automatically qualify as evidence for guiding future patients. EviMem separates case-level experience formation from cross-patient reuse qualification, evaluating candidate memories against patient-disjoint cases before reuse.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Context &amp; retrieval</span><span class="signal-tag">Evidence Qualification</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://arxiv.org/abs/2612.27320" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:00:00Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="arxiv.org">arxiv.org</span></span><span class="signal-body"><h3 class="signal-title">Preprint defines enterprise AI agents as deployments, separating capability, authority and delegation</h3><p class="signal-desc">The paper studies AI agents as deployments rather than models, defining an enterprise agent as one pursuing partly specified goals while acting on an organization&#x27;s records, systems, members, or outside parties under granted authority. It proposes a framework for analyzing how such agents are built, connected, coordinated, and evaluated.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Data foundations</span><span class="signal-tag">Agent Deployment</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://arxiv.org/abs/2612.27260" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T05:00:00Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="arxiv.org">arxiv.org</span></span><span class="signal-body"><h3 class="signal-title">vigiTwin adds probability-anchored second-stage adjudication to duplicate screening in pharmacovigilance</h3><p class="signal-desc">The preprint presents vigiTwin, a method that adjudicates suspected duplicate adverse event reports using structured data, contextual database frequencies, and optional LLM extraction, followed by deterministic classification. Validation on VigiBase and held-out reference sets assesses precision and recall.</p><span class="signal-tags"><span class="signal-tag">Knowledge &amp; semantics</span><span class="signal-tag">Data foundations</span><span class="signal-tag">Duplicate Detection</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://www.linkedin.com/posts/gogoymh_meta-ontology-lean-connect-ontologies-across-activity-7539531107013410816-Y0Yb" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T03:24:53Z">18 Dec 2026</time><span class="signal-kind">Research</span><span class="signal-source" title="linkedin.com">linkedin.com</span></span><span class="signal-body"><h3 class="signal-title">LinkedIn post describes Meta Ontology Lean for connecting ontologies across communities using Lean as a judge.</h3><p class="signal-desc">The uploader describes Meta Ontology Lean, an approach to connect ontologies across communities with Lean used as a judge. The excerpt notes that several ways of working with ontologies have appeared and caught on.</p><span class="signal-tags"><span class="signal-tag">Knowledge &amp; semantics</span><span class="signal-tag">Ontology</span><span class="signal-tag">Ontology Alignment</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://www.infoworld.com/article/4262845/database-security-is-now-a-continuous-engineering-problem-not-just-a-patching-exercise-says-broadcom.html" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-18T01:03:30Z">18 Dec 2026</time><span class="signal-kind">New tool</span><span class="signal-source" title="infoworld.com">infoworld.com</span></span><span class="signal-body"><h3 class="signal-title">Broadcom says database security is now a continuous engineering problem, not just patching</h3><p class="signal-desc">InfoWorld reports Broadcom&#x27;s view that prevalent open source data engines and AI models finding vulnerabilities faster require a continuous security loop. Its updated TrueSource Data Services offering carries fixes from discovery to production, with new capabilities expected by end of January 2027.</p><span class="signal-tags"><span class="signal-tag">Data foundations</span><span class="signal-tag">Models &amp; agents</span><span class="signal-tag">Database Security</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<li class="signal"><a class="signal-link" href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" target="_blank" rel="noopener noreferrer"><span class="signal-meta"><time datetime="2026-12-17T22:51:03Z">17 Dec 2026</time><span class="signal-kind">Learning</span><span class="signal-source" title="huggingface.co">huggingface.co</span></span><span class="signal-body"><h3 class="signal-title">Hugging Face blog post on fine-tuning NVIDIA Nemotron 3.5 for model handoff decisions in agents</h3><p class="signal-desc">The listed blog post covers fine-tuning NVIDIA Nemotron 3.5 for deciding model handoff in agents; no excerpt is available to verify its contents.</p><span class="signal-tags"><span class="signal-tag">Models &amp; agents</span></span></span><span class="signal-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+<!-- news:end -->
+        </ol>
         <p class="news-status" id="news-status" hidden></p>
-
-        <div class="news-footer">
-          <a href="https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&amp;minRelevance=50" target="_blank" rel="noopener">
-            Open the full feed
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
+        <button type="button" class="btn btn-ghost show-more" id="news-more" hidden>Show more stories</button>
       </div>
     </section>
 
-    <section class="services">
-      <div class="services-inner">
-        <div class="services-copy">
-          <p class="section-label">Platform</p>
-          <h2>Knowledge-enriched AI services</h2>
-          <p>Bitili turns your data into a governed knowledge layer that AI agents can reason over. Model your domain, connect documents to your graph, and let agents answer questions, run workflows, and deliver results where your team already works.</p>
-          <a href="https://platform.bitili.com" class="btn-secondary">
-            Explore the Platform
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
+    <section class="faq" id="questions" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Knowledge graphs, explained briefly</h2>
+      </div>
 
-        <ul class="capabilities">
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M10.5 11.5L6.5 16M13.5 11.5l4 4.5"/></svg>
-            </div>
-            <div>
-              <h3>Build ontologies</h3>
-              <p>Design classes, relationships, and constraints that give your data shared meaning across teams and systems.</p>
-            </div>
-          </li>
-
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-            </div>
-            <div>
-              <h3>Query complex graphs</h3>
-              <p>Ask questions in natural language. The agent writes and runs graph queries, then explains the results with tables and charts.</p>
-            </div>
-          </li>
-
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
-            </div>
-            <div>
-              <h3>Automated AI workflows</h3>
-              <p>Build governed pipelines that collect, classify, draft, and deliver — on demand, on schedule, or triggered by events.</p>
-            </div>
-          </li>
-
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-            </div>
-            <div>
-              <h3>Semantic search</h3>
-              <p>Search documents and graph data together, ranked by meaning rather than keywords.</p>
-            </div>
-          </li>
-
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
-            </div>
-            <div>
-              <h3>Ontology reasoning</h3>
-              <p>Apply SPARQL, Datalog rules, and SHACL constraints to infer new facts and validate your knowledge base.</p>
-            </div>
-          </li>
-
-          <li class="capability">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </div>
-            <div>
-              <h3>Deliver insights anywhere</h3>
-              <p>Send results to Telegram, WhatsApp, and the web without leaving the workflow.</p>
-            </div>
-          </li>
-        </ul>
+      <div class="faq-list">
+        <details>
+          <summary>What is a knowledge graph?</summary>
+          <p>A knowledge graph stores facts as typed connections between things: an article covers a story, a quoted passage supports a claim, a concept sits under a broader topic. Because every connection has a defined meaning, people can read it and software, including AI agents, can query it and reason over it.</p>
+        </details>
+        <details>
+          <summary>Why do AI agents need semantics?</summary>
+          <p>AI agents work best when data says what it means. A knowledge graph gives every record a type, every link a defined relationship, and every fact a source, so agents can interpret data without guessing, follow the same definitions as your team, and show where each answer came from.</p>
+        </details>
+        <details>
+          <summary>What is knowledge-enriched AI?</summary>
+          <p>Knowledge-enriched AI combines a language model with a knowledge graph. The model handles language; the graph supplies the facts, definitions, and rules. Answers come from your data and can be traced back to the facts and steps that produced them.</p>
+        </details>
+        <details>
+          <summary>Do I need to know SPARQL or ontology design to use Bitili?</summary>
+          <p>No. You ask questions in plain language and the agent writes and runs the graph query for you. If you do know SPARQL, Datalog, or SHACL, you can work with them directly.</p>
+        </details>
+        <details>
+          <summary>How does Bitili reason over data?</summary>
+          <p>Bitili stores knowledge as a graph, queries it with SPARQL, infers new facts with Datalog rules, and validates data against SHACL constraints.</p>
+        </details>
+        <details>
+          <summary>Where can I receive results?</summary>
+          <p>On the web, in Telegram, and in WhatsApp. Workflows can run on demand, on a schedule, or when an event happens.</p>
+        </details>
       </div>
     </section>
-  </main>
 
-  <section class="contact">
-    <div class="contact-inner">
-      <p class="contact-label">Contact</p>
-      <h2>Have a question?</h2>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">What would you ask your data?</h2>
+        <p class="section-lede">Tell us about your data and the questions you want answered. We reply by email.</p>
+      </div>
+
       <form class="contact-form" action="https://formsubmit.co/ali@bitili.com" method="POST">
         <input type="hidden" name="_subject" value="New message from bitili.com">
         <input type="hidden" name="_captcha" value="false">
-        <div class="form-row">
-          <input type="text" name="name" placeholder="Name" required>
-          <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="contact-name">Name</label>
+          <input id="contact-name" type="text" name="name" autocomplete="name" required>
         </div>
-        <textarea name="message" placeholder="Message" rows="3" required></textarea>
-        <button type="submit" class="btn-send">Send</button>
+        <div class="field">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" type="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field field-wide">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-amber">Send message</button>
       </form>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <footer class="footer">
-    <span>&copy; 2026 <a href="/">Bitili</a>. When every bit of intelligence matters.</span>
+  <footer class="site-footer">
+    <p class="footer-motto">Where every bit of intelligence matters.</p>
+    <div class="footer-brand">
+      <img src="/img/logo.svg" alt="" width="24" height="24">
+      <span>Bitili</span>
+    </div>
+    <p class="footer-meta">Amstelveen, the Netherlands · <a href="mailto:ali@bitili.com">ali@bitili.com</a> · &copy; 2026 Bitili</p>
   </footer>
 
-  <script>
-    (function () {
-      var canvas = document.getElementById('particles');
-      var ctx = canvas.getContext('2d');
-      var particles = [];
-      var count = 60;
-      var linkDist = 120;
-      var speed = 0.3;
-      var dotColor = 'rgba(61,90,254,0.35)';
-      var lineColor = 'rgba(61,90,254,0.08)';
-      var raf;
-
-      function resize() {
-        var hero = canvas.parentElement;
-        canvas.width = hero.offsetWidth;
-        canvas.height = hero.offsetHeight;
-      }
-
-      function init() {
-        resize();
-        particles = [];
-        var isMobile = canvas.width < 600;
-        count = isMobile ? 30 : 60;
-        linkDist = isMobile ? 90 : 120;
-        for (var i = 0; i < count; i++) {
-          particles.push({
-            x: Math.random() * canvas.width,
-            y: Math.random() * canvas.height,
-            vx: (Math.random() - 0.5) * speed,
-            vy: (Math.random() - 0.5) * speed,
-            r: Math.random() * 1.5 + 1
-          });
-        }
-      }
-
-      function draw() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        for (var i = 0; i < particles.length; i++) {
-          var a = particles[i];
-          a.x += a.vx;
-          a.y += a.vy;
-          if (a.x < 0 || a.x > canvas.width) a.vx *= -1;
-          if (a.y < 0 || a.y > canvas.height) a.vy *= -1;
-
-          ctx.beginPath();
-          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-          ctx.fillStyle = dotColor;
-          ctx.fill();
-
-          for (var j = i + 1; j < particles.length; j++) {
-            var b = particles[j];
-            var dx = a.x - b.x;
-            var dy = a.y - b.y;
-            var dist = Math.sqrt(dx * dx + dy * dy);
-            if (dist < linkDist) {
-              ctx.beginPath();
-              ctx.moveTo(a.x, a.y);
-              ctx.lineTo(b.x, b.y);
-              ctx.strokeStyle = lineColor;
-              ctx.lineWidth = 1 - dist / linkDist;
-              ctx.stroke();
-            }
-          }
-        }
-        raf = requestAnimationFrame(draw);
-      }
-
-      init();
-      draw();
-      window.addEventListener('resize', function () {
-        cancelAnimationFrame(raf);
-        init();
-        draw();
-      });
-    })();
-  </script>
-
-  <script src="js/news.js"></script>
-
+  <script src="/js/graph.js" defer></script>
+  <script src="/js/news.js" defer></script>
 </body>
 </html>
