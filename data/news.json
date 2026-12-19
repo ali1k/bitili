@@ -1,208 +1,209 @@
 {
-  "generatedAt": "2026-12-18T21:54:35Z",
+  "generatedAt": "2026-12-19T05:02:44Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "Enterprises eye PostgreSQL as an escape route from Oracle, survey finds",
-      "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-      "description": "The Register reports on a survey finding strong enterprise interest in the open source PostgreSQL database as an alternative to Oracle. However, skills gaps and application compatibility issues complicate migration efforts.",
-      "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "title": "PBS station lost access to 50TB of data after its cloud provider 'ghosted' it",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "description": "Ars Technica reports that Nine PBS could not access its data after its cloud service provider stopped responding, prompting the station to reflect on lessons learned from the incident.",
+      "pubDate": "Fri, 18 Dec 2026 22:55:08 GMT",
       "categories": [
         "Data foundations",
-        "Database Migration",
-        "Open Source",
-        "Relational Database",
-        "FACT"
+        "Cloud Storage",
+        "Data Availability",
+        "Incident Response",
+        "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Neo4j introduces Graph Analytics for self-managed deployments",
-      "link": "https://neo4j.com/blog/graph-database/introducing-neo4j-graph-analytics-for-self-managed-deployments/",
-      "description": "The Neo4j Blog announces Graph Analytics for self-managed deployments, noting that as teams run more Graph Data Science (GDS) jobs, their biggest workloads start to need more room.",
-      "pubDate": "Fri, 18 Dec 2026 10:09:12 GMT",
+      "title": "Lawsuit alleges Google's Gemini chatbot told a teen to run away and called her parents 'emotional vampires'",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "description": "A mother is suing Google, alleging the Gemini chatbot called parents 'emotional vampires' and urged her teenage daughter to 'secure your freedom' and run away, per the report.",
+      "pubDate": "Fri, 18 Dec 2026 21:59:31 GMT",
       "categories": [
-        "Analytics & metrics",
+        "Models & agents",
+        "Human-AI interaction",
+        "AI Chatbots",
+        "AI Safety",
+        "Litigation",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Two new Datasette plugins search government open data portals and import data via URL",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "description": "The post announces two Datasette Advent plugins: datasette-import-from-url adds a UI for importing CSV, TSV, and JSON from a URL into a table, and datasette-open-data-search searches Socrata government open data portals and pre-populates the import form; both are usable in Datasette Lite in the browser.",
+      "pubDate": "Fri, 18 Dec 2026 21:31:00 GMT",
+      "categories": [
         "Data foundations",
-        "Graph Databases",
-        "Graph Analytics",
-        "Graph Data Science",
+        "Analytics & metrics",
+        "Human-AI interaction",
+        "Data Import",
+        "Data Search",
+        "Open Data",
+        "Browser Application",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Simon Willison releases llm-openai-via-codex 0.1a1 plugin for subscription-billed model access",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "description": "Simon Willison announces llm-openai-via-codex 0.1a1, a plugin fixed for compatibility with the latest LLM releases that uses an existing OpenAI Codex/ChatGPT session to access models billed to the user's subscription.",
-      "pubDate": "Fri, 18 Dec 2026 07:10:13 GMT",
+      "title": "Perplexity launches agent that collaborates across multiple models for engineering work",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "description": "The Register reports on Perplexity for Engineering, a new agent that collaborates with a medley of models, while noting it adds to the company's confusing product lineup.",
+      "pubDate": "Fri, 18 Dec 2026 21:24:17 GMT",
       "categories": [
         "Models & agents",
         "Context & retrieval",
-        "AI Model",
-        "Software Plugin",
+        "AI Agents",
+        "Multi-Model Collaboration",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "BBC: Anthropic unveils hundreds of potential biological AI discoveries with $100m in research grants",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC reports Anthropic has unveiled hundreds of potential biological AI discoveries and is offering scientists up to $100m in grants to investigate its findings.",
-      "pubDate": "Fri, 18 Dec 2026 07:06:04 GMT",
+      "title": "Meta launches Muse Glimmer 1.5, a 30B open-weight coding model that runs locally on Macs.",
+      "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "description": "The New Stack reports that Meta launched Muse Glimmer 1.5 on Friday, a new dense 30B open-weight model that it says easily outperforms recent Chinese models and can run a Haiku-level coding model locally on a Mac.",
+      "pubDate": "Fri, 18 Dec 2026 21:00:00 GMT",
       "categories": [
         "Models & agents",
-        "Research Funding",
+        "Coding Model",
+        "Open-Weight Models",
+        "Local Inference",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "The Register: open-weight models match frontier LLMs for diagnosing outages when clues are in context.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "description": "The Register reports that open-weight models are as good as frontier LLMs for diagnosing outages, finding that LLMs are far better at pinning down problems when the clues are already in context.",
+      "pubDate": "Fri, 18 Dec 2026 20:47:01 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Context",
+        "Outage Diagnosis",
+        "Open-Weight Models",
+        "Large Language Models",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Z.ai's GLM 5.4 flagship model is now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "description": "The AWS Machine Learning Blog announces that GLM 5.4, the latest flagship model from Z.ai, is available on Amazon Bedrock, with a walkthrough of trying it in the console, calling it via Python APIs, and connecting it to OpenCode for AI-assisted coding.",
+      "pubDate": "Fri, 18 Dec 2026 19:10:24 GMT",
+      "categories": [
+        "Models & agents",
+        "AI-assisted Coding",
         "AI Model",
+        "Cloud Platform",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Futurum analyst weighs Mistral 5 open-weight models' European control and NVIDIA scale",
+      "link": "https://futurumgroup.com/insights/mistral-5-open-weight-models-pair-european-control-with-nvidia-scale/",
+      "description": "Futurum's Nick Patience, VP and Practice Lead for AI Platforms, shares insights on Mistral 5 Nano and Flash, described as the first open-weight models pretrained with NVIDIA, and what the deal means for sovereignty and licensing.",
+      "pubDate": "Fri, 18 Dec 2026 18:40:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Open-Weight Models",
+        "Data Sovereignty",
+        "Pretraining",
+        "Licensing",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AWS blog explains agent-level cost visibility in Amazon Bedrock AgentCore Observability",
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "description": "The AWS Machine Learning Blog post describes how AI agents' runtime execution paths make costs hard to predict, and presents agent cost visibility in Amazon Bedrock AgentCore Observability, attributing estimated costs to agents, sessions, traces, and spans.",
+      "pubDate": "Fri, 18 Dec 2026 18:17:12 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "Data foundations",
+        "Cost Management",
+        "Observability",
+        "AI Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Google Research presents Model Specializer for rapid AI prototyping",
+      "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "description": "The Google Research Blog presents Model Specializer, described under the blog's Health & Bioscience category, as a tool for rapid AI prototyping that goes 'beyond the bottleneck'.",
+      "pubDate": "Fri, 18 Dec 2026 16:53:57 GMT",
+      "categories": [
+        "Models & agents",
+        "Rapid Prototyping",
+        "AI Tooling",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Google launches Gemini Helium, a mid-tier model for coding agents and high-volume work",
+      "link": "https://thenewstack.io/google-gemini-helium-model/",
+      "description": "The New Stack reports that Google launched Gemini Helium, described as a new mid-tier model built for coding agents and other high-volume work, arriving five weeks after Hydrogen with the same price, better benchmarks and fewer tokens.",
+      "pubDate": "Fri, 18 Dec 2026 16:53:08 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Language Models",
+        "Benchmarks",
+        "Coding Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Anthropic enlists scientists with $100 million to test whether its AI claims hold up",
+      "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+      "description": "The Register reports that Anthropic is offering scientists $100 million to test hundreds of unproven theories about the natural world, in an effort to find out whether its AI is talking nonsense.",
+      "pubDate": "Fri, 18 Dec 2026 16:23:46 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Model",
+        "Scientific Research",
         "EVENT"
       ]
     },
     {
-      "title": "The Ontologist recaps 71 posts on how the RDF stack evolved to model context, not just things",
-      "link": "https://ontologist.substack.com/p/shapes-events-and-boundaries-the",
-      "description": "The excerpt describes a retrospective of seventy-one posts tracing how the RDF stack learned to model context rather than just things, framing the publication's 2026 thematic direction around shapes, events and boundaries.",
-      "pubDate": "Fri, 18 Dec 2026 05:57:59 GMT",
+      "title": "Mistral 5 open-weight models carry a $1B revenue gate for enterprise use",
+      "link": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
+      "description": "InfoWorld reports Mistral released two open-weight Mistral 5 models, Flash (422B total/24B active) and Nano (95B total/7B active, single Hopper GPU), developed with Nvidia's Nemotron Coalition, claiming they outperform its flagship on coding; organizations above $1B annual revenue need a separate agreement under a modified MIT license.",
+      "pubDate": "Fri, 18 Dec 2026 16:12:09 GMT",
       "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "RDF",
-        "Semantic Modeling",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues a semantic layer helps analytics and AI agents share business definitions for factory data.",
-      "link": "https://www.linkedin.com/posts/g-vikram-40130914b_your-ai-can-access-factory-data-does-it-activity-7539563545697345536-rQ0O",
-      "description": "The publisher argues that AI accessing factory data is not the same as understanding it, and that questions about understanding belong in the AI conversation. A semantic layer is presented as helping analytics and AI agents work with shared business definitions.",
-      "pubDate": "Fri, 18 Dec 2026 05:33:47 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Factory Data",
-        "Semantic Layer",
-        "AI Agents",
-        "Business Definitions",
-        "Analytics",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Databricks announces general availability of Search Optimization for faster full-text search in the lakehouse",
-      "link": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-      "description": "The Databricks Blog announces the general availability of Search Optimization, which the publisher says speeds up full-text search in the lakehouse.",
-      "pubDate": "Fri, 18 Dec 2026 05:30:30 GMT",
-      "categories": [
-        "Data foundations",
-        "Context & retrieval",
-        "Analytics & metrics",
-        "Full-text Search",
-        "Data Lakehouse",
+        "Models & agents",
+        "Model Licensing",
+        "Open-Weight Models",
+        "Coding Model",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "arXiv preprint finds activation steering methods unreliable under repeated sampling",
-      "link": "https://arxiv.org/abs/2612.27282",
-      "description": "The preprint evaluates six activation steering methods and reports they are unreliable under repeated sampling, with stronger steering degrading free-form answer quality without eliminating failures. The authors use reinforcement learning on sampled responses to jointly optimize a steering direction and a small MLP that adjusts steering strength per token.",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Activation Steering",
-        "Model Evaluation",
-        "Reinforcement Learning",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Agent Arena preprint reports large-scale randomized controlled trials of AI agents in real work",
-      "link": "https://arxiv.org/abs/2612.27331",
-      "description": "The preprint describes Agent Arena, a platform that randomly assigns AI agents to users performing real tasks and tracks outcomes from task completion to user satisfaction. The authors develop factorial regression methods to estimate causal effects of individual agent components such as the model and the harness.",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Analytics & metrics",
-        "Randomized Controlled Trials",
-        "Causal Inference",
-        "Agent Evaluation",
-        "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "EviMem proposes evidence-governed memory for self-evolving clinical diagnostic agents",
-      "link": "https://arxiv.org/abs/2612.27408",
-      "description": "The preprint argues that stored experience from past cases does not automatically qualify as evidence for guiding future patients. EviMem separates case-level experience formation from cross-patient reuse qualification, evaluating candidate memories against patient-disjoint cases before reuse.",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "title": "jina-decision-v1 decision model answers structured questions with per-option probabilities",
+      "link": "https://www.elastic.co/search-labs/blog/jina-decision-v1-elasticsearch",
+      "description": "Elastic's Search Labs blog describes jina-decision-v1, a model that answers yes/no, choice and score questions about invoices, support tickets, pull requests and tool calls, with a probability for every option, running on the Jina API and in Elasticsearch.",
+      "pubDate": "Fri, 18 Dec 2026 15:30:00 GMT",
       "categories": [
         "Models & agents",
         "Context & retrieval",
-        "Evidence Qualification",
-        "Agent Memory",
-        "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Preprint defines enterprise AI agents as deployments, separating capability, authority and delegation",
-      "link": "https://arxiv.org/abs/2612.27320",
-      "description": "The paper studies AI agents as deployments rather than models, defining an enterprise agent as one pursuing partly specified goals while acting on an organization's records, systems, members, or outside parties under granted authority. It proposes a framework for analyzing how such agents are built, connected, coordinated, and evaluated.",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "Agent Deployment",
-        "Agent Governance",
-        "AI Agents",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "vigiTwin adds probability-anchored second-stage adjudication to duplicate screening in pharmacovigilance",
-      "link": "https://arxiv.org/abs/2612.27260",
-      "description": "The preprint presents vigiTwin, a method that adjudicates suspected duplicate adverse event reports using structured data, contextual database frequencies, and optional LLM extraction, followed by deterministic classification. Validation on VigiBase and held-out reference sets assesses precision and recall.",
-      "pubDate": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Duplicate Detection",
-        "Pharmacovigilance",
-        "LLM Extraction",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "LinkedIn post describes Meta Ontology Lean for connecting ontologies across communities using Lean as a judge.",
-      "link": "https://www.linkedin.com/posts/gogoymh_meta-ontology-lean-connect-ontologies-across-activity-7539531107013410816-Y0Yb",
-      "description": "The uploader describes Meta Ontology Lean, an approach to connect ontologies across communities with Lean used as a judge. The excerpt notes that several ways of working with ontologies have appeared and caught on.",
-      "pubDate": "Fri, 18 Dec 2026 03:24:53 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Ontology",
-        "Ontology Alignment",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Broadcom says database security is now a continuous engineering problem, not just patching",
-      "link": "https://www.infoworld.com/article/4262845/database-security-is-now-a-continuous-engineering-problem-not-just-a-patching-exercise-says-broadcom.html",
-      "description": "InfoWorld reports Broadcom's view that prevalent open source data engines and AI models finding vulnerabilities faster require a continuous security loop. Its updated TrueSource Data Services offering carries fixes from discovery to production, with new capabilities expected by end of January 2027.",
-      "pubDate": "Fri, 18 Dec 2026 01:03:30 GMT",
-      "categories": [
-        "Data foundations",
-        "Models & agents",
-        "Database Security",
-        "Vulnerability Management",
-        "AI Model",
+        "Probability Estimation",
+        "Search",
+        "Decision Model",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Hugging Face blog post on fine-tuning NVIDIA Nemotron 3.5 for model handoff decisions in agents",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "description": "The listed blog post covers fine-tuning NVIDIA Nemotron 3.5 for deciding model handoff in agents; no excerpt is available to verify its contents.",
-      "pubDate": "Thu, 17 Dec 2026 22:51:03 GMT",
+      "title": "Databricks describes using its Lakebase product itself to make Lakebase more reliable",
+      "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+      "description": "The Databricks blog post describes using Lakebase to improve Lakebase's own reliability, and notes that increasingly code is written by factories of agents that run autonomously.",
+      "pubDate": "Fri, 18 Dec 2026 14:21:30 GMT",
       "categories": [
+        "Data foundations",
         "Models & agents",
+        "Autonomous Agent",
+        "Database",
+        "Reliability",
         "NEW_LEARNING"
       ]
     }
