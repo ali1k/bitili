@@ -1,7 +1,34 @@
 {
-  "generatedAt": "2026-12-19T05:02:44Z",
+  "generatedAt": "2026-12-19T11:56:37Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "State attorneys general sue AI makers using strict liability standard",
+      "link": "https://www.fastcompany.com/91660234/ai-strict-liability-legal-standard-states?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "description": "Fast Company reports that attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed a December 16, 2026 federal lawsuit against AI companies including Anthropic, Google, OpenAI, Meta, and several Chinese firms, asking the court to halt training and release of new high-risk models until they are verifiably 'reasonably safe' and to hold companies strictly liable for harms.",
+      "pubDate": "Sat, 19 Dec 2026 09:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Strict Liability",
+        "AI Regulation",
+        "AI Model",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "dbt Labs argues unstructured data like transcripts and tickets belongs in your DAG to feed AI agents.",
+      "link": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
+      "description": "The dbt Labs blog post presents call transcripts, tickets, and docs as the context AI agents need most, and describes how to model unstructured data in dbt pipelines.",
+      "pubDate": "Fri, 18 Dec 2026 23:33:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Context & retrieval",
+        "Unstructured Data",
+        "Data Pipelines",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
     {
       "title": "PBS station lost access to 50TB of data after its cloud provider 'ghosted' it",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -87,6 +114,19 @@
       ]
     },
     {
+      "title": "James Evans's paper on semantic collapse in multi-LLM systems appears on a Nature Machine Intelligence cover.",
+      "link": "https://www.linkedin.com/posts/james-evans-87785a55_grateful-and-a-bit-stunned-our-paper-on-activity-7539769703855087616-B7YT",
+      "description": "In a LinkedIn post, James Evans announces that his paper on semantic collapse in multi-LLM systems is the cover of this month's Nature Machine Intelligence, expressing gratitude and surprise.",
+      "pubDate": "Fri, 18 Dec 2026 19:12:59 GMT",
+      "categories": [
+        "Models & agents",
+        "Knowledge & semantics",
+        "Semantic Collapse",
+        "Multi-LLM Systems",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
       "title": "Z.ai's GLM 5.4 flagship model is now available on Amazon Bedrock",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
       "description": "The AWS Machine Learning Blog announces that GLM 5.4, the latest flagship model from Z.ai, is available on Amazon Bedrock, with a walkthrough of trying it in the console, calling it via Python APIs, and connecting it to OpenCode for AI-assisted coding.",
@@ -114,6 +154,20 @@
       ]
     },
     {
+      "title": "Databricks' Genie lead discusses how Unity Ontology and Genie work together within the context layer market",
+      "link": "https://www.linkedin.com/posts/kencwong_the-battle-for-the-context-layer-why-databricks-activity-7539760925482950656-kUr4",
+      "description": "The post points to a discussion with Databricks' Genie lead Ken Wong about how Unity Ontology and Genie work together, alongside a look at the wider context layer market.",
+      "pubDate": "Fri, 18 Dec 2026 18:38:06 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Analytics & metrics",
+        "Context Layer",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "AWS blog explains agent-level cost visibility in Amazon Bedrock AgentCore Observability",
       "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
       "description": "The AWS Machine Learning Blog post describes how AI agents' runtime execution paths make costs hard to predict, and presents agent cost visibility in Amazon Bedrock AgentCore Observability, attributing estimated costs to agents, sessions, traces, and spans.",
@@ -129,6 +183,20 @@
       ]
     },
     {
+      "title": "Databricks announces Ontology Manager for exploring, curating and monitoring Unity Ontology",
+      "link": "https://www.linkedin.com/posts/deraralhussein_databricks-data-ai-activity-7539746412540973056-sEwn",
+      "description": "The post announces Ontology Manager in Databricks, described as where an organization explores, curates, and monitors its Unity Ontology.",
+      "pubDate": "Fri, 18 Dec 2026 17:40:26 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "Data Governance",
+        "Ontology",
+        "NEW_TOOL"
+      ]
+    },
+    {
       "title": "Google Research presents Model Specializer for rapid AI prototyping",
       "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
       "description": "The Google Research Blog presents Model Specializer, described under the blog's Health & Bioscience category, as a tool for rapid AI prototyping that goes 'beyond the bottleneck'.",
@@ -138,73 +206,6 @@
         "Rapid Prototyping",
         "AI Tooling",
         "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Google launches Gemini Helium, a mid-tier model for coding agents and high-volume work",
-      "link": "https://thenewstack.io/google-gemini-helium-model/",
-      "description": "The New Stack reports that Google launched Gemini Helium, described as a new mid-tier model built for coding agents and other high-volume work, arriving five weeks after Hydrogen with the same price, better benchmarks and fewer tokens.",
-      "pubDate": "Fri, 18 Dec 2026 16:53:08 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Language Models",
-        "Benchmarks",
-        "Coding Agents",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Anthropic enlists scientists with $100 million to test whether its AI claims hold up",
-      "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "description": "The Register reports that Anthropic is offering scientists $100 million to test hundreds of unproven theories about the natural world, in an effort to find out whether its AI is talking nonsense.",
-      "pubDate": "Fri, 18 Dec 2026 16:23:46 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Model",
-        "Scientific Research",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Mistral 5 open-weight models carry a $1B revenue gate for enterprise use",
-      "link": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
-      "description": "InfoWorld reports Mistral released two open-weight Mistral 5 models, Flash (422B total/24B active) and Nano (95B total/7B active, single Hopper GPU), developed with Nvidia's Nemotron Coalition, claiming they outperform its flagship on coding; organizations above $1B annual revenue need a separate agreement under a modified MIT license.",
-      "pubDate": "Fri, 18 Dec 2026 16:12:09 GMT",
-      "categories": [
-        "Models & agents",
-        "Model Licensing",
-        "Open-Weight Models",
-        "Coding Model",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "jina-decision-v1 decision model answers structured questions with per-option probabilities",
-      "link": "https://www.elastic.co/search-labs/blog/jina-decision-v1-elasticsearch",
-      "description": "Elastic's Search Labs blog describes jina-decision-v1, a model that answers yes/no, choice and score questions about invoices, support tickets, pull requests and tool calls, with a probability for every option, running on the Jina API and in Elasticsearch.",
-      "pubDate": "Fri, 18 Dec 2026 15:30:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Probability Estimation",
-        "Search",
-        "Decision Model",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Databricks describes using its Lakebase product itself to make Lakebase more reliable",
-      "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
-      "description": "The Databricks blog post describes using Lakebase to improve Lakebase's own reliability, and notes that increasingly code is written by factories of agents that run autonomously.",
-      "pubDate": "Fri, 18 Dec 2026 14:21:30 GMT",
-      "categories": [
-        "Data foundations",
-        "Models & agents",
-        "Autonomous Agent",
-        "Database",
-        "Reliability",
-        "NEW_LEARNING"
       ]
     }
   ]
