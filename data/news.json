@@ -1,7 +1,97 @@
 {
-  "generatedAt": "2026-12-19T21:13:05Z",
+  "generatedAt": "2026-12-20T04:52:57Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "TechCrunch debates whether Anthropic restricts AI research for safety or competitive advantage",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "description": "TechCrunch examines whether Anthropic's restrictions on AI research are motivated by safety or by hindering competitors, quoting Anthropic's statement: \"We expect this approach to be unpopular.\"",
+      "pubDate": "Sat, 19 Dec 2026 20:05:57 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Safety",
+        "AI Research",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post contrasts documentation with ontologies that define business entities and rules",
+      "link": "https://www.linkedin.com/posts/jimmy-pang-hk603_aistrategy-ontology-knowledgegraph-activity-7540121499978846208-V7UF",
+      "description": "The search snippet from Jimmy Pang's LinkedIn post argues that while documentation tells you what was done, an ontology defines the nature of business entities and the rules governing them, framed within an AI strategy discussion.",
+      "pubDate": "Sat, 19 Dec 2026 18:30:54 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Documentation",
+        "AI Strategy",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "California AI Transparency Act to require platforms to detect and surface generative-AI labels",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "description": "IEEE Spectrum reports that starting January 2027, the California AI Transparency Act will require large online platforms to detect industry-standard generative-AI labels in audio, images, and video and make them readable to users, amid deepfake fraud losses.",
+      "pubDate": "Sat, 19 Dec 2026 14:00:01 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Regulation",
+        "Generative AI",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "WIRED: border control data exposures trigger investigations but no notifications yet",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "description": "WIRED reports that after its revelations of widespread travel-data exposures at border control systems, multiple countries have opened investigations, but affected individuals have not been notified about possible privacy risks.",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Data Exposure",
+        "Data Privacy",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Sebastian Raschka's December 2026 LLM research roundup",
+      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "description": "The December 2026 LLM Research Roundup from Sebastian Raschka's Ahead of AI covers looped transformers, Qwen4 on the DGX Spark, and the open-weight gap.",
+      "pubDate": "Sat, 19 Dec 2026 12:51:30 GMT",
+      "categories": [
+        "Models & agents",
+        "Large Language Models",
+        "Looped Transformers",
+        "Open-Weight Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Futurum: Mercor's APEX-Agents Pro exposes reliability gap in enterprise AI agents",
+      "link": "https://futurumgroup.com/insights/mercors-apex-agents-pro-exposes-a-critical-gap-in-enterprise-ai-agents/",
+      "description": "Futurum reports that Mercor's APEX-Agents Pro benchmark shows even frontier AI models score only 73.1% on professional tasks, revealing significant reliability challenges as enterprises prioritize agent adoption.",
+      "pubDate": "Sat, 19 Dec 2026 12:10:48 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Benchmarks",
+        "Enterprise AI",
+        "AI Agents",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Futurum: Perplexity's RISC-inspired harness targets enterprise agentic orchestration",
+      "link": "https://futurumgroup.com/insights/perplexitys-risc-inspired-harness-targets-enterprise-agentic-orchestration/",
+      "description": "Futurum describes Perplexity's 2026 Harness redesign as introducing 'intelligence architecture' as a systems discipline, with 94% cache hit rates and a claimed leadership position in enterprise agentic orchestration.",
+      "pubDate": "Sat, 19 Dec 2026 12:10:30 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Agent Harnesses",
+        "Agentic Orchestration",
+        "Caching",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "State attorneys general sue AI makers using strict liability standard",
       "link": "https://www.fastcompany.com/91660234/ai-strict-liability-legal-standard-states?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
@@ -111,101 +201,6 @@
         "Open-Weight Models",
         "Large Language Models",
         "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "James Evans's paper on semantic collapse in multi-LLM systems appears on a Nature Machine Intelligence cover.",
-      "link": "https://www.linkedin.com/posts/james-evans-87785a55_grateful-and-a-bit-stunned-our-paper-on-activity-7539769703855087616-B7YT",
-      "description": "In a LinkedIn post, James Evans announces that his paper on semantic collapse in multi-LLM systems is the cover of this month's Nature Machine Intelligence, expressing gratitude and surprise.",
-      "pubDate": "Fri, 18 Dec 2026 19:12:59 GMT",
-      "categories": [
-        "Models & agents",
-        "Knowledge & semantics",
-        "Semantic Collapse",
-        "Multi-LLM Systems",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Z.ai's GLM 5.4 flagship model is now available on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "description": "The AWS Machine Learning Blog announces that GLM 5.4, the latest flagship model from Z.ai, is available on Amazon Bedrock, with a walkthrough of trying it in the console, calling it via Python APIs, and connecting it to OpenCode for AI-assisted coding.",
-      "pubDate": "Fri, 18 Dec 2026 19:10:24 GMT",
-      "categories": [
-        "Models & agents",
-        "AI-assisted Coding",
-        "AI Model",
-        "Cloud Platform",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Futurum analyst weighs Mistral 5 open-weight models' European control and NVIDIA scale",
-      "link": "https://futurumgroup.com/insights/mistral-5-open-weight-models-pair-european-control-with-nvidia-scale/",
-      "description": "Futurum's Nick Patience, VP and Practice Lead for AI Platforms, shares insights on Mistral 5 Nano and Flash, described as the first open-weight models pretrained with NVIDIA, and what the deal means for sovereignty and licensing.",
-      "pubDate": "Fri, 18 Dec 2026 18:40:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Open-Weight Models",
-        "Data Sovereignty",
-        "Pretraining",
-        "Licensing",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Databricks' Genie lead discusses how Unity Ontology and Genie work together within the context layer market",
-      "link": "https://www.linkedin.com/posts/kencwong_the-battle-for-the-context-layer-why-databricks-activity-7539760925482950656-kUr4",
-      "description": "The post points to a discussion with Databricks' Genie lead Ken Wong about how Unity Ontology and Genie work together, alongside a look at the wider context layer market.",
-      "pubDate": "Fri, 18 Dec 2026 18:38:06 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Analytics & metrics",
-        "Context Layer",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AWS blog explains agent-level cost visibility in Amazon Bedrock AgentCore Observability",
-      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "description": "The AWS Machine Learning Blog post describes how AI agents' runtime execution paths make costs hard to predict, and presents agent cost visibility in Amazon Bedrock AgentCore Observability, attributing estimated costs to agents, sessions, traces, and spans.",
-      "pubDate": "Fri, 18 Dec 2026 18:17:12 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Data foundations",
-        "Cost Management",
-        "Observability",
-        "AI Agents",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Databricks announces Ontology Manager for exploring, curating and monitoring Unity Ontology",
-      "link": "https://www.linkedin.com/posts/deraralhussein_databricks-data-ai-activity-7539746412540973056-sEwn",
-      "description": "The post announces Ontology Manager in Databricks, described as where an organization explores, curates, and monitors its Unity Ontology.",
-      "pubDate": "Fri, 18 Dec 2026 17:40:26 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "Data Governance",
-        "Ontology",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Google Research presents Model Specializer for rapid AI prototyping",
-      "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "description": "The Google Research Blog presents Model Specializer, described under the blog's Health & Bioscience category, as a tool for rapid AI prototyping that goes 'beyond the bottleneck'.",
-      "pubDate": "Fri, 18 Dec 2026 16:53:57 GMT",
-      "categories": [
-        "Models & agents",
-        "Rapid Prototyping",
-        "AI Tooling",
-        "NEW_TOOL"
       ]
     }
   ]
