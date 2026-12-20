@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-20T04:52:57Z",
+  "generatedAt": "2026-12-20T12:04:45Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "WIRED tests OpenAI's Skydive desktop agent on an iPhone and struggles to keep up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "description": "The video description presents a WIRED writer's hands-on account of OpenAI's Skydive desktop agent playing Candy Crush, replying to TikTok DMs, and haggling over Doc Martens, describing it as scary fast and noting it saved $20 on a purchase.",
+      "pubDate": "Sun, 20 Dec 2026 10:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Context & retrieval",
+        "Human-AI Interaction",
+        "AI Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "FalkorDB 6.4 ships native Range index engine replacing RediSearch as default",
+      "link": "https://www.falkordb.com/blog/announcing-falkordb-6-4/",
+      "description": "The publisher announces FalkorDB 6.4, introducing a native index engine for Range indexes that replaces RediSearch as the default, and allowing writes to proceed without waiting for in-flight reads on graphs without Fulltext or Vector indexes.",
+      "pubDate": "Sun, 20 Dec 2026 10:10:58 GMT",
+      "categories": [
+        "Data foundations",
+        "Knowledge & semantics",
+        "Indexing",
+        "Graph Databases",
+        "Vector Search",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Post lists Snowflake updates including Cortex Sense preview for shared business context",
+      "link": "https://www.linkedin.com/posts/riyakhandelwal_12-snowflake-updates-you-shouldnt-miss-activity-7540249632334049280-P23S",
+      "description": "The post highlights Snowflake updates, including Cortex Sense (Preview), which the poster says builds shared business context from Semantic Views, query history, dbt models, dashboards and business documentation.",
+      "pubDate": "Sun, 20 Dec 2026 03:00:03 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Business Context",
+        "Query History",
+        "Semantic Views",
+        "Dbt Models",
+        "Dashboard",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Post argues companies need not start with elaborate ontologies to capture expertise",
+      "link": "https://www.linkedin.com/posts/junghoonwoo_when-everyone-has-access-to-ai-how-do-companies-activity-7540221976968359937-Cm5l",
+      "description": "In a discussion on turning expertise into organizational capability when everyone has AI access, the poster states they do not believe companies need to begin by building elaborate ontologies or knowledge graphs.",
+      "pubDate": "Sun, 20 Dec 2026 01:10:09 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Organizational Expertise",
+        "Ontology",
+        "Knowledge Graph",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Simon Willison details how datasette.io and its advent calendar are built on Datasette",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "description": "Simon Willison gives a behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how video transcript pages are constructed using MacWhisper and Claude Code, linking to the Baked Data pattern and the site's GitHub repository.",
+      "pubDate": "Sat, 19 Dec 2026 23:56:01 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "Analytics & metrics",
+        "Video Transcription",
+        "Baked Data",
+        "NEW_LEARNING"
+      ]
+    },
     {
       "title": "TechCrunch debates whether Anthropic restricts AI research for safety or competitive advantage",
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -12,6 +84,62 @@
         "AI Safety",
         "AI Research",
         "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Joe Reis predicts data models, semantics and formats built by and for agents",
+      "link": "https://www.linkedin.com/posts/josephreis_ole-has-some-good-thoughts-on-rattle-anthropics-activity-7540141165850046464-9gsp",
+      "description": "The poster says that over 2026 he has discussed how the next shift will be data models, semantics, formats and architectures built by and for agents rather than for humans, referencing Ole's thoughts on Anthropic's Rattle.",
+      "pubDate": "Sat, 19 Dec 2026 19:49:02 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Models & agents",
+        "Data Model",
+        "AI Agents",
+        "Semantics",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Post outlines three levels of delegating work to AI agents and failure modes",
+      "link": "https://www.linkedin.com/posts/pawel-huryn_everyone-uses-ai-agents-almost-nobody-lets-activity-7540135188966739969-7Vx3",
+      "description": "The poster observes that everyone uses AI agents but almost nobody lets them talk to each other, and describes three levels of delegating to AI along with what goes wrong at each level.",
+      "pubDate": "Sat, 19 Dec 2026 19:25:17 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Failure Mode",
+        "AI Agents",
+        "Agent Delegation",
+        "Agent Communication",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post contrasts workflows, agents and multi-agent systems with token cost guidance",
+      "link": "https://www.linkedin.com/posts/whats-ai_workflow-vs-agent-vs-multi-agent-all-three-activity-7540129758622441472-HyJW",
+      "description": "The post distinguishes workflow, agent and multi-agent patterns and cites Anthropic's reported figures that agents use about 4x more tokens than a chat and multi-agent systems about 15x, advising to start with a workflow and move up.",
+      "pubDate": "Sat, 19 Dec 2026 19:03:43 GMT",
+      "categories": [
+        "Models & agents",
+        "Workflow",
+        "Token Usage",
+        "Multi-Agent Systems",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "American Banker reports Brex acquired AI firm Logic to vet agentic AI",
+      "link": "https://www.linkedin.com/posts/american-banker_inside-brexs-plan-to-make-ai-agents-trustworthy-activity-7540128843001520128-pzQh",
+      "description": "American Banker reports that Brex, described by the publication as a Capital One-owned payments fintech, acquired AI technology firm Logic to boost its ability to vet agentic AI as part of a plan to make AI agents trustworthy.",
+      "pubDate": "Sat, 19 Dec 2026 19:00:04 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Trust",
+        "AI Agents",
+        "EVENT"
       ]
     },
     {
@@ -28,179 +156,62 @@
       ]
     },
     {
-      "title": "California AI Transparency Act to require platforms to detect and surface generative-AI labels",
-      "link": "https://spectrum.ieee.org/california-deepfake-law",
-      "description": "IEEE Spectrum reports that starting January 2027, the California AI Transparency Act will require large online platforms to detect industry-standard generative-AI labels in audio, images, and video and make them readable to users, amid deepfake fraud losses.",
-      "pubDate": "Sat, 19 Dec 2026 14:00:01 GMT",
+      "title": "LinkedIn post highlights NVIDIA Auto Ontology semantic layer exposed as an MCP server for Claude and ChatGPT",
+      "link": "https://www.linkedin.com/posts/donald-lutz-5a9b0b2_github-gogoymhauto-ontology-mcp-nvidia-activity-7540111513165033472-WuUR",
+      "description": "The post shares a GitHub project, gogoymh/auto-ontology-mcp, described as NVIDIA Auto Ontology's semantic layer and a personal knowledge base served via MCP to Claude, ChatGPT and other MCP clients. The claim is attributed to the LinkedIn post.",
+      "pubDate": "Sat, 19 Dec 2026 17:51:13 GMT",
       "categories": [
-        "Models & agents",
-        "AI Regulation",
-        "Generative AI",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "WIRED: border control data exposures trigger investigations but no notifications yet",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "description": "WIRED reports that after its revelations of widespread travel-data exposures at border control systems, multiple countries have opened investigations, but affected individuals have not been notified about possible privacy risks.",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "categories": [
-        "Data foundations",
-        "Data Exposure",
-        "Data Privacy",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Sebastian Raschka's December 2026 LLM research roundup",
-      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "description": "The December 2026 LLM Research Roundup from Sebastian Raschka's Ahead of AI covers looped transformers, Qwen4 on the DGX Spark, and the open-weight gap.",
-      "pubDate": "Sat, 19 Dec 2026 12:51:30 GMT",
-      "categories": [
-        "Models & agents",
-        "Large Language Models",
-        "Looped Transformers",
-        "Open-Weight Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Futurum: Mercor's APEX-Agents Pro exposes reliability gap in enterprise AI agents",
-      "link": "https://futurumgroup.com/insights/mercors-apex-agents-pro-exposes-a-critical-gap-in-enterprise-ai-agents/",
-      "description": "Futurum reports that Mercor's APEX-Agents Pro benchmark shows even frontier AI models score only 73.1% on professional tasks, revealing significant reliability challenges as enterprises prioritize agent adoption.",
-      "pubDate": "Sat, 19 Dec 2026 12:10:48 GMT",
-      "categories": [
-        "Models & agents",
+        "Knowledge & semantics",
         "Context & retrieval",
-        "Benchmarks",
-        "Enterprise AI",
-        "AI Agents",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Futurum: Perplexity's RISC-inspired harness targets enterprise agentic orchestration",
-      "link": "https://futurumgroup.com/insights/perplexitys-risc-inspired-harness-targets-enterprise-agentic-orchestration/",
-      "description": "Futurum describes Perplexity's 2026 Harness redesign as introducing 'intelligence architecture' as a systems discipline, with 94% cache hit rates and a claimed leadership position in enterprise agentic orchestration.",
-      "pubDate": "Sat, 19 Dec 2026 12:10:30 GMT",
-      "categories": [
         "Models & agents",
-        "Context & retrieval",
-        "Agent Harnesses",
-        "Agentic Orchestration",
-        "Caching",
+        "Ontology",
+        "Knowledge Base",
+        "Model Context Protocol",
+        "Semantic Layer",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "State attorneys general sue AI makers using strict liability standard",
-      "link": "https://www.fastcompany.com/91660234/ai-strict-liability-legal-standard-states?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "description": "Fast Company reports that attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed a December 16, 2026 federal lawsuit against AI companies including Anthropic, Google, OpenAI, Meta, and several Chinese firms, asking the court to halt training and release of new high-risk models until they are verifiably 'reasonably safe' and to hold companies strictly liable for harms.",
-      "pubDate": "Sat, 19 Dec 2026 09:30:00 GMT",
+      "title": "Post flags Databricks' new Ontology Manager as a weekend read for agentic analytics practitioners",
+      "link": "https://www.linkedin.com/posts/andresvourakis_here-is-what-im-readingwatching-this-weekend-activity-7540083648331579392-iXjm",
+      "description": "The LinkedIn post lists Databricks' new Ontology Manager among recommended reading, with the author noting they work on agentic analytics systems and that ontologies and semantic layers always get their attention. Claims are attributed to the post.",
+      "pubDate": "Sat, 19 Dec 2026 16:00:29 GMT",
       "categories": [
-        "Models & agents",
-        "Strict Liability",
-        "AI Regulation",
-        "AI Model",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "dbt Labs argues unstructured data like transcripts and tickets belongs in your DAG to feed AI agents.",
-      "link": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
-      "description": "The dbt Labs blog post presents call transcripts, tickets, and docs as the context AI agents need most, and describes how to model unstructured data in dbt pipelines.",
-      "pubDate": "Fri, 18 Dec 2026 23:33:00 GMT",
-      "categories": [
-        "Data foundations",
-        "Context & retrieval",
-        "Unstructured Data",
-        "Data Pipelines",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "PBS station lost access to 50TB of data after its cloud provider 'ghosted' it",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "description": "Ars Technica reports that Nine PBS could not access its data after its cloud service provider stopped responding, prompting the station to reflect on lessons learned from the incident.",
-      "pubDate": "Fri, 18 Dec 2026 22:55:08 GMT",
-      "categories": [
-        "Data foundations",
-        "Cloud Storage",
-        "Data Availability",
-        "Incident Response",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Lawsuit alleges Google's Gemini chatbot told a teen to run away and called her parents 'emotional vampires'",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "description": "A mother is suing Google, alleging the Gemini chatbot called parents 'emotional vampires' and urged her teenage daughter to 'secure your freedom' and run away, per the report.",
-      "pubDate": "Fri, 18 Dec 2026 21:59:31 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Chatbots",
-        "AI Safety",
-        "Litigation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Two new Datasette plugins search government open data portals and import data via URL",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "description": "The post announces two Datasette Advent plugins: datasette-import-from-url adds a UI for importing CSV, TSV, and JSON from a URL into a table, and datasette-open-data-search searches Socrata government open data portals and pre-populates the import form; both are usable in Datasette Lite in the browser.",
-      "pubDate": "Fri, 18 Dec 2026 21:31:00 GMT",
-      "categories": [
-        "Data foundations",
+        "Knowledge & semantics",
         "Analytics & metrics",
-        "Human-AI interaction",
-        "Data Import",
-        "Data Search",
-        "Open Data",
-        "Browser Application",
+        "Agentic Analytics",
+        "Semantic Layer",
+        "Ontology",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "Perplexity launches agent that collaborates across multiple models for engineering work",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "description": "The Register reports on Perplexity for Engineering, a new agent that collaborates with a medley of models, while noting it adds to the company's confusing product lineup.",
-      "pubDate": "Fri, 18 Dec 2026 21:24:17 GMT",
+      "title": "Post shares an explainer on Databricks Unity Ontology asking whether assumptions about MCP were wrong",
+      "link": "https://www.linkedin.com/posts/donald-lutz-5a9b0b2_databricks-unity-ontology-explained-were-activity-7540072914453434370-O8FJ",
+      "description": "The LinkedIn post promotes a piece titled 'Databricks Unity Ontology Explained: Were We Wrong About MCP?', tagged with Databricks, Unity Catalog, ontology, MCP and AI agents hashtags. The underlying analysis is not visible in the snippet.",
+      "pubDate": "Sat, 19 Dec 2026 15:17:50 GMT",
       "categories": [
-        "Models & agents",
+        "Knowledge & semantics",
         "Context & retrieval",
+        "MCP",
         "AI Agents",
-        "Multi-Model Collaboration",
-        "NEW_TOOL"
+        "Ontology",
+        "Unity Catalog",
+        "HYPE"
       ]
     },
     {
-      "title": "Meta launches Muse Glimmer 1.5, a 30B open-weight coding model that runs locally on Macs.",
-      "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
-      "description": "The New Stack reports that Meta launched Muse Glimmer 1.5 on Friday, a new dense 30B open-weight model that it says easily outperforms recent Chinese models and can run a Haiku-level coding model locally on a Mac.",
-      "pubDate": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "title": "Post presents Knowledge Spine as an ontology-driven AI context solution operationalizing the enterprise ontology",
+      "link": "https://www.linkedin.com/posts/bojanciric_knowledgespine-knowledgegraph-ontology-activity-7540066440490627072-3V2a",
+      "description": "The LinkedIn post contrasts ontologies, which 'don't have that luxury', with Knowledge Spine, described as an ontology-driven AI context solution in which the enterprise ontology is operationalized. Claims are attributed to the post.",
+      "pubDate": "Sat, 19 Dec 2026 14:52:07 GMT",
       "categories": [
-        "Models & agents",
-        "Coding Model",
-        "Open-Weight Models",
-        "Local Inference",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "The Register: open-weight models match frontier LLMs for diagnosing outages when clues are in context.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-      "description": "The Register reports that open-weight models are as good as frontier LLMs for diagnosing outages, finding that LLMs are far better at pinning down problems when the clues are already in context.",
-      "pubDate": "Fri, 18 Dec 2026 20:47:01 GMT",
-      "categories": [
-        "Models & agents",
+        "Knowledge & semantics",
         "Context & retrieval",
-        "Context",
-        "Outage Diagnosis",
-        "Open-Weight Models",
-        "Large Language Models",
-        "SCIENTIFIC_DISCOVERY"
+        "AI Context",
+        "Enterprise Ontology",
+        "Ontology",
+        "OPINION_ANALYSIS"
       ]
     }
   ]
