@@ -1,7 +1,113 @@
 {
-  "generatedAt": "2026-12-20T21:30:42Z",
+  "generatedAt": "2026-12-21T05:28:42Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "CNBC reports Anthropic will block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "description": "CNBC reports that Anthropic will block Claude from being used to pretrain new AI models, noting the company has been closely associated with the AI safety movement since its founding.",
+      "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Model",
+        "AI Safety",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "The New Stack: developers give agents human credentials, and logs blame the human",
+      "link": "https://thenewstack.io/ory-ai-agent-permissions/",
+      "description": "The New Stack covers an Ory-commissioned study in which nearly half of surveyed technology and security executives said developers hand AI agents a human's credentials, so audit logs attribute agent actions to the human.",
+      "pubDate": "Sun, 20 Dec 2026 19:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Security",
+        "AI Agents",
+        "Identity Management",
+        "Audit Log",
+        "FACT"
+      ]
+    },
+    {
+      "title": "The Conversation reviews how AI-powered discoveries overwhelmed mathematics in 2026",
+      "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+      "description": "The Conversation recounts that in 2026 mathematicians were overwhelmed by a barely conceivable avalanche of AI-powered discoveries, using a striking raw-meat metaphor for the flood of results.",
+      "pubDate": "Sun, 20 Dec 2026 19:08:52 GMT",
+      "categories": [
+        "Models & agents",
+        "AI-Powered Discovery",
+        "Mathematics",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "The New Stack questions why AI agents keep access after finishing their jobs",
+      "link": "https://thenewstack.io/1password-agents-standing-access/",
+      "description": "The New Stack publishes a piece featuring 1Password's chief product officer, formerly of Amazon and AWS, examining why AI agents retain standing access after completing their tasks.",
+      "pubDate": "Sun, 20 Dec 2026 18:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Access Management",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Kurt Cagle traces one business rule from a scenario to a SHACL 1.2 constraint via lemmas and competency questions.",
+      "link": "https://ontologist.substack.com/p/from-scenario-to-shape-lemmas-competency",
+      "description": "The Ontologist's post follows a single business rule from a narrative scenario through to a SHACL 1.2 constraint, using lemmas and competency questions as the bridge from story to shape.",
+      "pubDate": "Sun, 20 Dec 2026 14:31:04 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Ontology",
+        "SHACL",
+        "Business Rule",
+        "Competency Question",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Guardian reports AI-generated 'slop reports' straining bug bounty programs as AI upends cybersecurity",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "description": "The Guardian reports that software maintainers, including Daniel Stenberg, began describing a rise of AI-produced vulnerability reports that seem plausible but are nonsense, straining bug bounty review workflows as AI makes both attacks and erroneous bug reporting easier.",
+      "pubDate": "Sun, 20 Dec 2026 14:00:07 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "AI Agents",
+        "Bug Bounty",
+        "Cybersecurity",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Futurum: Perplexity launches 12 autonomous engineering Teammates targeting the full SDLC",
+      "link": "https://futurumgroup.com/insights/perplexitys-12-engineering-teammates-target-the-full-sdlc/",
+      "description": "Futurum reports that Perplexity launched Perplexity for Engineering with 12 autonomous Teammates across Ship, Optimize, Secure, and Operate categories, which Futurum reads as a strategic pivot toward persistent, embedded engineering agents for enterprise use.",
+      "pubDate": "Sun, 20 Dec 2026 12:11:23 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Enterprise",
+        "Software Development Lifecycle",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Futurum: ElevenLabs' Dubbing v2.5 uses a purpose-trained model over general-purpose chains",
+      "link": "https://futurumgroup.com/insights/elevenlabs-dubbing-v25-bets-on-domain-specific-ai-over-general-purpose-chains/",
+      "description": "Futurum reports that ElevenLabs launched Dubbing v2.5 with a purpose-trained translation model for video dubbing that, per Futurum, outperforms general-purpose approaches across nine languages and completes the company's end-to-end localization stack.",
+      "pubDate": "Sun, 20 Dec 2026 12:09:54 GMT",
+      "categories": [
+        "Models & agents",
+        "Video Dubbing",
+        "Translation Model",
+        "Localization",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "WIRED tests OpenAI's Skydive desktop agent on an iPhone and struggles to keep up",
       "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
@@ -28,6 +134,21 @@
         "Graph Databases",
         "Vector Search",
         "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "LinkedIn post claims a LoRA on Qwen 3.5 9B can tap SKU replacement data a semantic LLM ranker cannot.",
+      "link": "https://www.linkedin.com/posts/svonava_a-semantic-llm-ranker-cant-tap-into-your-activity-7540334326429908992-LNky",
+      "description": "The LinkedIn post claims a semantic LLM ranker cannot tap into SKU replacement data, while a LoRA on Qwen 3.5 9B can, at thousands of requests per second on one GPU.",
+      "pubDate": "Sun, 20 Dec 2026 08:36:36 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "LoRA",
+        "Semantic Layer",
+        "LLM Ranker",
+        "SKU Replacement Data",
+        "HYPE"
       ]
     },
     {
@@ -83,134 +204,6 @@
         "Models & agents",
         "AI Safety",
         "AI Research",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Joe Reis predicts data models, semantics and formats built by and for agents",
-      "link": "https://www.linkedin.com/posts/josephreis_ole-has-some-good-thoughts-on-rattle-anthropics-activity-7540141165850046464-9gsp",
-      "description": "The poster says that over 2026 he has discussed how the next shift will be data models, semantics, formats and architectures built by and for agents rather than for humans, referencing Ole's thoughts on Anthropic's Rattle.",
-      "pubDate": "Sat, 19 Dec 2026 19:49:02 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Models & agents",
-        "Data Model",
-        "AI Agents",
-        "Semantics",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post outlines three levels of delegating work to AI agents and failure modes",
-      "link": "https://www.linkedin.com/posts/pawel-huryn_everyone-uses-ai-agents-almost-nobody-lets-activity-7540135188966739969-7Vx3",
-      "description": "The poster observes that everyone uses AI agents but almost nobody lets them talk to each other, and describes three levels of delegating to AI along with what goes wrong at each level.",
-      "pubDate": "Sat, 19 Dec 2026 19:25:17 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Failure Mode",
-        "AI Agents",
-        "Agent Delegation",
-        "Agent Communication",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post contrasts workflows, agents and multi-agent systems with token cost guidance",
-      "link": "https://www.linkedin.com/posts/whats-ai_workflow-vs-agent-vs-multi-agent-all-three-activity-7540129758622441472-HyJW",
-      "description": "The post distinguishes workflow, agent and multi-agent patterns and cites Anthropic's reported figures that agents use about 4x more tokens than a chat and multi-agent systems about 15x, advising to start with a workflow and move up.",
-      "pubDate": "Sat, 19 Dec 2026 19:03:43 GMT",
-      "categories": [
-        "Models & agents",
-        "Workflow",
-        "Token Usage",
-        "Multi-Agent Systems",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "American Banker reports Brex acquired AI firm Logic to vet agentic AI",
-      "link": "https://www.linkedin.com/posts/american-banker_inside-brexs-plan-to-make-ai-agents-trustworthy-activity-7540128843001520128-pzQh",
-      "description": "American Banker reports that Brex, described by the publication as a Capital One-owned payments fintech, acquired AI technology firm Logic to boost its ability to vet agentic AI as part of a plan to make AI agents trustworthy.",
-      "pubDate": "Sat, 19 Dec 2026 19:00:04 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Trust",
-        "AI Agents",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "LinkedIn post contrasts documentation with ontologies that define business entities and rules",
-      "link": "https://www.linkedin.com/posts/jimmy-pang-hk603_aistrategy-ontology-knowledgegraph-activity-7540121499978846208-V7UF",
-      "description": "The search snippet from Jimmy Pang's LinkedIn post argues that while documentation tells you what was done, an ontology defines the nature of business entities and the rules governing them, framed within an AI strategy discussion.",
-      "pubDate": "Sat, 19 Dec 2026 18:30:54 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Documentation",
-        "AI Strategy",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post highlights NVIDIA Auto Ontology semantic layer exposed as an MCP server for Claude and ChatGPT",
-      "link": "https://www.linkedin.com/posts/donald-lutz-5a9b0b2_github-gogoymhauto-ontology-mcp-nvidia-activity-7540111513165033472-WuUR",
-      "description": "The post shares a GitHub project, gogoymh/auto-ontology-mcp, described as NVIDIA Auto Ontology's semantic layer and a personal knowledge base served via MCP to Claude, ChatGPT and other MCP clients. The claim is attributed to the LinkedIn post.",
-      "pubDate": "Sat, 19 Dec 2026 17:51:13 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Models & agents",
-        "Ontology",
-        "Knowledge Base",
-        "Model Context Protocol",
-        "Semantic Layer",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Post flags Databricks' new Ontology Manager as a weekend read for agentic analytics practitioners",
-      "link": "https://www.linkedin.com/posts/andresvourakis_here-is-what-im-readingwatching-this-weekend-activity-7540083648331579392-iXjm",
-      "description": "The LinkedIn post lists Databricks' new Ontology Manager among recommended reading, with the author noting they work on agentic analytics systems and that ontologies and semantic layers always get their attention. Claims are attributed to the post.",
-      "pubDate": "Sat, 19 Dec 2026 16:00:29 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Agentic Analytics",
-        "Semantic Layer",
-        "Ontology",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Post shares an explainer on Databricks Unity Ontology asking whether assumptions about MCP were wrong",
-      "link": "https://www.linkedin.com/posts/donald-lutz-5a9b0b2_databricks-unity-ontology-explained-were-activity-7540072914453434370-O8FJ",
-      "description": "The LinkedIn post promotes a piece titled 'Databricks Unity Ontology Explained: Were We Wrong About MCP?', tagged with Databricks, Unity Catalog, ontology, MCP and AI agents hashtags. The underlying analysis is not visible in the snippet.",
-      "pubDate": "Sat, 19 Dec 2026 15:17:50 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "MCP",
-        "AI Agents",
-        "Ontology",
-        "Unity Catalog",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post presents Knowledge Spine as an ontology-driven AI context solution operationalizing the enterprise ontology",
-      "link": "https://www.linkedin.com/posts/bojanciric_knowledgespine-knowledgegraph-ontology-activity-7540066440490627072-3V2a",
-      "description": "The LinkedIn post contrasts ontologies, which 'don't have that luxury', with Knowledge Spine, described as an ontology-driven AI context solution in which the enterprise ontology is operationalized. Claims are attributed to the post.",
-      "pubDate": "Sat, 19 Dec 2026 14:52:07 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "AI Context",
-        "Enterprise Ontology",
-        "Ontology",
         "OPINION_ANALYSIS"
       ]
     }
