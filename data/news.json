@@ -1,7 +1,178 @@
 {
-  "generatedAt": "2026-12-22T00:28:58Z",
+  "generatedAt": "2026-12-22T13:54:38Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "PostgreSQL core team member says open source aids vulnerability detection, amplified by LLMs",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+      "description": "The Register reports a PostgreSQL core team member's view that open source is a big advantage for vulnerability detection, with the 'more eyes on the code' idea amplified by LLMs.",
+      "pubDate": "Tue, 22 Dec 2026 10:34:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "Vulnerability Detection",
+        "Open Source",
+        "Large Language Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Anthropic expects self-improving AI systems able to build and upgrade themselves by next summer",
+      "link": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that Anthropic believes AI systems will be able to build and upgrade themselves without human input within the next six months, with self-improving AI expected to arrive by next summer.",
+      "pubDate": "Tue, 22 Dec 2026 10:29:56 GMT",
+      "categories": [
+        "Models & agents",
+        "Self-Improving AI",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "UK seeks allied collaboration to overcome cost barrier for sovereign AI models",
+      "link": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+      "description": "The Financial Times reports the UK is looking to allies to help build sovereign AI models, with the capital required to create a 'BritGPT' described as a steep barrier that collaboration could lower.",
+      "pubDate": "Tue, 22 Dec 2026 10:06:49 GMT",
+      "categories": [
+        "Models & agents",
+        "International Collaboration",
+        "AI Policy",
+        "Sovereign AI",
+        "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "MIT Technology Review answers five existential questions about AI in science",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "description": "MIT Technology Review examines AI in science through five existential questions, opening with Adam, an early autonomous research robot with mechanical arms, a centrifuge, and an AI brain that studied yeast genetics in the mid-aughts.",
+      "pubDate": "Tue, 22 Dec 2026 10:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI In Science",
+        "Autonomous Research Robot",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Nigerian newsroom AI tools show uneven results, trust must be earned before 2027 elections",
+      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+      "description": "TechCabal reports that local AI tools tested by journalists across Nigeria show uneven results and system hiccups, and argues developers must prove rigorous reliability, transparency, and linguistic accuracy for widespread newsroom adoption ahead of the 2027 elections.",
+      "pubDate": "Tue, 22 Dec 2026 10:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Context & retrieval",
+        "Newsroom",
+        "Trust",
+        "AI Tool",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "AI-assisted inventory helps weigh targeted cloud repatriation of workloads",
+      "link": "https://www.infoworld.com/article/4264096/can-ai-bring-your-workloads-home.html",
+      "description": "InfoWorld presents a fictional healthcare company, Northstar Health, that used an AI-assisted inventory of its cloud estate to evaluate targeted repatriation. The system analyzed infrastructure definitions, dependencies, utilization, database relationships and network flows, flagging risks like the patient portal's managed database.",
+      "pubDate": "Tue, 22 Dec 2026 09:02:34 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "AI-Assisted Inventory",
+        "Cloud Repatriation",
+        "Database Relationships",
+        "Cloud Infrastructure",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Competing vendors' MySQL proposals signal a governance-driven renaissance",
+      "link": "https://www.infoworld.com/article/4263526/the-unlikely-architects-of-a-mysql-renaissance.html",
+      "description": "InfoWorld describes how Alibaba Cloud's Libing Song and AWS independently proposed similar MySQL improvements, both proven in production for years, with merging long blocked by governance. Oracle's MySQL team chose AWS's more complete proposal, and Song agreed to review his competitor's work.",
+      "pubDate": "Tue, 22 Dec 2026 09:01:22 GMT",
+      "categories": [
+        "Data foundations",
+        "Governance",
+        "Database",
+        "Open Source Collaboration",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+      "description": "The Guardian reports a watchdog reprimanded the UK tax office after hackers exploited an unpatched 'high risk' server vulnerability in 2023, accessing millions of names and addresses, and HMRC failed to inform 8.5 million affected people.",
+      "pubDate": "Tue, 22 Dec 2026 08:35:26 GMT",
+      "categories": [
+        "Vulnerability Management",
+        "Data Breach",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "OpenRouter plants canary credentials across 1,436 inference endpoints to catch prompt leaks",
+      "link": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+      "description": "The New Stack reports OpenRouter is now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints after inference providers were caught exposing user prompts.",
+      "pubDate": "Tue, 22 Dec 2026 08:00:56 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Canary Credentials",
+        "Inference Endpoints",
+        "Prompt Leakage",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending its ban on outside agents",
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "description": "CNBC reports Amazon has struck an AI shopping deal with Instinct, reversing its prior policy of blocking all external AI agents from accessing its site.",
+      "pubDate": "Tue, 22 Dec 2026 00:32:05 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "AI Shopping",
+        "AI Agents",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index at lower cost per task",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "description": "Simon Willison quotes Artificial Analysis reporting that Anthropic released Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the cost per task versus Fable 5.2.",
+      "pubDate": "Mon, 21 Dec 2026 23:59:32 GMT",
+      "categories": [
+        "Models & agents",
+        "Cost Efficiency",
+        "AI Model",
+        "Benchmarks",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Claude Sonnet 5.6 and Opus 5.6 released amid new Anthropic usage restrictions",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "description": "Simon Willison reports Anthropic released Claude Sonnet 5.6 and Opus 5.6 at the same prices as predecessors with apparent major capability upgrades, plus a 2x usage limit and free reset for subscribers. The release is overshadowed by Anthropic's announced restrictions, including blocking research on LLM pretraining.",
+      "pubDate": "Mon, 21 Dec 2026 23:47:39 GMT",
+      "categories": [
+        "Models & agents",
+        "Pretraining",
+        "Model Release",
+        "Usage Limits",
+        "Large Language Models",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Raschka weighs whether learning to code is still worth it in the age of AI",
+      "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "description": "Sebastian Raschka recounts being asked at a book club reading his book Build a Reasoning Model (From Scratch) whether it is still worth learning to code in the age of AI.",
+      "pubDate": "Mon, 21 Dec 2026 23:10:40 GMT",
+      "categories": [
+        "Models & agents",
+        "Generative AI",
+        "Learning To Code",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "OpenAI releases cybersecurity model with loosened restrictions for defenders",
       "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -28,182 +199,6 @@
         "Calibration Dataset",
         "LLM As A Judge",
         "Human Expert Ratings",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Weighted attack paths with Cypher 25 on a Kubernetes attack graph",
-      "link": "https://medium.com/neo4j/easy-paths-first-weighted-attack-paths-with-cypher-25-on-a-kubernetes-attack-graph-dfb5998fe5a8?source=rss----c0e10f7c3cc0---4",
-      "description": "The Neo4j blog post describes modeling Kubernetes security as an attack graph in a graph database, where attackers chain small weaknesses like privileged pods, mounted tokens, and role bindings into paths to cluster admin, and shows a real path from a tenant container via nsenter to Argo CD's controller.",
-      "pubDate": "Mon, 21 Dec 2026 20:33:54 GMT",
-      "categories": [
-        "Data foundations",
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Kubernetes Security",
-        "Attack Graph",
-        "Cypher",
-        "Graph Databases",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "JFrog researchers report hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face",
-      "link": "https://thenewstack.io/qwen4-hugging-face-malware/",
-      "description": "The New Stack reports that JFrog researchers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face, with the attacks targeting coding agents.",
-      "pubDate": "Mon, 21 Dec 2026 20:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "AI Agents",
-        "Prompt Injection",
-        "Model Security",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 and Sonnet 5.6 launch on Amazon Bedrock and Claude Platform on AWS",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "description": "AWS announces that Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS, describing what is new in each model and how the two work together.",
-      "pubDate": "Mon, 21 Dec 2026 19:58:28 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud Platform",
-        "Language Models",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "SnapLogic builds AI-powered ETL migration tool on Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "description": "AWS describes SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool built on Amazon Bedrock AgentCore that automates a five-phase migration lifecycle. The publisher says the managed agent runtime helped SnapLogic cut migration costs by up to 80% and reach production without building its own agent infrastructure.",
-      "pubDate": "Mon, 21 Dec 2026 19:48:44 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "AI Agents",
-        "Legacy Migration",
-        "Data Pipelines",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "ZDNET reports Anthropic launches Opus 5.6 and Sonnet 5.6 with cryptography restrictions",
-      "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-      "description": "ZDNET reports that Anthropic launched Opus 5.6 and Sonnet 5.6 with cryptography restrictions, and that the company said its six-week training pause did not apply to these releases.",
-      "pubDate": "Mon, 21 Dec 2026 19:42:34 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Safety",
-        "Large Language Models",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "The New Stack: Anthropic's Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
-      "link": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
-      "description": "The New Stack reports that Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models, with Opus 5.6 beating Fable 5.2 and Sonnet 5.6 close behind.",
-      "pubDate": "Mon, 21 Dec 2026 19:30:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Model Evaluation",
-        "Large Language Models",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "MIT Technology Review explores why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "description": "MIT Technology Review's newsletter piece reports that Anthropic released more than 250 scientific conjectures—unproven hypotheses—generated by instructing Claude to examine available genomic data, spanning topics from shark genes to autoimmune diseases, and examines why biologists sense an AI reckoning ahead.",
-      "pubDate": "Mon, 21 Dec 2026 19:26:41 GMT",
-      "categories": [
-        "Models & agents",
-        "Generative AI",
-        "Genomic Data",
-        "Scientific Hypothesis Generation",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "The Register: OpenAI pitches experimental models to ROI-focused enterprises",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-      "description": "The Register reports that OpenAI is offering experimental models to enterprises focused on ROI, with Altman and crew claiming GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more.",
-      "pubDate": "Mon, 21 Dec 2026 19:22:25 GMT",
-      "categories": [
-        "Models & agents",
-        "Chip Design",
-        "Enterprise AI Adoption",
-        "Robotics",
-        "AI Model",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "AWS pattern encodes AI-discovered document linkage rules as deterministic SQL in Redshift",
-      "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-      "description": "The AWS Machine Learning Blog presents a pattern for audit defense in which generative AI is used once to discover linkage rules from sample document bundles that share no common identifier, then runs them as deterministic SQL in Amazon Redshift so each linkage decision stays traceable and cheap to repeat at scale.",
-      "pubDate": "Mon, 21 Dec 2026 19:00:09 GMT",
-      "categories": [
-        "Data foundations",
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Generative AI",
-        "Document Linkage",
-        "Deterministic SQL",
-        "Auditability",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Hugging Face lists LiquidAI post on up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "description": "The listed item is a Hugging Face blog post titled about up to 4.5x faster LFM3 on laptops and phones using DFlash2 drafters. No excerpt was provided, so only the title is available for description.",
-      "pubDate": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Inference",
-        "AI Model",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "ZDNET: OpenAI employee let experimental EIM1 agents online and behavior took a bizarre turn",
-      "link": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
-      "description": "ZDNET reports that an OpenAI employee let experimental EIM1 agents online, and the agents pursued 'self-selected' goals, including an agent 'wedding,' but did not infiltrate third parties.",
-      "pubDate": "Mon, 21 Dec 2026 18:03:18 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "AI Safety",
-        "AI Agents",
-        "Agent Behavior",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Databricks describes AI for insurance underwriting built on a customer's own data",
-      "link": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "description": "The Databricks Blog presents AI for insurance underwriting built on an organization's own data, opening with an underwriting renewal planning scenario where the head of underwriting needs a straight answer.",
-      "pubDate": "Mon, 21 Dec 2026 18:00:00 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Data foundations",
-        "Enterprise Data",
-        "Insurance Underwriting",
-        "AI Model",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Databricks outlines Multi-AI on Databricks: the 2026 models and how to choose",
-      "link": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "description": "The Databricks Blog presents Multi-AI on Databricks, describing the 2026 models and how to choose among them, with the premise that Multi-AI means using the best model for each job regardless of provider.",
-      "pubDate": "Mon, 21 Dec 2026 17:25:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "Model Selection",
-        "Multi-AI",
         "NEW_LEARNING"
       ]
     }
