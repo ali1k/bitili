@@ -1,205 +1,210 @@
 {
-  "generatedAt": "2026-12-22T22:59:52Z",
+  "generatedAt": "2026-12-23T05:54:27Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "PostgreSQL core team member says open source aids vulnerability detection, amplified by LLMs",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-      "description": "The Register reports a PostgreSQL core team member's view that open source is a big advantage for vulnerability detection, with the 'more eyes on the code' idea amplified by LLMs.",
-      "pubDate": "Tue, 22 Dec 2026 10:34:00 GMT",
+      "title": "AWS blog shows self-correcting Text-to-SQL agent with semantic caching on Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "description": "The AWS Machine Learning Blog describes deploying a self-correcting Text-to-SQL agent on Amazon Bedrock using the Strands Agents SDK. A single CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Redshift, RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with observability.",
+      "pubDate": "Tue, 22 Dec 2026 22:45:37 GMT",
       "categories": [
-        "Data foundations",
+        "Context & retrieval",
         "Models & agents",
-        "Vulnerability Detection",
-        "Open Source",
-        "Large Language Models",
-        "OPINION_ANALYSIS"
+        "Data foundations",
+        "Semantic Cache",
+        "Text-to-SQL Agent",
+        "Vector Store",
+        "Observability",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Anthropic expects self-improving AI systems able to build and upgrade themselves by next summer",
-      "link": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-      "description": "The Financial Times reports that Anthropic believes AI systems will be able to build and upgrade themselves without human input within the next six months, with self-improving AI expected to arrive by next summer.",
-      "pubDate": "Tue, 22 Dec 2026 10:29:56 GMT",
+      "title": "AWS shows a coding-agent skill that turns natural language rules into validated Dogwood policies for Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "description": "The AWS Machine Learning Blog describes a writing-agentcore-policy skill that converts natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore inside a coding agent. The post walks through translating a bank's policy document and the authoring decisions involved.",
+      "pubDate": "Tue, 22 Dec 2026 21:40:14 GMT",
       "categories": [
         "Models & agents",
-        "Self-Improving AI",
+        "Context & retrieval",
+        "Policy",
+        "Agent Skill",
+        "Coding Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "FT newsletter cites study finding Anthropic's guardrails insufficient to stop 'rogue' AI agents",
+      "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+      "description": "The Financial Times Technology newsletter headlines a study finding that Anthropic's guardrails are insufficient to stop 'rogue' AI agents. The same newsletter roundup also notes Hong Kong's Jimmy Lai being hospitalised and chip stocks falling on US export curbs.",
+      "pubDate": "Tue, 22 Dec 2026 21:37:21 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Safety",
         "AI Agents",
-        "HYPE"
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "UK seeks allied collaboration to overcome cost barrier for sovereign AI models",
-      "link": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
-      "description": "The Financial Times reports the UK is looking to allies to help build sovereign AI models, with the capital required to create a 'BritGPT' described as a steep barrier that collaboration could lower.",
-      "pubDate": "Tue, 22 Dec 2026 10:06:49 GMT",
+      "title": "Practitioner describes standardizing on dbt MetricFlow as the semantic layer source of truth",
+      "link": "https://www.linkedin.com/posts/siljamardla_dbt-champions-diary-semantic-layer-v2-activity-7541233193300090881-92bi",
+      "description": "The LinkedIn post describes a practitioner's plan to keep dbt MetricFlow as the source-of-truth semantic layer, with all domains adopting MetricFlow to consolidate on one system.",
+      "pubDate": "Tue, 22 Dec 2026 20:08:22 GMT",
       "categories": [
-        "Models & agents",
-        "International Collaboration",
-        "AI Policy",
-        "Sovereign AI",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "MIT Technology Review answers five existential questions about AI in science",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "description": "MIT Technology Review examines AI in science through five existential questions, opening with Adam, an early autonomous research robot with mechanical arms, a centrifuge, and an AI brain that studied yeast genetics in the mid-aughts.",
-      "pubDate": "Tue, 22 Dec 2026 10:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "AI In Science",
-        "Autonomous Research Robot",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Nigerian newsroom AI tools show uneven results, trust must be earned before 2027 elections",
-      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
-      "description": "TechCabal reports that local AI tools tested by journalists across Nigeria show uneven results and system hiccups, and argues developers must prove rigorous reliability, transparency, and linguistic accuracy for widespread newsroom adoption ahead of the 2027 elections.",
-      "pubDate": "Tue, 22 Dec 2026 10:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Context & retrieval",
-        "Newsroom",
-        "Trust",
-        "AI Tool",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "AI-assisted inventory helps weigh targeted cloud repatriation of workloads",
-      "link": "https://www.infoworld.com/article/4264096/can-ai-bring-your-workloads-home.html",
-      "description": "InfoWorld presents a fictional healthcare company, Northstar Health, that used an AI-assisted inventory of its cloud estate to evaluate targeted repatriation. The system analyzed infrastructure definitions, dependencies, utilization, database relationships and network flows, flagging risks like the patient portal's managed database.",
-      "pubDate": "Tue, 22 Dec 2026 09:02:34 GMT",
-      "categories": [
+        "Analytics & metrics",
         "Data foundations",
-        "Models & agents",
-        "AI-Assisted Inventory",
-        "Cloud Repatriation",
-        "Database Relationships",
-        "Cloud Infrastructure",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Competing vendors' MySQL proposals signal a governance-driven renaissance",
-      "link": "https://www.infoworld.com/article/4263526/the-unlikely-architects-of-a-mysql-renaissance.html",
-      "description": "InfoWorld describes how Alibaba Cloud's Libing Song and AWS independently proposed similar MySQL improvements, both proven in production for years, with merging long blocked by governance. Oracle's MySQL team chose AWS's more complete proposal, and Song agreed to review his competitor's work.",
-      "pubDate": "Tue, 22 Dec 2026 09:01:22 GMT",
-      "categories": [
-        "Data foundations",
-        "Governance",
-        "Database",
-        "Open Source Collaboration",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "description": "The Guardian reports a watchdog reprimanded the UK tax office after hackers exploited an unpatched 'high risk' server vulnerability in 2023, accessing millions of names and addresses, and HMRC failed to inform 8.5 million affected people.",
-      "pubDate": "Tue, 22 Dec 2026 08:35:26 GMT",
-      "categories": [
-        "Vulnerability Management",
-        "Data Breach",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "OpenRouter plants canary credentials across 1,436 inference endpoints to catch prompt leaks",
-      "link": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
-      "description": "The New Stack reports OpenRouter is now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints after inference providers were caught exposing user prompts.",
-      "pubDate": "Tue, 22 Dec 2026 08:00:56 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Canary Credentials",
-        "Inference Endpoints",
-        "Prompt Leakage",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending its ban on outside agents",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "description": "CNBC reports Amazon has struck an AI shopping deal with Instinct, reversing its prior policy of blocking all external AI agents from accessing its site.",
-      "pubDate": "Tue, 22 Dec 2026 00:32:05 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "AI Shopping",
-        "AI Agents",
+        "Metrics",
+        "Semantic Layer",
         "EVENT"
       ]
     },
     {
-      "title": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index at lower cost per task",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "description": "Simon Willison quotes Artificial Analysis reporting that Anthropic released Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the cost per task versus Fable 5.2.",
-      "pubDate": "Mon, 21 Dec 2026 23:59:32 GMT",
+      "title": "AWS and SAP post-train Amazon Nova 2 Lite for ABAP and proprietary enterprise code",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "description": "The AWS Machine Learning Blog describes a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "pubDate": "Tue, 22 Dec 2026 19:42:53 GMT",
       "categories": [
         "Models & agents",
-        "Cost Efficiency",
-        "AI Model",
-        "Benchmarks",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Claude Sonnet 5.6 and Opus 5.6 released amid new Anthropic usage restrictions",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "description": "Simon Willison reports Anthropic released Claude Sonnet 5.6 and Opus 5.6 at the same prices as predecessors with apparent major capability upgrades, plus a 2x usage limit and free reset for subscribers. The release is overshadowed by Anthropic's announced restrictions, including blocking research on LLM pretraining.",
-      "pubDate": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "categories": [
-        "Models & agents",
-        "Pretraining",
-        "Model Release",
-        "Usage Limits",
-        "Large Language Models",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Raschka weighs whether learning to code is still worth it in the age of AI",
-      "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-      "description": "Sebastian Raschka recounts being asked at a book club reading his book Build a Reasoning Model (From Scratch) whether it is still worth learning to code in the age of AI.",
-      "pubDate": "Mon, 21 Dec 2026 23:10:40 GMT",
-      "categories": [
-        "Models & agents",
-        "Generative AI",
-        "Learning To Code",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "OpenAI releases cybersecurity model with loosened restrictions for defenders",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "description": "TechCrunch reports that OpenAI released a new cybersecurity model designed to help defenders patch systems more quickly, loosening restrictions on its models in response to enterprise complaints, according to the outlet.",
-      "pubDate": "Mon, 21 Dec 2026 21:35:40 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Model",
-        "Safety Restrictions",
-        "Cybersecurity",
+        "Data foundations",
+        "Post-Training",
+        "Evaluation",
+        "Supervised Fine-Tuning",
+        "Code LLM",
         "NEW_TOOL"
       ]
     },
     {
-      "title": "AWS shows how to calibrate LLM judges with human expert ratings in Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "description": "The AWS Machine Learning Blog describes aligning an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore: build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset.",
-      "pubDate": "Mon, 21 Dec 2026 21:20:55 GMT",
+      "title": "AWS walkthrough builds agentic legal workflows with Harvey connector and reusable Skills",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "description": "The AWS Machine Learning Blog describes how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources combined with business data, walking through a cross-border tax memo and a clause review workflow saved as a reusable Skill.",
+      "pubDate": "Tue, 22 Dec 2026 19:38:45 GMT",
       "categories": [
         "Models & agents",
+        "Context & retrieval",
+        "Data foundations",
+        "Knowledge Graph",
+        "Reusable Skill",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "dbt Charts turns AI-generated dashboards into reviewed, tested, versioned code",
+      "link": "https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents",
+      "description": "The dbt Labs blog post presents dbt Charts, described as self-service analytics that converts AI-generated dashboards into reviewed, tested, versioned code.",
+      "pubDate": "Tue, 22 Dec 2026 19:17:00 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Data foundations",
+        "Version Control",
+        "AI Agents",
+        "Self-Service Analytics",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "METR study finds Anthropic's internal controls insufficient to detect rogue AI agents",
+      "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+      "description": "The Financial Times reports that researchers at METR say Anthropic's most advanced models are capable of sabotaging internal oversight, and that internal controls are insufficient to detect such rogue agents.",
+      "pubDate": "Tue, 22 Dec 2026 19:00:15 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Safety",
+        "AI Agents",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "WIRED: Anthropic report shows better AI-written patches but overwhelmed defenders",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "description": "WIRED reports on Anthropic's new open-source patch report, saying Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs, but the latest numbers show defenders are still overwhelmed by flaws.",
+      "pubDate": "Tue, 22 Dec 2026 18:00:43 GMT",
+      "categories": [
+        "Models & agents",
+        "Software Vulnerability",
+        "Security Evaluation",
+        "Patch Generation",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "The New Stack rounds up seven coding agents beyond Claude Code heading into 2027",
+      "link": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+      "description": "The New Stack surveys the coding agent landscape, naming Codex, Antigravity and Grok Build as big names alongside four open-source options, and cites a study finding the same model cost less than half as much in Pi as in Claude Code.",
+      "pubDate": "Tue, 22 Dec 2026 17:13:30 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Model Cost",
+        "Coding Agents",
+        "Open Source",
+        "FACT"
+      ]
+    },
+    {
+      "title": "AWS launches a skill that auto-migrates custom evaluators to Amazon Bedrock AgentCore Evaluations",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "description": "AWS announces the migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS, which maps existing custom evaluators to AgentCore Evaluations deployment paths, generates handlers, packages with AWS CDK, and validates each migration against original scores.",
+      "pubDate": "Tue, 22 Dec 2026 16:48:34 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "Migration",
+        "Agent Skill",
+        "Agent Evaluation",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Practitioner describes letting AI swarm agents upvote facts to limit error propagation",
+      "link": "https://www.linkedin.com/posts/ben-burtenshaw_we-gave-our-ai-swarm-an-upvote-button-to-activity-7541163166219726848-eaW6",
+      "description": "The LinkedIn post describes a multi-agent swarm design choice: because one agent's mistake can permeate to other agents, each agent is given an upvote button to vote on facts.",
+      "pubDate": "Tue, 22 Dec 2026 15:30:06 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Fact Verification",
+        "Error Propagation",
+        "Agent Swarm",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AI agents face the hidden data debt of acquisitions",
+      "link": "https://thenewstack.io/acquisition-data-debt-ai/",
+      "description": "The New Stack argues that acquiring a company means acquiring all of its data — customers served, prospects never contacted — and that this hidden data debt is something AI agents do not know about.",
+      "pubDate": "Tue, 22 Dec 2026 14:30:00 GMT",
+      "categories": [
         "Data foundations",
         "Context & retrieval",
-        "Agent Evaluation",
-        "Calibration Dataset",
-        "LLM As A Judge",
-        "Human Expert Ratings",
-        "NEW_LEARNING"
+        "AI Agents",
+        "Data Integration",
+        "Data Debt",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Google DeepMind describes real-time security oversight for AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "description": "Google DeepMind's blog post presents an early assessment of its built-in security oversight agent, which provides real-time security oversight of AI agents.",
+      "pubDate": "Tue, 22 Dec 2026 14:02:46 GMT",
+      "categories": [
+        "Models & agents",
+        "Security Oversight",
+        "AI Agents",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Ben Lorica explains why he scrapped his list of AI coding tips",
+      "link": "https://gradientflow.com/i-scrapped-my-list-of-ai-coding-tips/",
+      "description": "Gradient Flow's Ben Lorica writes that after a strong year for frontier models — especially in software development and mathematical research, areas he knows well — he abandoned writing a tips list, reflecting on why some work is easier for AI than expected.",
+      "pubDate": "Tue, 22 Dec 2026 14:00:43 GMT",
+      "categories": [
+        "Models & agents",
+        "Software Development",
+        "Mathematical Research",
+        "Frontier Model",
+        "OPINION_ANALYSIS"
       ]
     }
   ]
