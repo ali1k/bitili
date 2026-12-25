@@ -1,7 +1,69 @@
 {
-  "generatedAt": "2026-12-25T05:53:29Z",
+  "generatedAt": "2026-12-25T13:38:38Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Study links LLM dishonesty to contextual pressure and attention, not uncertainty",
+      "link": "https://arxiv.org/abs/2612.37768",
+      "description": "The abstract describes a framework treating a model's statement as the outcome of internal belief, contextual information and pressure, and their weighting, tested with Llama-3.1-8B-Instruct on the MASK benchmark; findings include that dishonesty is not explained by uncertainty and explicit threats reduce lying.",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Contextual Pressure",
+        "Benchmarks",
+        "Uncertainty",
+        "Model Honesty",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Production Engineering Benchmark grades AI agents on live running systems",
+      "link": "https://arxiv.org/abs/2612.37838",
+      "description": "The abstract introduces the Production Engineering Benchmark (PEB), 41 tasks from data engineering, infrastructure, ML, SRE, and product work, where an agent changes a running system through a release process while it keeps serving users, with key facts omitted from tickets.",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Benchmarks",
+        "AI Agents",
+        "Production Engineering",
+        "Release Process",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Narrative Supply Chain paper scopes behavioral safety evidence across LLM lifecycle handoffs",
+      "link": "https://arxiv.org/abs/2612.37840",
+      "description": "The abstract defines the Narrative Supply Chain, a claim-centered dependency graph over artifacts that specify, exemplify, reward, or contextualize LLM behavior, plus an NSC Assurance Manifest binding behavioral evidence to versioned builds, operating domains, and lineage.",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Knowledge & semantics",
+        "AI Safety",
+        "Dependency Graph",
+        "Model Behavior",
+        "Data Lineage",
+        "Narrative Supply Chain",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Position paper argues AI abstraction needs explicit levels, purpose, ambiguity, and interaction",
+      "link": "https://arxiv.org/abs/2612.37879",
+      "description": "The abstract argues that abstraction remains a key challenge for reliable AI, proposing that levels, purpose, ambiguity, and interaction should become explicit objects of modeling and evaluation, viewing abstraction as representational reorganization in context.",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Knowledge & semantics",
+        "Human-AI interaction",
+        "Evaluation",
+        "Human-AI Interaction",
+        "Reliable AI",
+        "Abstraction",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
     {
       "title": "dbshare.town publishes SQLite databases via the AT Protocol with Datasette integration",
       "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -55,6 +117,49 @@
       ]
     },
     {
+      "title": "RSIBench tests whether AI agents can improve their own harnesses with fixed model weights",
+      "link": "https://arxiv.org/abs/2612.41450",
+      "description": "The preprint introduces RSIBench, a benchmark where agents iteratively revise an open-source Pi harness using task trajectories while model weights stay fixed, and evaluates the final harness on held-out tasks across seven models and 100 tasks.",
+      "pubDate": "Thu, 24 Dec 2026 18:59:37 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Analytics & metrics",
+        "Benchmarks",
+        "Agent Harnesses",
+        "Self-Improvement",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "RUA-R1 trains robot-use agents with online RL across seven simulators and ten embodiments",
+      "link": "https://arxiv.org/abs/2612.41437",
+      "description": "The preprint presents RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B via online reinforcement learning across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments, supported by RUA-Harness, RUA-Infra, and DAGPO.",
+      "pubDate": "Thu, 24 Dec 2026 18:58:11 GMT",
+      "categories": [
+        "Models & agents",
+        "Robot-Use Agent",
+        "Generalization",
+        "Reinforcement Learning",
+        "Simulator",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Ramulus multi-agent system sustains research across sessions using a tree of claims",
+      "link": "https://arxiv.org/abs/2612.41435",
+      "description": "The preprint presents Ramulus, a multi-agent system for sustained research that keeps each line of research in a tree of claims maintained by an ordinary program, allowing work to continue across agents and campaigns; it reports a proof of the worst-case stretch factor of planar Delaunay triangulations.",
+      "pubDate": "Thu, 24 Dec 2026 18:57:07 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Multi-Agent Systems",
+        "Delaunay Triangulation",
+        "Agent Memory",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
       "title": "OpenAI's Sam Altman calls for greater federal AI oversight as development intensifies",
       "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
       "description": "The Guardian reports OpenAI CEO Sam Altman renewed calls for comprehensive federal oversight of the AI industry, writing that the technology can now outperform humans in some key areas and that the US would benefit from clear federal direction.",
@@ -64,6 +169,37 @@
         "AI Development",
         "AI Regulation",
         "POLICY_REGULATION"
+      ]
+    },
+    {
+      "title": "Last-place memory rule bounds net loss when coding agents retrieve past-issue records",
+      "link": "https://arxiv.org/abs/2612.41406",
+      "description": "The preprint develops a memory rule where an LLM first works without memory, and only after all attempts fail is one record placed in a clean context for a last attempt, kept only if it passes; it was evaluated offline on Qwen3.5-4B and Qwen2.5-1.5B outputs on MBPP+ and HumanEvalFix functions.",
+      "pubDate": "Thu, 24 Dec 2026 18:43:14 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Agent Memory",
+        "Evaluation",
+        "Coding Agents",
+        "Retrieval",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Cross-carrier composition attacks combine individually safe agent components into violations",
+      "link": "https://arxiv.org/abs/2612.41397",
+      "description": "The preprint identifies cross-carrier composition attacks in pluggable LLM agent harnesses, where components from different carriers (skills, memory, MCP tools) each pass their own security review yet violate a security boundary when combined; it introduces CrossCraft, an automated red-teaming framework.",
+      "pubDate": "Thu, 24 Dec 2026 18:37:23 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Red Teaming",
+        "Agent Memory",
+        "AI Agent Security",
+        "MCP Tool",
+        "Agent Harnesses",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
@@ -78,123 +214,6 @@
         "AI Agents",
         "Security",
         "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Scott Brinker post frames context graphs as decision records and agent permissions as the next bottleneck.",
-      "link": "https://www.linkedin.com/posts/sjbrinker_cyber-is-the-new-compute-activity-7541923811948965888-eYOV",
-      "description": "A LinkedIn post by Scott Brinker argues that context graphs capture how a company makes decisions and that the next bottleneck is deciding what an agent has permission to act on.",
-      "pubDate": "Thu, 24 Dec 2026 17:52:38 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Knowledge & semantics",
-        "Context Graph",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues enterprises cannot afford unsupervised agent swarms burning compute on goal drift.",
-      "link": "https://www.linkedin.com/posts/michael-b-greenwald-61b53b1_agent-habitat-architecture-activity-7541916948989911040-Ifde",
-      "description": "A LinkedIn post by Michael B. Greenwald on 'Agent Habitat Architecture' claims financial institutions and enterprises across sectors cannot afford unsupervised agent swarms burning compute on goal drift.",
-      "pubDate": "Thu, 24 Dec 2026 17:25:22 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Agent Swarm",
-        "AI Agents",
-        "Goal Drift",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Fast Company lists six AI terms to know in 2027",
-      "link": "https://www.fastcompany.com/91659952/6-ai-terms-to-know-in-2027?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-      "description": "Fast Company's AI Decoded newsletter previews AI buzzwords expected to matter in 2027, including recursive self-improvement (RSI), defined as AI building better versions of itself, with Scale AI's research arm cited on the trend.",
-      "pubDate": "Thu, 24 Dec 2026 17:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Recursive Self-Improvement",
-        "Artificial Intelligence",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "ZephyrA LinkedIn post describes knowledge graphs linking genes, proteins, diseases, pathways, and drugs.",
-      "link": "https://www.linkedin.com/posts/zephyra5_zephyra-knowledgegraphs-bioinformatics-activity-7541805642542661632-Yr5E",
-      "description": "A LinkedIn post tagged ZephyrA describes how knowledge graphs can connect entities such as genes, proteins, diseases, pathways, and drugs through structured relationships in bioinformatics.",
-      "pubDate": "Thu, 24 Dec 2026 10:03:05 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Knowledge Graph",
-        "Bioinformatics",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Building a privacy-preserving email assistant with local LLMs and conventional code",
-      "link": "https://www.infoworld.com/article/4263328/make-your-own-email-assistant-with-local-ai-and-code.html",
-      "description": "InfoWorld describes how local LLMs running on consumer-grade PCs are now robust enough to summarize emails and flag messages needing action, letting users build a summary pipeline that never sends messages to cloud AI, with conventional code handling parts of the process.",
-      "pubDate": "Thu, 24 Dec 2026 09:01:49 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Human-AI interaction",
-        "Local LLM",
-        "Email Summarization",
-        "Summary Pipeline",
-        "Privacy Preservation",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues a step-by-step ontology development process aids both newcomers and training",
-      "link": "https://www.linkedin.com/posts/jmtalisman_have-you-checked-out-joshua-shinaviers-ontology-activity-7541735855833567232-iNGg",
-      "description": "The search snippet shows Jessica Talisman commenting on Joshua Shinavier's ontology material, stating that a step-by-step process for ontology development is useful to humans entering the field and at least equally useful for training.",
-      "pubDate": "Thu, 24 Dec 2026 05:25:46 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Ontology",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Paper announced on large-scale semantic network analysis of SDG 17 partnerships using sentence embeddings",
-      "link": "https://www.linkedin.com/posts/por-lip-yee-4690b611_great-news-just-before-christmas-activity-7541733305000546304-umk-",
-      "description": "The LinkedIn post announces a paper titled 'Large-Scale Semantic Network Analysis of SDG 17 Partnerships Using Sentence Embeddings: Mapping Global, ASEAN, and Malaysian' levels, shared just before Christmas per the excerpt.",
-      "pubDate": "Thu, 24 Dec 2026 05:15:38 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Models & agents",
-        "Semantic Network Analysis",
-        "Sentence Embeddings",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Joshua Shinavier posts on recording ontology episodes with a step-by-step development process",
-      "link": "https://www.linkedin.com/posts/joshuashinavier_still-recording-episodes-for-the-first-season-activity-7541730913618108416-XP6Q",
-      "description": "The search snippet shows Joshua Shinavier noting he is still recording episodes for a first season, with commentary that a step-by-step process for ontology development is useful to humans entering the field and at least equally useful for training.",
-      "pubDate": "Thu, 24 Dec 2026 05:06:08 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Ontology",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Brendan Hopper frames swarm engineering as making multi-provider agents interact efficiently and safely",
-      "link": "https://www.linkedin.com/posts/bhop_what-is-swarm-engineering-brendan-hopper-activity-7541690095368843264-xtjN",
-      "description": "The search snippet shows Brendan Hopper asking what swarm engineering is and describing the challenge of making agents from different providers interact efficiently and safely as a field he has been studying.",
-      "pubDate": "Thu, 24 Dec 2026 02:23:56 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Agents",
-        "Swarm Engineering",
-        "OPINION_ANALYSIS"
       ]
     }
   ]
