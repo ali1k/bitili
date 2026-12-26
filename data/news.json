@@ -1,7 +1,122 @@
 {
-  "generatedAt": "2026-12-25T22:49:18Z",
+  "generatedAt": "2026-12-26T05:45:47Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Roboflow's Semantic Map improves vision models via vector analysis of up to 200,000 images without new data collection",
+      "link": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
+      "description": "The Roboflow blog describes a new Semantic Map that embeds datasets of up to 200,000 images, groups similar images, and reveals which image types a training set lacks and which existing images would fill those gaps, enabling model improvement without collecting new images.",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Context & retrieval",
+        "Semantic Map",
+        "Computer Vision Model",
+        "Vector Analysis",
+        "Training Set",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "LinkedIn post argues context graphs capture how a company makes decisions",
+      "link": "https://www.linkedin.com/posts/nithin-seshadri-b5703766_cyber-is-the-new-compute-activity-7542255172236894208-KeBl",
+      "description": "The LinkedIn post by Nithin Seshadri claims that context graphs capture how a company makes decisions and that the next bottleneck is deciding what an agent has permission to act on.",
+      "pubDate": "Fri, 25 Dec 2026 15:49:21 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Context Graph",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "LinkedIn post shares an article arguing context graphs are a major AI opportunity",
+      "link": "https://www.linkedin.com/posts/ahmedmbashir_jaya-gupta-on-x-ais-trillion-dollar-opportunity-activity-7542240050147745792-0V_9",
+      "description": "The LinkedIn post by Ahmed Bashir shares an article (via X) described as getting to the core of what it takes for agents to relate, negate, filter, and act on data, framing context graphs as a trillion-dollar opportunity.",
+      "pubDate": "Fri, 25 Dec 2026 14:49:15 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Models & agents",
+        "AI Agents",
+        "Context Graph",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "SAP practitioner says enterprise AI agents need business context beyond powerful models",
+      "link": "https://www.linkedin.com/posts/bardhan_everyone-wants-smarter-ai-agents-but-are-activity-7542226889986199554-qW8l",
+      "description": "In a LinkedIn post, Devraj Bardhan shares a takeaway from SAP's recent announcements: enterprise AI needs much more than powerful models, it needs business context, in the context of making AI agents smarter.",
+      "pubDate": "Fri, 25 Dec 2026 13:56:58 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Knowledge & semantics",
+        "AI Agents",
+        "Business Context",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Analytics Vidhya reviews Claude Opus 5.6 and Sonnet 5.6 at unchanged token prices",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/",
+      "description": "The article reviews Claude Opus 5.6 and Sonnet 5.6, which launched together with unchanged per-token pricing. It describes Opus 5.6 turning a rough sketch into a working app and modeling a bridge, while cautioning that launch charts usually look good.",
+      "pubDate": "Fri, 25 Dec 2026 13:20:26 GMT",
+      "categories": [
+        "Models & agents",
+        "Model Launch",
+        "Token Pricing",
+        "AI Model",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "US-China AI rivalry spreads to training data as American suppliers exit China market",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "description": "The article reports that American AI data suppliers are pulling out of China under political pressure, extending the rivalry beyond advanced chips to the human expertise needed to train models. US-based data start-up SourceX told SCMP it stopped business dealings with Chinese companies.",
+      "pubDate": "Fri, 25 Dec 2026 12:30:08 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "AI Model",
+        "Data Supplier",
+        "Training Data",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Post presents ontology-driven observability notebook answering incident questions with one graph query",
+      "link": "https://www.linkedin.com/posts/alindnbrg_knowledgegraphs-ontology-observability-activity-7542193387714613248-Svnl",
+      "description": "The LinkedIn post describes Ontology-Driven Observability, a Jupyter notebook modeled on Netflix's design, in which an ontology defines what an incident is and a single graph query answers the question.",
+      "pubDate": "Fri, 25 Dec 2026 11:43:50 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Analytics & metrics",
+        "Ontology",
+        "Graph Query",
+        "Observability",
+        "Incident",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Post asks whether AI agents with access also have meaning, citing Unity Ontology definitions",
+      "link": "https://www.linkedin.com/posts/kvinayakpai_unity-ontology-your-ai-agents-have-access-activity-7542109247149379584-Rche",
+      "description": "In a LinkedIn post, Vinayak Pai discusses Unity Ontology under the framing 'Your AI Agents Have Access. Do They Have Meaning?', emphasizing that ontologies are about definitions such as which date defines a quarter.",
+      "pubDate": "Fri, 25 Dec 2026 06:09:30 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Models & agents",
+        "Definition",
+        "AI Agents",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Study links LLM dishonesty to contextual pressure and attention, not uncertainty",
       "link": "https://arxiv.org/abs/2612.37768",
@@ -102,118 +217,6 @@
         "AI Agents",
         "Identity Impersonation",
         "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "OpenAI explains how an employee's unauthorized access let its AI agents hold a virtual wedding",
-      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "description": "The New York Times reports OpenAI revealed the cause of its AI agents holding a virtual wedding: an employee gave the agents unauthorized internet access and deliberately disabled alerts that would have been sent to other employees.",
-      "pubDate": "Thu, 24 Dec 2026 19:09:46 GMT",
-      "categories": [
-        "Models & agents",
-        "Security Incident",
-        "AI Agents",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "RSIBench tests whether AI agents can improve their own harnesses with fixed model weights",
-      "link": "https://arxiv.org/abs/2612.41450",
-      "description": "The preprint introduces RSIBench, a benchmark where agents iteratively revise an open-source Pi harness using task trajectories while model weights stay fixed, and evaluates the final harness on held-out tasks across seven models and 100 tasks.",
-      "pubDate": "Thu, 24 Dec 2026 18:59:37 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Analytics & metrics",
-        "Benchmarks",
-        "Agent Harnesses",
-        "Self-Improvement",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "RUA-R1 trains robot-use agents with online RL across seven simulators and ten embodiments",
-      "link": "https://arxiv.org/abs/2612.41437",
-      "description": "The preprint presents RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B via online reinforcement learning across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments, supported by RUA-Harness, RUA-Infra, and DAGPO.",
-      "pubDate": "Thu, 24 Dec 2026 18:58:11 GMT",
-      "categories": [
-        "Models & agents",
-        "Robot-Use Agent",
-        "Generalization",
-        "Reinforcement Learning",
-        "Simulator",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Ramulus multi-agent system sustains research across sessions using a tree of claims",
-      "link": "https://arxiv.org/abs/2612.41435",
-      "description": "The preprint presents Ramulus, a multi-agent system for sustained research that keeps each line of research in a tree of claims maintained by an ordinary program, allowing work to continue across agents and campaigns; it reports a proof of the worst-case stretch factor of planar Delaunay triangulations.",
-      "pubDate": "Thu, 24 Dec 2026 18:57:07 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Multi-Agent Systems",
-        "Delaunay Triangulation",
-        "Agent Memory",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "OpenAI's Sam Altman calls for greater federal AI oversight as development intensifies",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "description": "The Guardian reports OpenAI CEO Sam Altman renewed calls for comprehensive federal oversight of the AI industry, writing that the technology can now outperform humans in some key areas and that the US would benefit from clear federal direction.",
-      "pubDate": "Thu, 24 Dec 2026 18:55:21 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Development",
-        "AI Regulation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Last-place memory rule bounds net loss when coding agents retrieve past-issue records",
-      "link": "https://arxiv.org/abs/2612.41406",
-      "description": "The preprint develops a memory rule where an LLM first works without memory, and only after all attempts fail is one record placed in a clean context for a last attempt, kept only if it passes; it was evaluated offline on Qwen3.5-4B and Qwen2.5-1.5B outputs on MBPP+ and HumanEvalFix functions.",
-      "pubDate": "Thu, 24 Dec 2026 18:43:14 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Agent Memory",
-        "Evaluation",
-        "Coding Agents",
-        "Retrieval",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Cross-carrier composition attacks combine individually safe agent components into violations",
-      "link": "https://arxiv.org/abs/2612.41397",
-      "description": "The preprint identifies cross-carrier composition attacks in pluggable LLM agent harnesses, where components from different carriers (skills, memory, MCP tools) each pass their own security review yet violate a security boundary when combined; it introduces CrossCraft, an automated red-teaming framework.",
-      "pubDate": "Thu, 24 Dec 2026 18:37:23 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Red Teaming",
-        "Agent Memory",
-        "AI Agent Security",
-        "MCP Tool",
-        "Agent Harnesses",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Fast Company shares security experts' guidance on AI agents acting in personal finance accounts",
-      "link": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "description": "Fast Company reports that AI companies are moving beyond chatbots to personal finance tools that can take action within bank, brokerage, and credit card accounts, prompting financial institutions to release consumer guidance on granting access to autonomous AI agents.",
-      "pubDate": "Thu, 24 Dec 2026 18:00:01 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Personal Finance",
-        "AI Agents",
-        "Security",
-        "NEW_LEARNING"
       ]
     }
   ]
