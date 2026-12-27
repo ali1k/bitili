@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-26T21:44:20Z",
+  "generatedAt": "2026-12-27T05:37:35Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Eduardo Porter asks why AI adoption lags despite strong measured productivity gains",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "description": "Porter's Guardian column cites studies finding generative AI boosts legal task completion by 50-130%, professional writing productivity by 40-60%, and consulting performance by 40%, with agentic AI reportedly doubling coding productivity, yet argues lack of trust remains a major barrier for ordinary people.",
+      "pubDate": "Sat, 26 Dec 2026 13:00:23 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "User Trust",
+        "Agentic AI",
+        "Productivity Measurement",
+        "AI Adoption",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Nigeria's data centres face a January 1 data localisation deadline",
       "link": "https://techcabal.com/2026/12/26/inside-nigerias-data-centres/",
@@ -40,6 +55,21 @@
         "Developer Productivity",
         "Large Language Models",
         "AI Guardrails",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Suresh Anand Michael argues ontologies model business concepts so agents can reason",
+      "link": "https://www.linkedin.com/posts/smichael1_enterpriseai-agenticai-ontology-activity-7542456622795730944-cPPc",
+      "description": "The search snippet from Suresh Anand Michael's post states that ontology becomes important because it models business concepts, their relationships, constraints and domain knowledge, enabling agents to reason.",
+      "pubDate": "Sat, 26 Dec 2026 05:09:50 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Models & agents",
+        "Context & retrieval",
+        "Ontology",
+        "AI Agents",
+        "Domain Knowledge",
         "OPINION_ANALYSIS"
       ]
     },
@@ -142,6 +172,20 @@
       ]
     },
     {
+      "title": "Post warns that skipped pipeline discipline lets triple extraction quietly invent relations",
+      "link": "https://www.linkedin.com/posts/nhung-nguyen-99758bb_knowledgegraph-ai-dataarchitecture-activity-7542276304075898880-SBJB",
+      "description": "The LinkedIn post by Nhung Nguyen argues that pipeline discipline is the unglamorous part teams skip, and that ontology review feels slow until triple extraction quietly invents relations.",
+      "pubDate": "Fri, 25 Dec 2026 17:13:19 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Ontology",
+        "Triple Extraction",
+        "Data Pipelines",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "Post previews article matching operational problems to minimum multi-agent architecture and governing Cost-to-Decision.",
       "link": "https://www.linkedin.com/posts/mikhailpershin_viewing-multi-agent-systems-through-operations-activity-7542273151846596608-ynWZ",
       "description": "A LinkedIn post by Mikhail Pershin promotes a new article on viewing multi-agent systems through an operations lens, matching each operational problem to the minimum architecture required and governing Cost-to-Decision. The excerpt is a short teaser.",
@@ -168,45 +212,6 @@
         "Vector Analysis",
         "Training Set",
         "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "LinkedIn post frames ontologies as a shared language for people and AI in Microsoft Fabric",
-      "link": "https://www.linkedin.com/posts/ravichanduedru_microsoftfabric-fabriciq-ontology-activity-7542255761767161857-Qgna",
-      "description": "The post, tagged for Microsoft Fabric and Fabric IQ, argues that an ontology gives people and AI one shared language for the business while source data stays where it is.",
-      "pubDate": "Fri, 25 Dec 2026 15:51:41 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues context graphs capture how a company makes decisions",
-      "link": "https://www.linkedin.com/posts/nithin-seshadri-b5703766_cyber-is-the-new-compute-activity-7542255172236894208-KeBl",
-      "description": "The LinkedIn post by Nithin Seshadri claims that context graphs capture how a company makes decisions and that the next bottleneck is deciding what an agent has permission to act on.",
-      "pubDate": "Fri, 25 Dec 2026 15:49:21 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Context Graph",
-        "AI Agents",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "LinkedIn post shares an article arguing context graphs are a major AI opportunity",
-      "link": "https://www.linkedin.com/posts/ahmedmbashir_jaya-gupta-on-x-ais-trillion-dollar-opportunity-activity-7542240050147745792-0V_9",
-      "description": "The LinkedIn post by Ahmed Bashir shares an article (via X) described as getting to the core of what it takes for agents to relate, negate, filter, and act on data, framing context graphs as a trillion-dollar opportunity.",
-      "pubDate": "Fri, 25 Dec 2026 14:49:15 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Models & agents",
-        "AI Agents",
-        "Context Graph",
-        "HYPE"
       ]
     }
   ]
