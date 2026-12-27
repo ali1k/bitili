@@ -1,7 +1,145 @@
 {
-  "generatedAt": "2026-12-27T05:37:35Z",
+  "generatedAt": "2026-12-27T13:06:19Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Alexey Grigorev advises starting RAG projects with text search rather than vector search by default",
+      "link": "https://www.linkedin.com/posts/agrigorev_vector-databases-embeddings-semantic-search-activity-7542876949329874945-1Fc9",
+      "description": "The LinkedIn post argues that RAG projects should not default to vector search. It recommends starting with plain text search, which is simpler because it requires no embedding model and no vector database.",
+      "pubDate": "Sun, 27 Dec 2026 09:00:04 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Data foundations",
+        "Vector Databases",
+        "Vector Search",
+        "Retrieval-Augmented Generation",
+        "Text Search",
+        "Embedding Model",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Explainer post breaks down semantic layers and ontologies and why they are hard to build",
+      "link": "https://www.linkedin.com/posts/muhammad-waseem-phd-98023a17_aiagents-semanticlayer-agenticai-activity-7542874102357909504-rL_T",
+      "description": "The uploader describes a short explainer on what semantic layers and ontologies are and why they are hard to build, mentioning how NVIDIA's new open-source offering relates. The excerpt is a search snippet of the post.",
+      "pubDate": "Sun, 27 Dec 2026 08:48:45 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Analytics & metrics",
+        "Semantic Layer",
+        "Ontology",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Post describes running a swarm of AI agents over decades of satellite archive data",
+      "link": "https://www.linkedin.com/posts/guillermoflor_breaking-deedy-ran-a-swarm-of-ai-agents-activity-7542868540886847488-QTWy",
+      "description": "The LinkedIn post describes Deedy running a swarm of AI agents on decades' worth of satellite data, noting that public satellite archives hold decades of planetary change that is mostly never closely reviewed. The excerpt is a search snippet.",
+      "pubDate": "Sun, 27 Dec 2026 08:26:39 GMT",
+      "categories": [
+        "Models & agents",
+        "Data foundations",
+        "Satellite Data",
+        "Agent Swarm",
+        "AI Agents",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Post outlines fundamentals of AI agents including role assignment and multi-agent patterns",
+      "link": "https://www.linkedin.com/posts/thescholarbaniya_fundamentals-of-all-ai-agents-must-know-activity-7542809028968529920-nJwS",
+      "description": "The LinkedIn post lists fundamentals of AI agents, describing a flow of assigning roles, distributing tasks, communicating between agents, aggregating outputs, and producing a final result, with examples such as role-based, supervisor-worker, and swarm patterns. The excerpt is a search snippet.",
+      "pubDate": "Sun, 27 Dec 2026 04:30:11 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Multi-Agent Systems",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Text-to-SQL notes emphasize the semantic layer as key because revenue can mean different things",
+      "link": "https://www.linkedin.com/posts/rganesh0203_texttosqlnotes-activity-7542784145945522176-mvDi",
+      "description": "The LinkedIn post on text-to-SQL notes argues the semantic layer point is key because revenue can mean three different things in one company, referencing an Age UK audit of 16,700 sessions. The excerpt is a search snippet.",
+      "pubDate": "Sun, 27 Dec 2026 02:51:18 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Text-to-SQL",
+        "Semantic Layer",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post traces information retrieval from word-embedding query expansion to semantic and hybrid search",
+      "link": "https://www.linkedin.com/posts/zelal-gungordu-87b96b1_informationretrieval-search-ai-activity-7542705637055545344-OHN2",
+      "description": "The LinkedIn post describes the evolution of information retrieval from using word embeddings for query expansion to address vocabulary mismatch, to embedding-based semantic and hybrid search. The excerpt is a search snippet.",
+      "pubDate": "Sat, 26 Dec 2026 21:39:20 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Word Embedding",
+        "Query Expansion",
+        "Information Retrieval",
+        "Hybrid Search",
+        "Semantic Search",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Neo4j post promotes building a Dune ontology to make sense of the movies and books",
+      "link": "https://www.linkedin.com/posts/neo4j_dune-ontology-family-tree-activity-7542681216685318144-w1Ac",
+      "description": "The LinkedIn post from Neo4j promotes a guided exercise in which readers build an ontology in Neo4j to organize the relationships in the Dune movies and books.",
+      "pubDate": "Sat, 26 Dec 2026 20:02:18 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Ontology",
+        "Knowledge Graph",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Chris Clark argues ontology design is front-loaded while serving it is a recurring job",
+      "link": "https://www.linkedin.com/posts/chrisclark_designing-an-ontology-is-the-front-loaded-activity-7542658244360544256-XrCG",
+      "description": "In a LinkedIn post, Chris Clark characterizes ontology design as the front-loaded part of the work, with serving the ontology as the recurring job involving incremental sync and monitored freshness.",
+      "pubDate": "Sat, 26 Dec 2026 18:31:01 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Data Freshness",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Practitioner describes building a semantic layer with Snowflake Semantic Views for conversational agents",
+      "link": "https://www.linkedin.com/posts/harshapu_snowflake-semanticlayer-semanticviews-activity-7542644420257497088-asyP",
+      "description": "In a LinkedIn post, Harshavardhan P. describes building a semantic layer with Snowflake Semantic Views and connecting it to conversational agents including Claude and Slackbot.",
+      "pubDate": "Sat, 26 Dec 2026 17:36:05 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Conversational Agent",
+        "Semantic Layer",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "LinkedIn post announces MOBIUS-1 decision model for the vLLM Semantic Router ecosystem",
+      "link": "https://www.linkedin.com/posts/xinkuan_xunzhuo-liu-semantic-router-labs-11-likes-activity-7542587426527989760-iWwS",
+      "description": "In a LinkedIn post, Xin-Kuan Yeh credits Xunzhuo Liu and Semantic Router Labs for MOBIUS-1, described as bringing an extensible decision model to the vLLM Semantic Router ecosystem.",
+      "pubDate": "Sat, 26 Dec 2026 13:49:36 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Decision Model",
+        "Model Routing",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "Eduardo Porter asks why AI adoption lags despite strong measured productivity gains",
       "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
@@ -15,6 +153,19 @@
         "Productivity Measurement",
         "AI Adoption",
         "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post promotes Semantic Croissant AI Studio for discovering candidate datasets across repositories.",
+      "link": "https://www.linkedin.com/posts/vyacheslavtikhonov_cdif-variables-registry-semantic-croissant-activity-7542568093466791936-gHEM",
+      "description": "The post describes Semantic Croissant AI Studio, which the author says can discover thousands of candidate datasets across repositories relevant for each domain, alongside a Semantic Croissant index.",
+      "pubDate": "Sat, 26 Dec 2026 12:32:47 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Dataset Discovery",
+        "Semantic Index",
+        "HYPE"
       ]
     },
     {
@@ -56,162 +207,6 @@
         "Large Language Models",
         "AI Guardrails",
         "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Suresh Anand Michael argues ontologies model business concepts so agents can reason",
-      "link": "https://www.linkedin.com/posts/smichael1_enterpriseai-agenticai-ontology-activity-7542456622795730944-cPPc",
-      "description": "The search snippet from Suresh Anand Michael's post states that ontology becomes important because it models business concepts, their relationships, constraints and domain knowledge, enabling agents to reason.",
-      "pubDate": "Sat, 26 Dec 2026 05:09:50 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
-        "Context & retrieval",
-        "Ontology",
-        "AI Agents",
-        "Domain Knowledge",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Study tests what LLM agents can infer about biological sequence models from their weights alone",
-      "link": "https://arxiv.org/abs/2612.39780",
-      "description": "The authors tested five LLMs in a sandboxed environment without forward passes or Internet access, asking agents to infer properties of DNA and protein models from their weights. Reported results include Opus 5.5 ordering checkpoints correctly in all 54 attempts and identifying edit types in 69 of 72.",
-      "pubDate": "Sat, 26 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Biological Sequence Model",
-        "Model Weights",
-        "LLM Agents",
-        "Sandboxed Evaluation",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "arXiv preprint proposes reproducible workflow for small medical question-answering language models",
-      "link": "https://arxiv.org/abs/2612.39824",
-      "description": "The preprint proposes a workflow for designing sub-100-million-parameter decoder-only language models for medical QA, integrating synthetic data generation with Qwen3-14B as teacher, hyperparameter tuning, and a three-level evaluation of memorization, paraphrase generalization and knowledge-based generalization. Its 51.5-million-parameter model answered 38% of gold-standard questions versus 13% for BioGPT, per the abstract.",
-      "pubDate": "Sat, 26 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Synthetic Data Generation",
-        "Question Answering",
-        "Hyperparameter Tuning",
-        "Language Models",
-        "Model Evaluation",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "arXiv thesis reframes superalignment as building trustworthy automated alignment research assistants",
-      "link": "https://arxiv.org/abs/2612.39815",
-      "description": "The thesis reframes superalignment from controlling superintelligence to creating trustworthy automated research assistants that can work thousands of hours on alignment problems, multiplying research capacity. It develops multi-agent frameworks including Shaper, where less capable systems influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards, per the abstract.",
-      "pubDate": "Sat, 26 Dec 2026 05:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Superalignment",
-        "AI Alignment",
-        "Automated Research Assistant",
-        "Multi-Agent Framework",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues agent memory should live outside the agent",
-      "link": "https://www.linkedin.com/posts/buildwith-rishi_day-25-of-building-ai-agents-before-2026-activity-7542439049085677568-l0x_",
-      "description": "The LinkedIn post author describes an incident that led them to move every agent's memory out of the agent, as part of a series on building AI agents.",
-      "pubDate": "Sat, 26 Dec 2026 04:00:01 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Data foundations",
-        "Agent Memory",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post explains semantic caching of answers by embedding similarity",
-      "link": "https://www.linkedin.com/posts/nupur-munda_2-users-the-same-question-in-different-words-activity-7542431651876900864-_dhD",
-      "description": "The LinkedIn post author explains that a semantic cache stores past answers with their embeddings and returns an old answer when a new question is close enough to a previous one.",
-      "pubDate": "Sat, 26 Dec 2026 03:30:37 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Semantic Cache",
-        "Embedding",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Post highlights one semantic model defining 46 measures once across a Fabric app and report.",
-      "link": "https://www.linkedin.com/posts/eigencharlie_microsoftfabric-fabricapps-powerbi-activity-7542306128244690944-sRgI",
-      "description": "A LinkedIn post citing Injae Park's content describes how far Microsoft Fabric Apps can go, with one semantic model defining 46 measures once for the app and the report. The excerpt is a brief promotional observation.",
-      "pubDate": "Fri, 25 Dec 2026 19:11:50 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Business Intelligence",
-        "Semantic Models",
-        "Measure",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Post explains persistent always-on agents with a lead agent delegating to async subagents.",
-      "link": "https://www.linkedin.com/posts/akshay-pachaar_persistent-always-on-agents-clearly-explained-activity-7542278132255457280-ov9A",
-      "description": "A LinkedIn post by Akshay Pachaar explains persistent always-on agent swarms, describing a lead agent that hands independent parts of a job to async subagents while continuing to work, with a reviewer checking the merged result. The excerpt is a brief architectural sketch.",
-      "pubDate": "Fri, 25 Dec 2026 17:20:35 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Multi-Agent Systems",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Post warns that skipped pipeline discipline lets triple extraction quietly invent relations",
-      "link": "https://www.linkedin.com/posts/nhung-nguyen-99758bb_knowledgegraph-ai-dataarchitecture-activity-7542276304075898880-SBJB",
-      "description": "The LinkedIn post by Nhung Nguyen argues that pipeline discipline is the unglamorous part teams skip, and that ontology review feels slow until triple extraction quietly invents relations.",
-      "pubDate": "Fri, 25 Dec 2026 17:13:19 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Ontology",
-        "Triple Extraction",
-        "Data Pipelines",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post previews article matching operational problems to minimum multi-agent architecture and governing Cost-to-Decision.",
-      "link": "https://www.linkedin.com/posts/mikhailpershin_viewing-multi-agent-systems-through-operations-activity-7542273151846596608-ynWZ",
-      "description": "A LinkedIn post by Mikhail Pershin promotes a new article on viewing multi-agent systems through an operations lens, matching each operational problem to the minimum architecture required and governing Cost-to-Decision. The excerpt is a short teaser.",
-      "pubDate": "Fri, 25 Dec 2026 17:00:48 GMT",
-      "categories": [
-        "Models & agents",
-        "Agent Governance",
-        "Multi-Agent Systems",
-        "Operations",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Roboflow's Semantic Map improves vision models via vector analysis of up to 200,000 images without new data collection",
-      "link": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
-      "description": "The Roboflow blog describes a new Semantic Map that embeds datasets of up to 200,000 images, groups similar images, and reveals which image types a training set lacks and which existing images would fill those gaps, enabling model improvement without collecting new images.",
-      "pubDate": "Fri, 25 Dec 2026 16:00:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "Context & retrieval",
-        "Semantic Map",
-        "Computer Vision Model",
-        "Vector Analysis",
-        "Training Set",
-        "NEW_TOOL"
       ]
     }
   ]
