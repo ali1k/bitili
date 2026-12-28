@@ -1,211 +1,217 @@
 {
-  "generatedAt": "2026-12-28T06:14:58Z",
+  "generatedAt": "2026-12-28T16:39:33Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "LinkedIn post asks data practitioners how they manage semantic layers amid organizational change",
-      "link": "https://www.linkedin.com/posts/arthurnw_data-folks-how-are-you-enabling-and-managing-activity-7542989679361540096-jQlK",
-      "description": "The LinkedIn post poses a discussion question to data practitioners about enabling and managing semantic layers, asking how they keep up with the pace of organizational and semantic change and how they maintain and verify them.",
-      "pubDate": "Sun, 27 Dec 2026 16:28:01 GMT",
+      "title": "FineBI tutorial builds a semantic layer for AI agents from a real margin problem",
+      "link": "https://www.youtube.com/watch?v=FkL0oTnbvvM",
+      "description": "The video description presents a step-by-step FineBI walkthrough that models retail data, defines governed metrics, connects FineBI's AI assistant Dora to those definitions, and verifies the agent's answer against underlying detail rows. It is part 4 of a semantic layer series from the vendor.",
+      "pubDate": "Mon, 28 Dec 2026 12:00:26 GMT",
       "categories": [
         "Analytics & metrics",
+        "Context & retrieval",
         "Knowledge & semantics",
+        "Data Modeling",
+        "Governed Metrics",
         "Semantic Layer",
-        "OPINION_ANALYSIS"
+        "AI Agents",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Post argues AI agents may need an ontology and semantic layer to find applicable rules",
-      "link": "https://www.linkedin.com/posts/garystafford_when-ai-agents-need-an-ontology-and-a-semantic-activity-7542981769621307392-1ZS4",
-      "description": "The LinkedIn post by Gary Stafford, per the search snippet, argues that SQL, an ontology and a semantic layer can all help an agent find the rule, with the case deciding which version applies.",
-      "pubDate": "Sun, 27 Dec 2026 15:56:35 GMT",
+      "title": "Short video claims AI automates knowledge graph construction via NLP and retrieval",
+      "link": "https://www.youtube.com/watch?v=9uGs_1uxVmI",
+      "description": "The uploader describes a short video explaining how AI automates knowledge graph creation by integrating natural language processing and dense retrieval into a unified pipeline, transforming raw data into structured insights while addressing scalability and efficiency challenges.",
+      "pubDate": "Mon, 28 Dec 2026 12:00:11 GMT",
       "categories": [
         "Knowledge & semantics",
         "Context & retrieval",
-        "Analytics & metrics",
-        "Ontology",
-        "Semantic Layer",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post promotes a practical guide to ontology-driven agentic AI",
-      "link": "https://www.linkedin.com/posts/junior-booto-1a9b3a161_ontology-driven-agnetic-ai-activity-7542973573678698497-JLC8",
-      "description": "The LinkedIn post by Junior BOOTO, per the search snippet, promotes a practical guide to combining ontologies, knowledge graphs and AI agents, claiming it includes evidence for what works and what does not.",
-      "pubDate": "Sun, 27 Dec 2026 15:24:01 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
-        "AI Agents",
+        "Natural Language Processing",
         "Knowledge Graph",
-        "Ontology-Driven Agentic AI",
-        "Ontology",
+        "Data Pipelines",
+        "Retrieval",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "LinkedIn post highlights a semantic layer as the single source every agent must use",
-      "link": "https://www.linkedin.com/posts/rodrigonascimentoandrade_ibmtechvoice-data-streamhouse-activity-7542963910317072384-_Y_s",
-      "description": "The LinkedIn post by Rodrigo Andrade, per the search snippet and tagged #ibmTechVoice, describes a semantic layer that every agent has to use and asks how many definitions of 'revenue' a company has.",
-      "pubDate": "Sun, 27 Dec 2026 14:45:37 GMT",
+      "title": "AI forensics traces the inner workings of LLMs, says The Register",
+      "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "description": "The Register reports that researchers are learning to trace the inner workings of LLMs, while questioning whether the field should keep the name mechanistic interpretability.",
+      "pubDate": "Mon, 28 Dec 2026 08:24:00 GMT",
       "categories": [
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "AI Agents",
-        "Semantic Layer",
+        "Models & agents",
+        "Large Language Models",
+        "Mechanistic Interpretability",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "LinkedIn post announces a local-first project offering one shared memory across AI assistants",
-      "link": "https://www.linkedin.com/posts/frederikkrass_i-just-published-my-first-ever-public-project-activity-7542932357465694208-6tiR",
-      "description": "The post describes a first public project with one shared memory across any AI assistant, running entirely locally, including semantic search powered by Google's EmbeddingGemma 2. The excerpt is a search snippet, so details are limited.",
-      "pubDate": "Sun, 27 Dec 2026 12:40:14 GMT",
+      "title": "LinkedIn post describes a lightbulb moment reframing ontology as more than a layer on top of data.",
+      "link": "https://www.linkedin.com/posts/michael-greenshtein_companybrain-companybrain-ontology-activity-7543194148187852800-nv2C",
+      "description": "The LinkedIn post by Michael Greenshtein describes a recent realization about ontology, saying he had assumed it was mostly another layer on top of his gold data, in a post tagged with CompanyBrain and ontology topics.",
+      "pubDate": "Mon, 28 Dec 2026 06:00:30 GMT",
       "categories": [
-        "Context & retrieval",
-        "Models & agents",
         "Knowledge & semantics",
-        "Semantic Search",
+        "Data foundations",
+        "Data Layer",
+        "Ontology",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Atlas tool turns a Substack export into a knowledge graph",
+      "link": "https://www.linkedin.com/posts/jmtalisman_ive-built-atlas-your-substack-as-a-knowledge-activity-7543186348204290048-xCEO",
+      "description": "The LinkedIn post by Jessica Talisman announces Atlas, a tool that converts a Substack publication into a knowledge graph: users export their Substack zip file from account settings and upload it to Atlas.",
+      "pubDate": "Mon, 28 Dec 2026 05:29:31 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data Export",
+        "Knowledge Graph",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Amazon AI health assistant manipulated into listing its own bugs and errors",
+      "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+      "description": "The FT reports that researchers manipulated Amazon's AI health assistant to identify vulnerabilities in its own code that could be tapped by hackers.",
+      "pubDate": "Mon, 28 Dec 2026 05:00:12 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Prompt Injection",
+        "Security Vulnerability",
+        "AI Agents",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Post outlines agent architecture with task graph, skills and memory",
+      "link": "https://www.linkedin.com/posts/sivasankar-natarajan_aiagents-claudecode-aiengineering-activity-7543171427756339200-E-Ag",
+      "description": "The LinkedIn post by Sivasankar Natarajan, tagged around AI agents and Claude Code, describes an agent architecture including context and memory, a task graph for dependencies, a skill registry injected on demand, and cross-session memory.",
+      "pubDate": "Mon, 28 Dec 2026 04:30:13 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Task Graph",
+        "AI Agents",
+        "Skill Registry",
         "Agent Memory",
-        "AI Assistant",
-        "NEW_TOOL"
+        "Context",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Futurum says Ant Group's Ling-3.3-flash narrows the open-source agentic AI gap",
-      "link": "https://futurumgroup.com/insights/ant-groups-ling-33-flash-open-source-agentic-ai-closes-the-gap/",
-      "description": "Futurum reports that Ant Group's Ling-3.3-flash model delivers performance gains for agentic AI, scoring 41 on the Artificial Analysis Intelligence Index and reducing latency by 50.9%, which Futurum positions as making open-source competitive with proprietary models.",
-      "pubDate": "Sun, 27 Dec 2026 12:09:43 GMT",
+      "title": "Post describes multi-agent setup with analysts decomposing ideas",
+      "link": "https://www.linkedin.com/posts/mohammad-hossein-rohban-75567677_rl-post-training-of-llms-in-open-ended-domains-activity-7543151040901177344-x6V2",
+      "description": "The LinkedIn post by Mohammad Hossein Rohban, referencing RL post-training of LLMs in open-ended domains, describes a multi-agent setup with two analysts who decompose a generated idea into technical elements and compare them.",
+      "pubDate": "Mon, 28 Dec 2026 03:09:13 GMT",
       "categories": [
         "Models & agents",
-        "Agentic AI",
-        "Latency",
-        "Open-Source Models",
-        "Benchmarks",
-        "NEW_TOOL"
+        "Reinforcement Learning",
+        "Multi-Agent Systems",
+        "Large Language Models",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "Futurum reports Fireworks AI's Flex and Spot modes reach general availability",
-      "link": "https://futurumgroup.com/insights/fireworks-ai-cuts-agent-inference-costs-75-with-flex-and-spot-ga/",
-      "description": "Futurum reports that Fireworks AI's general availability of Flex and Spot inference modes offers up to 75% cost savings for background agent workloads, which Futurum says addresses economic constraints limiting enterprise AI deployment at scale.",
-      "pubDate": "Sun, 27 Dec 2026 12:09:36 GMT",
+      "title": "Microsoft DP-600 episode covers preparing the Fabric semantic layer for AI",
+      "link": "https://www.youtube.com/watch?v=tV5RJfpiPbM",
+      "description": "The video description presents episode 17 of Microsoft's DP-600 series, in which Kristin explains what AI experiences need from a trusted analytics foundation in Microsoft Fabric: designing an AI-ready gold layer, preparing and enriching a semantic model for AI consumption, and validating business meaning and data quality for AI agents.",
+      "pubDate": "Mon, 28 Dec 2026 03:00:55 GMT",
       "categories": [
-        "Models & agents",
-        "Cost Efficiency",
+        "Analytics & metrics",
+        "Context & retrieval",
+        "Data foundations",
+        "Semantic Models",
         "AI Agents",
-        "AI Inference",
-        "EVENT"
+        "Semantic Layer",
+        "Data Quality",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "Futurum covers Surge AI's benchmark of frontier models on workday tasks",
-      "link": "https://futurumgroup.com/insights/can-ai-survive-a-tuesday-surge-ais-new-index-says-maybe/",
-      "description": "Futurum reports on Surge AI's Tuesday@Work Index, which benchmarks over 50 frontier AI models on workday tasks and, per Futurum, reveals performance gaps relevant to enterprise concerns about AI reliability and hallucination management.",
-      "pubDate": "Sun, 27 Dec 2026 12:09:05 GMT",
+      "title": "BBC asks whether AI tools like Adalat AI and Nyaay AI can help clear India's 50 million pending court cases.",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC reports that Indian courts face more than 50 million pending cases and examines whether AI systems such as Adalat AI and Nyaay AI can help unclog the courts and deliver quicker justice.",
+      "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
       "categories": [
         "Models & agents",
-        "Benchmarks",
-        "AI Hallucinations",
-        "AI Reliability",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Willison points to Ronacher's year-end review of agentic engineering",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "description": "Simon Willison links to Armin Ronacher's end-of-year review of the state of agentic engineering, highlighting Ronacher's concern that experienced practitioners who opted out of the agentic-AI world are the voices most needed to guide its direction.",
-      "pubDate": "Sun, 27 Dec 2026 11:54:04 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Agents",
-        "Agentic Engineering",
+        "Artificial Intelligence",
+        "Court Case Backlog",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "OntoSmith post describes ontology-first workflow where models propose ontology-gated triples",
-      "link": "https://www.linkedin.com/posts/alexrashkov_ontosmith-an-ontology-first-knowledge-activity-7542877282613374976-zGag",
-      "description": "The post describes OntoSmith, an ontology-first knowledge approach in which a human approves an ontology first, then a model proposes triples from documents against it, with every write gated by that ontology. The excerpt is a search snippet.",
-      "pubDate": "Sun, 27 Dec 2026 09:01:24 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
-        "Human Oversight Of AI Agents",
-        "RDF Triple",
-        "Ontology",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Alexey Grigorev advises starting RAG projects with text search rather than vector search by default",
-      "link": "https://www.linkedin.com/posts/agrigorev_vector-databases-embeddings-semantic-search-activity-7542876949329874945-1Fc9",
-      "description": "The LinkedIn post argues that RAG projects should not default to vector search. It recommends starting with plain text search, which is simpler because it requires no embedding model and no vector database.",
-      "pubDate": "Sun, 27 Dec 2026 09:00:04 GMT",
+      "title": "Kin Lane argues semantic caching trades cost against correctness, but is marketed as only a cost win",
+      "link": "https://www.linkedin.com/posts/kinlane_the-wrong-answer-served-fast-activity-7543088824382373888-3y7X",
+      "description": "In a LinkedIn post, Kin Lane characterizes semantic caching as a trade between cost and correctness that is mostly marketed as only one of those two, and urges readers to know who is paying the other half.",
+      "pubDate": "Sun, 27 Dec 2026 23:01:59 GMT",
       "categories": [
         "Context & retrieval",
-        "Data foundations",
-        "Vector Databases",
-        "Vector Search",
-        "Retrieval-Augmented Generation",
-        "Text Search",
-        "Embedding Model",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Explainer post breaks down semantic layers and ontologies and why they are hard to build",
-      "link": "https://www.linkedin.com/posts/muhammad-waseem-phd-98023a17_aiagents-semanticlayer-agenticai-activity-7542874102357909504-rL_T",
-      "description": "The uploader describes a short explainer on what semantic layers and ontologies are and why they are hard to build, mentioning how NVIDIA's new open-source offering relates. The excerpt is a search snippet of the post.",
-      "pubDate": "Sun, 27 Dec 2026 08:48:45 GMT",
-      "categories": [
         "Knowledge & semantics",
-        "Analytics & metrics",
-        "Semantic Layer",
-        "Ontology",
-        "NEW_LEARNING"
+        "Models & agents",
+        "Correctness",
+        "Cost Efficiency",
+        "Semantic Caching",
+        "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Post describes running a swarm of AI agents over decades of satellite archive data",
-      "link": "https://www.linkedin.com/posts/guillermoflor_breaking-deedy-ran-a-swarm-of-ai-agents-activity-7542868540886847488-QTWy",
-      "description": "The LinkedIn post describes Deedy running a swarm of AI agents on decades' worth of satellite data, noting that public satellite archives hold decades of planetary change that is mostly never closely reviewed. The excerpt is a search snippet.",
-      "pubDate": "Sun, 27 Dec 2026 08:26:39 GMT",
+      "title": "Rami Abi Habib calls semantic layer marketing snake oil and predicts open formats will prevail",
+      "link": "https://www.linkedin.com/posts/datarami_the-mission-of-querio-has-always-been-to-activity-7543083016366071808-XC0M",
+      "description": "In a LinkedIn post, Rami Abi Habib dismisses claims around a layer and the semantic layer as snake oil, arguing that open formats like YAML, SQL, Python and markdown will reign supreme and live in a neutral place like GitHub.",
+      "pubDate": "Sun, 27 Dec 2026 22:38:54 GMT",
       "categories": [
-        "Models & agents",
+        "Analytics & metrics",
+        "Knowledge & semantics",
         "Data foundations",
-        "Satellite Data",
-        "Agent Swarm",
-        "AI Agents",
+        "Open Format",
+        "Semantic Layer",
         "HYPE"
       ]
     },
     {
-      "title": "Post outlines fundamentals of AI agents including role assignment and multi-agent patterns",
-      "link": "https://www.linkedin.com/posts/thescholarbaniya_fundamentals-of-all-ai-agents-must-know-activity-7542809028968529920-nJwS",
-      "description": "The LinkedIn post lists fundamentals of AI agents, describing a flow of assigning roles, distributing tasks, communicating between agents, aggregating outputs, and producing a final result, with examples such as role-based, supervisor-worker, and swarm patterns. The excerpt is a search snippet.",
-      "pubDate": "Sun, 27 Dec 2026 04:30:11 GMT",
+      "title": "John Cutler says context on how each organization uses a term is ontology's biggest challenge",
+      "link": "https://www.linkedin.com/posts/johnpcutler_a-lot-of-wow-look-i-can-extract-an-ontology-activity-7543066287640543232-WScN",
+      "description": "In a LinkedIn post reacting to automated ontology extraction, John Cutler argues the biggest challenge in ontology is capturing context on how every organization uses a word or term, referencing a Princess Bride line.",
+      "pubDate": "Sun, 27 Dec 2026 21:32:26 GMT",
       "categories": [
-        "Models & agents",
-        "AI Agents",
-        "Multi-Agent Systems",
-        "NEW_LEARNING"
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Context",
+        "Ontology",
+        "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Text-to-SQL notes emphasize the semantic layer as key because revenue can mean different things",
-      "link": "https://www.linkedin.com/posts/rganesh0203_texttosqlnotes-activity-7542784145945522176-mvDi",
-      "description": "The LinkedIn post on text-to-SQL notes argues the semantic layer point is key because revenue can mean three different things in one company, referencing an Age UK audit of 16,700 sessions. The excerpt is a search snippet.",
-      "pubDate": "Sun, 27 Dec 2026 02:51:18 GMT",
+      "title": "Tatyana Mamut highlights context graphs using company norms as critical context for AI agents",
+      "link": "https://www.linkedin.com/posts/tmamut_so-many-people-posting-about-ai-and-stock-activity-7543057866862231552-pZC-",
+      "description": "A LinkedIn post by Tatyana Mamut references her earlier piece 'Context Graphs in the Real World: Company Norms as Critical Context for AI Agents', appearing alongside unrelated commentary on AI and stock postings.",
+      "pubDate": "Sun, 27 Dec 2026 20:58:58 GMT",
       "categories": [
-        "Analytics & metrics",
+        "Context & retrieval",
+        "Models & agents",
+        "Knowledge & semantics",
+        "Context Graph",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Session turns agent markdown notes into a queryable knowledge graph with Relate",
+      "link": "https://www.youtube.com/watch?v=D3QUf0qBW_k",
+      "description": "The video description presents Adam Cowley's session on converting personal agents' markdown notes into a queryable knowledge graph using Relate, Neo4j's new embedded database for AI agents, editing the same memory from markdown and Cypher, and covering lifecycle questions of what gets written, trusted, merged, and forgotten.",
+      "pubDate": "Sun, 27 Dec 2026 18:00:08 GMT",
+      "categories": [
         "Knowledge & semantics",
         "Context & retrieval",
-        "Text-to-SQL",
-        "Semantic Layer",
-        "OPINION_ANALYSIS"
+        "Data foundations",
+        "Embedded Database",
+        "AI Agents",
+        "Knowledge Graph",
+        "Agent Memory",
+        "NEW_LEARNING"
       ]
     }
   ]
