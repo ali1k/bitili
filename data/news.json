@@ -1,7 +1,144 @@
 {
-  "generatedAt": "2026-12-27T22:11:16Z",
+  "generatedAt": "2026-12-28T06:14:58Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "LinkedIn post asks data practitioners how they manage semantic layers amid organizational change",
+      "link": "https://www.linkedin.com/posts/arthurnw_data-folks-how-are-you-enabling-and-managing-activity-7542989679361540096-jQlK",
+      "description": "The LinkedIn post poses a discussion question to data practitioners about enabling and managing semantic layers, asking how they keep up with the pace of organizational and semantic change and how they maintain and verify them.",
+      "pubDate": "Sun, 27 Dec 2026 16:28:01 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Knowledge & semantics",
+        "Semantic Layer",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post argues AI agents may need an ontology and semantic layer to find applicable rules",
+      "link": "https://www.linkedin.com/posts/garystafford_when-ai-agents-need-an-ontology-and-a-semantic-activity-7542981769621307392-1ZS4",
+      "description": "The LinkedIn post by Gary Stafford, per the search snippet, argues that SQL, an ontology and a semantic layer can all help an agent find the rule, with the case deciding which version applies.",
+      "pubDate": "Sun, 27 Dec 2026 15:56:35 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Analytics & metrics",
+        "Ontology",
+        "Semantic Layer",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post promotes a practical guide to ontology-driven agentic AI",
+      "link": "https://www.linkedin.com/posts/junior-booto-1a9b3a161_ontology-driven-agnetic-ai-activity-7542973573678698497-JLC8",
+      "description": "The LinkedIn post by Junior BOOTO, per the search snippet, promotes a practical guide to combining ontologies, knowledge graphs and AI agents, claiming it includes evidence for what works and what does not.",
+      "pubDate": "Sun, 27 Dec 2026 15:24:01 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Models & agents",
+        "AI Agents",
+        "Knowledge Graph",
+        "Ontology-Driven Agentic AI",
+        "Ontology",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "LinkedIn post highlights a semantic layer as the single source every agent must use",
+      "link": "https://www.linkedin.com/posts/rodrigonascimentoandrade_ibmtechvoice-data-streamhouse-activity-7542963910317072384-_Y_s",
+      "description": "The LinkedIn post by Rodrigo Andrade, per the search snippet and tagged #ibmTechVoice, describes a semantic layer that every agent has to use and asks how many definitions of 'revenue' a company has.",
+      "pubDate": "Sun, 27 Dec 2026 14:45:37 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "AI Agents",
+        "Semantic Layer",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post announces a local-first project offering one shared memory across AI assistants",
+      "link": "https://www.linkedin.com/posts/frederikkrass_i-just-published-my-first-ever-public-project-activity-7542932357465694208-6tiR",
+      "description": "The post describes a first public project with one shared memory across any AI assistant, running entirely locally, including semantic search powered by Google's EmbeddingGemma 2. The excerpt is a search snippet, so details are limited.",
+      "pubDate": "Sun, 27 Dec 2026 12:40:14 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Knowledge & semantics",
+        "Semantic Search",
+        "Agent Memory",
+        "AI Assistant",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Futurum says Ant Group's Ling-3.3-flash narrows the open-source agentic AI gap",
+      "link": "https://futurumgroup.com/insights/ant-groups-ling-33-flash-open-source-agentic-ai-closes-the-gap/",
+      "description": "Futurum reports that Ant Group's Ling-3.3-flash model delivers performance gains for agentic AI, scoring 41 on the Artificial Analysis Intelligence Index and reducing latency by 50.9%, which Futurum positions as making open-source competitive with proprietary models.",
+      "pubDate": "Sun, 27 Dec 2026 12:09:43 GMT",
+      "categories": [
+        "Models & agents",
+        "Agentic AI",
+        "Latency",
+        "Open-Source Models",
+        "Benchmarks",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Futurum reports Fireworks AI's Flex and Spot modes reach general availability",
+      "link": "https://futurumgroup.com/insights/fireworks-ai-cuts-agent-inference-costs-75-with-flex-and-spot-ga/",
+      "description": "Futurum reports that Fireworks AI's general availability of Flex and Spot inference modes offers up to 75% cost savings for background agent workloads, which Futurum says addresses economic constraints limiting enterprise AI deployment at scale.",
+      "pubDate": "Sun, 27 Dec 2026 12:09:36 GMT",
+      "categories": [
+        "Models & agents",
+        "Cost Efficiency",
+        "AI Agents",
+        "AI Inference",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "Futurum covers Surge AI's benchmark of frontier models on workday tasks",
+      "link": "https://futurumgroup.com/insights/can-ai-survive-a-tuesday-surge-ais-new-index-says-maybe/",
+      "description": "Futurum reports on Surge AI's Tuesday@Work Index, which benchmarks over 50 frontier AI models on workday tasks and, per Futurum, reveals performance gaps relevant to enterprise concerns about AI reliability and hallucination management.",
+      "pubDate": "Sun, 27 Dec 2026 12:09:05 GMT",
+      "categories": [
+        "Models & agents",
+        "Benchmarks",
+        "AI Hallucinations",
+        "AI Reliability",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Willison points to Ronacher's year-end review of agentic engineering",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "description": "Simon Willison links to Armin Ronacher's end-of-year review of the state of agentic engineering, highlighting Ronacher's concern that experienced practitioners who opted out of the agentic-AI world are the voices most needed to guide its direction.",
+      "pubDate": "Sun, 27 Dec 2026 11:54:04 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Agentic Engineering",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "OntoSmith post describes ontology-first workflow where models propose ontology-gated triples",
+      "link": "https://www.linkedin.com/posts/alexrashkov_ontosmith-an-ontology-first-knowledge-activity-7542877282613374976-zGag",
+      "description": "The post describes OntoSmith, an ontology-first knowledge approach in which a human approves an ontology first, then a model proposes triples from documents against it, with every write gated by that ontology. The excerpt is a search snippet.",
+      "pubDate": "Sun, 27 Dec 2026 09:01:24 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Models & agents",
+        "Human Oversight Of AI Agents",
+        "RDF Triple",
+        "Ontology",
+        "NEW_TOOL"
+      ]
+    },
     {
       "title": "Alexey Grigorev advises starting RAG projects with text search rather than vector search by default",
       "link": "https://www.linkedin.com/posts/agrigorev_vector-databases-embeddings-semantic-search-activity-7542876949329874945-1Fc9",
@@ -68,144 +205,6 @@
         "Context & retrieval",
         "Text-to-SQL",
         "Semantic Layer",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Post traces information retrieval from word-embedding query expansion to semantic and hybrid search",
-      "link": "https://www.linkedin.com/posts/zelal-gungordu-87b96b1_informationretrieval-search-ai-activity-7542705637055545344-OHN2",
-      "description": "The LinkedIn post describes the evolution of information retrieval from using word embeddings for query expansion to address vocabulary mismatch, to embedding-based semantic and hybrid search. The excerpt is a search snippet.",
-      "pubDate": "Sat, 26 Dec 2026 21:39:20 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Word Embedding",
-        "Query Expansion",
-        "Information Retrieval",
-        "Hybrid Search",
-        "Semantic Search",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Neo4j post promotes building a Dune ontology to make sense of the movies and books",
-      "link": "https://www.linkedin.com/posts/neo4j_dune-ontology-family-tree-activity-7542681216685318144-w1Ac",
-      "description": "The LinkedIn post from Neo4j promotes a guided exercise in which readers build an ontology in Neo4j to organize the relationships in the Dune movies and books.",
-      "pubDate": "Sat, 26 Dec 2026 20:02:18 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Ontology",
-        "Knowledge Graph",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Chris Clark argues ontology design is front-loaded while serving it is a recurring job",
-      "link": "https://www.linkedin.com/posts/chrisclark_designing-an-ontology-is-the-front-loaded-activity-7542658244360544256-XrCG",
-      "description": "In a LinkedIn post, Chris Clark characterizes ontology design as the front-loaded part of the work, with serving the ontology as the recurring job involving incremental sync and monitored freshness.",
-      "pubDate": "Sat, 26 Dec 2026 18:31:01 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Data Freshness",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Practitioner describes building a semantic layer with Snowflake Semantic Views for conversational agents",
-      "link": "https://www.linkedin.com/posts/harshapu_snowflake-semanticlayer-semanticviews-activity-7542644420257497088-asyP",
-      "description": "In a LinkedIn post, Harshavardhan P. describes building a semantic layer with Snowflake Semantic Views and connecting it to conversational agents including Claude and Slackbot.",
-      "pubDate": "Sat, 26 Dec 2026 17:36:05 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Conversational Agent",
-        "Semantic Layer",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "LinkedIn post announces MOBIUS-1 decision model for the vLLM Semantic Router ecosystem",
-      "link": "https://www.linkedin.com/posts/xinkuan_xunzhuo-liu-semantic-router-labs-11-likes-activity-7542587426527989760-iWwS",
-      "description": "In a LinkedIn post, Xin-Kuan Yeh credits Xunzhuo Liu and Semantic Router Labs for MOBIUS-1, described as bringing an extensible decision model to the vLLM Semantic Router ecosystem.",
-      "pubDate": "Sat, 26 Dec 2026 13:49:36 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Decision Model",
-        "Model Routing",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Eduardo Porter asks why AI adoption lags despite strong measured productivity gains",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "description": "Porter's Guardian column cites studies finding generative AI boosts legal task completion by 50-130%, professional writing productivity by 40-60%, and consulting performance by 40%, with agentic AI reportedly doubling coding productivity, yet argues lack of trust remains a major barrier for ordinary people.",
-      "pubDate": "Sat, 26 Dec 2026 13:00:23 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "User Trust",
-        "Agentic AI",
-        "Productivity Measurement",
-        "AI Adoption",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post promotes Semantic Croissant AI Studio for discovering candidate datasets across repositories.",
-      "link": "https://www.linkedin.com/posts/vyacheslavtikhonov_cdif-variables-registry-semantic-croissant-activity-7542568093466791936-gHEM",
-      "description": "The post describes Semantic Croissant AI Studio, which the author says can discover thousands of candidate datasets across repositories relevant for each domain, alongside a Semantic Croissant index.",
-      "pubDate": "Sat, 26 Dec 2026 12:32:47 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Dataset Discovery",
-        "Semantic Index",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "Nigeria's data centres face a January 1 data localisation deadline",
-      "link": "https://techcabal.com/2026/12/26/inside-nigerias-data-centres/",
-      "description": "TechCabal reports that three regulators toured Lagos data centres days before Nigeria's January 1 data localisation deadline, noting the country processed 47.9 billion electronic payments last year and asking whether its data centres can host the data.",
-      "pubDate": "Sat, 26 Dec 2026 09:58:40 GMT",
-      "categories": [
-        "Data foundations",
-        "Data Center",
-        "Regulation",
-        "Data Localisation",
-        "POLICY_REGULATION"
-      ]
-    },
-    {
-      "title": "Survey finds Western public opinion on AI defined by distrust",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "description": "The Guardian reports that a YouGov poll conducted in December across Denmark, France, Germany, Italy, the UK and the US found Western Europeans and Americans overwhelmingly sceptical of AI, deeply distrustful of the companies building it, and united in demanding tighter restrictions and slower development.",
-      "pubDate": "Sat, 26 Dec 2026 08:08:11 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "AI Regulation",
-        "Public Opinion",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Anthropic's Sholto Douglas says Claude Opus 5.6 is smartest but overly paranoid about rules, hurting productivity",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "description": "Simon Willison quotes Sholto Douglas of Anthropic describing Opus 5.6 as the smartest model available yet too paranoid about rules, laws and guardrails, which Douglas says is the single greatest thing holding back internal productivity. He advises regularly cleaning out rules the model makes for itself and checking it is not over-complying with constraints mentioned in passing.",
-      "pubDate": "Sat, 26 Dec 2026 05:10:47 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Human-AI Interaction",
-        "Developer Productivity",
-        "Large Language Models",
-        "AI Guardrails",
         "OPINION_ANALYSIS"
       ]
     }
