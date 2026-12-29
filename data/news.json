@@ -1,7 +1,169 @@
 {
-  "generatedAt": "2026-12-29T14:56:21Z",
+  "generatedAt": "2026-12-29T23:30:32Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "Databricks announces Genie Migrate Assessment generally available for lakehouse migration planning",
+      "link": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "description": "Databricks announces that Genie Migrate Assessment is now generally available, helping teams plan migration from legacy data warehouses that carry years of accumulated tables, views and stored procedures.",
+      "pubDate": "Tue, 29 Dec 2026 20:22:38 GMT",
+      "categories": [
+        "Data foundations",
+        "Data Lakehouse",
+        "Data Migration",
+        "Data Warehouse",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Google says an attacker stole code from two Gemini AI models",
+      "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "description": "Google says an attacker stole code from two Gemini AI models. According to the New York Times, it was the first time a major AI developer confirmed that its proprietary code had been stolen by an outsider.",
+      "pubDate": "Tue, 29 Dec 2026 19:17:00 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Model Security",
+        "Code Theft",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "FBI investigates theft of code from Google's state-of-the-art Gemini AI model",
+      "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+      "description": "The Financial Times reports the FBI is investigating a hacker's theft of code from the Gemini 4 Carbon model, which it describes as having advanced capabilities in cyber security, coding and scientific reasoning.",
+      "pubDate": "Tue, 29 Dec 2026 19:11:29 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Model Security",
+        "Code Theft",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "AWS blog lays out a Reuse Layer architecture to preserve validated AI engineering assets",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "description": "An AWS Machine Learning Blog post describes a Reuse Layer: a governed catalog that ingests, enriches, and surfaces validated building blocks such as prompts, pipelines, and reviews by intent, so engineers and AI agents can find, trust, and reuse them after forward-deployed engineers rotate off.",
+      "pubDate": "Tue, 29 Dec 2026 16:52:04 GMT",
+      "categories": [
+        "Data foundations",
+        "Context & retrieval",
+        "Models & agents",
+        "Data Catalog",
+        "Prompt Reuse",
+        "AI Agents",
+        "Reuse Layer",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AWS post shows governed model access for unattended agents via Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "description": "An AWS Machine Learning Blog post explains how to give each unattended coding agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant instead of browser sign-in.",
+      "pubDate": "Tue, 29 Dec 2026 16:50:05 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "OAuth",
+        "Agent Identity",
+        "AI Agents",
+        "Access Governance",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "The New Stack tests Claude Opus 5.6 against Fable 5.2 on coding after Anthropic's claim",
+      "link": "https://thenewstack.io/claude-opus-vs-fable/",
+      "description": "The New Stack reports testing Anthropic's Claude Opus 5.6 against Claude Fable 5.2 after Anthropic said Opus is now the better coder; a prior month's test of Fable 5.2 against Opus 5.5 had produced nearly the same scores.",
+      "pubDate": "Tue, 29 Dec 2026 16:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Coding Agents",
+        "AI Model Evaluation",
+        "Large Language Models",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Jessica Talisman announces book 'Ontology Pipeline' on building for shared meaning and context",
+      "link": "https://www.linkedin.com/posts/jmtalisman_paco-nathan-wrote-the-foreword-to-my-book-activity-7543711342835417089-lEgM",
+      "description": "The LinkedIn post by Jessica Talisman announces that Paco Nathan wrote the foreword to her book 'Ontology Pipeline', described as being about how to build for shared meaning and context using a road-tested methodology.",
+      "pubDate": "Tue, 29 Dec 2026 16:15:39 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Ontology",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "The New Stack asks what developer tools come after the IDE as AI coding agents advance.",
+      "link": "https://thenewstack.io/future-ide-coding-agents/",
+      "description": "The article argues that two years ago AI coding tools were mostly autocomplete and a chat pane in an IDE, and explores what comes after the IDE as coding agents evolve.",
+      "pubDate": "Tue, 29 Dec 2026 15:30:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Context & retrieval",
+        "Integrated Development Environment",
+        "Coding Agents",
+        "Autocomplete",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Databricks describes how a global trading firm runs real-time dashboards on 100x more data.",
+      "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+      "description": "The Databricks blog post describes how a proprietary trading firm relies on dashboards to see minute-by-minute activity while running them on 100x more data, per the publisher's account.",
+      "pubDate": "Tue, 29 Dec 2026 14:33:44 GMT",
+      "categories": [
+        "Analytics & metrics",
+        "Data foundations",
+        "Dashboard",
+        "Real-Time Analytics",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Gradient Flow asks why buying data is still so hard for AI applications.",
+      "link": "https://gradientflow.com/what-data-is-your-ai-missing/",
+      "description": "Ben Lorica reflects on how companies buy, sell, and share data, arguing that while renting compute and swapping models has become much easier, acquiring the data your AI needs remains difficult.",
+      "pubDate": "Tue, 29 Dec 2026 14:00:07 GMT",
+      "categories": [
+        "Data foundations",
+        "Context & retrieval",
+        "Data Acquisition",
+        "AI Application",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Roboflow walks through building a native macOS object detection app with RF-DETR and Core ML",
+      "link": "https://roboflow.com/blog/build-a-native-macos-app-with-rf-detr",
+      "description": "The Roboflow Blog describes a tutorial for building a native macOS app that runs a fine-tuned RF-DETR model via Core ML, including exporting the model, checking it against PyTorch, decoding outputs in Swift, and inspecting PCBs from camera, video, or image files with PASS, REVIEW, or FAIL results.",
+      "pubDate": "Tue, 29 Dec 2026 13:29:46 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Model Export",
+        "PCB Inspection",
+        "Object Detection",
+        "Native Apps",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Roboflow tutorial covers building an iOS object detection app with RF-DETR and Core ML",
+      "link": "https://roboflow.com/blog/run-rf-detr-on-iphone",
+      "description": "The Roboflow Blog describes a tutorial for building an iOS object detection app using Roboflow RF-DETR and Core ML, covering model export, running the model in SwiftUI, and testing it on an iPhone.",
+      "pubDate": "Tue, 29 Dec 2026 13:27:45 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Mobile Application",
+        "Object Detection",
+        "Model Export",
+        "NEW_LEARNING"
+      ]
+    },
     {
       "title": "CUHK launches AI platform Yagi to simulate bacterial strain combinations for probiotic research",
       "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
@@ -18,6 +180,23 @@
       ]
     },
     {
+      "title": "December trends: ontologies become exchangeable as Apache Ossie adoption spreads across BI tools",
+      "link": "https://peterbaumann.substack.com/p/december-trends-for-data-analytics",
+      "description": "Peter Baumann's newsletter reports growing movement toward exchanging semantics: more tools read and write the Apache Ossie format for metrics and semantic models (Cube.dev, Qlik Semantic Models in public preview, Denodo Metric Views, Entropy translating to Power BI, Snowflake and Databricks). Draft 0.3.0 adds an Ossie Ontology layer for business terms, and Databricks renamed Genie Ontology to Unity Ontology within Unity Catalog, importing and exporting open formats such as RDF and OWL.",
+      "pubDate": "Tue, 29 Dec 2026 09:30:37 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Analytics & metrics",
+        "Data foundations",
+        "Ontology",
+        "Data Interoperability",
+        "Semantic Layer",
+        "Metrics",
+        "Business Intelligence",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
       "title": "InfoWorld argues enterprise workloads have shifted from cloud LLM APIs to open-weight models",
       "link": "https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html",
       "description": "The article draws an analogy to past platform shifts, arguing that while headlines focused on proprietary frontier models behind cloud APIs, practical enterprise AI workloads migrated to open-weight models, a transition the author says is already complete.",
@@ -28,185 +207,6 @@
         "Open-Weight Models",
         "Enterprise AI Workload",
         "HYPE"
-      ]
-    },
-    {
-      "title": "Glossaries define words but grant no authority to settle semantic disputes",
-      "link": "https://micksmith.substack.com/p/who-holds-authority-over-the-words",
-      "description": "The author argues that a shared 'common language' or glossary tells people what words mean but allocates nothing: it does not give anyone the authority to rule on meaning when two people disagree, which is the only moment the allocation matters.",
-      "pubDate": "Tue, 29 Dec 2026 02:37:26 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Semantic Authority",
-        "Glossary",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "SPARQL already does more reasoning than you think, but a reasoner still earns its keep",
-      "link": "https://ontologist.substack.com/p/youve-been-reasoning-all-along",
-      "description": "The Ontologist examines how far SPARQL takes you without a reasoner and what an inference engine is still good for, arguing that SPARQL queries already perform a form of reasoning before any dedicated reasoner is added.",
-      "pubDate": "Tue, 29 Dec 2026 02:07:05 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Reasoner",
-        "AI Inference",
-        "SPARQL",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Ontologies and semantics supply the business context LLMs lack for company terms",
-      "link": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
-      "description": "The Seattle Data Guy argues that if an LLM does not know how a company defines 'revenue,' it will give a confident but possibly wrong answer, and that much of the needed context can come from ontologies and semantics.",
-      "pubDate": "Tue, 29 Dec 2026 00:52:50 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "Business Context",
-        "Ontology",
-        "Large Language Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Substack outlines semantic, spatial and temporal interoperability needs for urban intelligence",
-      "link": "https://stephenhtle.substack.com/p/a-world-wide-web-for-urban-intelligence",
-      "description": "The Substack article discusses OCIN, an urban intelligence effort, arguing that exchanging files does not imply exchanging meaningful information and distinguishing syntactic, semantic, spatial and temporal interoperability, with examples like differing identifiers for the same intersection and differing injury-severity definitions.",
-      "pubDate": "Mon, 28 Dec 2026 23:50:46 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Interoperability",
-        "Urban Intelligence",
-        "Semantic Interoperability",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Kurt Cagle argues RDF 1.2 should interest SQL developers seeking what DDL leaves unsaid",
-      "link": "https://ontologist.substack.com/p/from-sql-to-rdf-why-rdf-12-should",
-      "description": "The Ontologist presents RDF 1.2 to SQL developers, arguing that what relational DDL never expressed carries business costs, and that semantic structure can be added without leaving the database.",
-      "pubDate": "Mon, 28 Dec 2026 23:14:06 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "SQL",
-        "RDF",
-        "Semantic Structure",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Claude Code creator's AI-written CI checks caught 40% of past bugs overnight",
-      "link": "https://thenewstack.io/claude-generated-ci-checks/",
-      "description": "The New Stack reports that Claude Code creator Boris Cherny prompted Claude to review a project's entire bug history and write CI checks, aiming to prevent 90% of past bugs and achieving 40% overnight.",
-      "pubDate": "Mon, 28 Dec 2026 22:18:29 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Agents",
-        "Software Bug Prevention",
-        "Continuous Integration",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Roboflow tutorial: automatic sports highlights from live video with V-JEPA 2.1",
-      "link": "https://roboflow.com/blog/automatic-sports-highlights-from-live-video",
-      "description": "The Roboflow blog describes training a V-JEPA 2.1 action recognition model in Roboflow, running it on a live camera with Cloud Streaming, and using a Python script to cut and join clips into a highlight reel.",
-      "pubDate": "Mon, 28 Dec 2026 22:13:40 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud Streaming",
-        "Action Recognition",
-        "Live Video",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Roboflow tutorial: reading gym scoreboard values from a live stream with OCR",
-      "link": "https://roboflow.com/blog/read-scoreboard-from-live-stream",
-      "description": "The Roboflow blog describes using Roboflow Workflows and Cloud Streaming with a pretrained OCR model to read scores and game clocks from video, logging changes and displaying live scores on a web page.",
-      "pubDate": "Mon, 28 Dec 2026 22:08:17 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud Streaming",
-        "Computer Vision",
-        "Optical Character Recognition",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Roboflow tutorial: remote site monitoring with existing cameras and RF-DETR",
-      "link": "https://roboflow.com/blog/watch-remote-sites-without-on-site-hardware",
-      "description": "The Roboflow blog describes using Roboflow Cloud Streaming with existing cameras and RF-DETR to detect people and vehicles at well pads, solar fields, and compressor stations, logging visits and sending email alerts without on-site computers.",
-      "pubDate": "Mon, 28 Dec 2026 21:58:54 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud Streaming",
-        "Computer Vision",
-        "Object Detection",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "TechCrunch examines perplexity as a proposed measure of frontier AI model capabilities",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "description": "TechCrunch reports that OpenAI sees perplexity as a way to accurately measure the capabilities of frontier AI models, potentially helping put a speed limit on AI progress, while researchers see blind spots in the approach and note it is not as simple as it sounds.",
-      "pubDate": "Mon, 28 Dec 2026 21:27:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Analytics & metrics",
-        "Perplexity",
-        "Model Evaluation",
-        "Frontier Model",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues agentic AI will collapse under tribal knowledge",
-      "link": "https://www.linkedin.com/posts/katsi_the-semantic-quicksand-why-agentic-ai-will-activity-7543411855826948096-kv_t",
-      "description": "The LinkedIn post by Katariina Kari is titled 'The Semantic Quicksand: Why Agentic AI Will Collapse Under Tribal Knowledge,' arguing agents fail without explicit shared knowledge.",
-      "pubDate": "Mon, 28 Dec 2026 20:25:36 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
-        "Context & retrieval",
-        "Agentic AI",
-        "Ontology",
-        "Tribal Knowledge",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "LinkedIn post outlines how to build a business context layer AI agents can trust",
-      "link": "https://www.linkedin.com/posts/amitbagarwal_how-to-build-a-business-context-layer-for-activity-7543398538764767232-ppY5",
-      "description": "Amit Bagarwal's LinkedIn post presents part 2 of building a business context layer for AI agents, describing the how: building a context layer an agent can actually trust, starting with one decision, tracking two clocks for when something happened, and AI proposing.",
-      "pubDate": "Mon, 28 Dec 2026 19:32:41 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Data foundations",
-        "Context Layer",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "arXiv preprint proposes Reelvolve, recursively self-evolving code-video agents",
-      "link": "https://arxiv.org/abs/2612.45391",
-      "description": "The preprint describes code-video agents that stage scenes with 3D programs and render proxy videos guiding video foundation models, facing under-following and over-following challenges. Reelvolve lets the division of control between code and the video model evolve with experience within a hierarchical program evolution space.",
-      "pubDate": "Mon, 28 Dec 2026 18:59:43 GMT",
-      "categories": [
-        "Models & agents",
-        "Code-Video Agent",
-        "Self-Evolving Agent",
-        "3D Scene Rendering",
-        "Video Foundation Model",
-        "SCIENTIFIC_DISCOVERY"
       ]
     }
   ]
