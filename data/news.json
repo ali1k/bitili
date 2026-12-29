@@ -1,7 +1,105 @@
 {
-  "generatedAt": "2026-12-29T01:48:56Z",
+  "generatedAt": "2026-12-29T14:56:21Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "CUHK launches AI platform Yagi to simulate bacterial strain combinations for probiotic research",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
+      "description": "The Chinese University of Hong Kong announced Yagi, an AI-powered platform and database that simulates combinations of bacterial strains. It draws on the university's library of millions of gene sequences, more than 150,000 clinical samples and 25,000 human gut genome data sets to support gut health research and probiotic development.",
+      "pubDate": "Tue, 29 Dec 2026 09:39:21 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "Analytics & metrics",
+        "Genomic Data",
+        "Artificial Intelligence",
+        "Probiotic Research",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "InfoWorld argues enterprise workloads have shifted from cloud LLM APIs to open-weight models",
+      "link": "https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html",
+      "description": "The article draws an analogy to past platform shifts, arguing that while headlines focused on proprietary frontier models behind cloud APIs, practical enterprise AI workloads migrated to open-weight models, a transition the author says is already complete.",
+      "pubDate": "Tue, 29 Dec 2026 09:01:13 GMT",
+      "categories": [
+        "Models & agents",
+        "Cloud LLM API",
+        "Open-Weight Models",
+        "Enterprise AI Workload",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Glossaries define words but grant no authority to settle semantic disputes",
+      "link": "https://micksmith.substack.com/p/who-holds-authority-over-the-words",
+      "description": "The author argues that a shared 'common language' or glossary tells people what words mean but allocates nothing: it does not give anyone the authority to rule on meaning when two people disagree, which is the only moment the allocation matters.",
+      "pubDate": "Tue, 29 Dec 2026 02:37:26 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Semantic Authority",
+        "Glossary",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "SPARQL already does more reasoning than you think, but a reasoner still earns its keep",
+      "link": "https://ontologist.substack.com/p/youve-been-reasoning-all-along",
+      "description": "The Ontologist examines how far SPARQL takes you without a reasoner and what an inference engine is still good for, arguing that SPARQL queries already perform a form of reasoning before any dedicated reasoner is added.",
+      "pubDate": "Tue, 29 Dec 2026 02:07:05 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Reasoner",
+        "AI Inference",
+        "SPARQL",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Ontologies and semantics supply the business context LLMs lack for company terms",
+      "link": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
+      "description": "The Seattle Data Guy argues that if an LLM does not know how a company defines 'revenue,' it will give a confident but possibly wrong answer, and that much of the needed context can come from ontologies and semantics.",
+      "pubDate": "Tue, 29 Dec 2026 00:52:50 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "Business Context",
+        "Ontology",
+        "Large Language Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Substack outlines semantic, spatial and temporal interoperability needs for urban intelligence",
+      "link": "https://stephenhtle.substack.com/p/a-world-wide-web-for-urban-intelligence",
+      "description": "The Substack article discusses OCIN, an urban intelligence effort, arguing that exchanging files does not imply exchanging meaningful information and distinguishing syntactic, semantic, spatial and temporal interoperability, with examples like differing identifiers for the same intersection and differing injury-severity definitions.",
+      "pubDate": "Mon, 28 Dec 2026 23:50:46 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "Interoperability",
+        "Urban Intelligence",
+        "Semantic Interoperability",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Kurt Cagle argues RDF 1.2 should interest SQL developers seeking what DDL leaves unsaid",
+      "link": "https://ontologist.substack.com/p/from-sql-to-rdf-why-rdf-12-should",
+      "description": "The Ontologist presents RDF 1.2 to SQL developers, arguing that what relational DDL never expressed carries business costs, and that semantic structure can be added without leaving the database.",
+      "pubDate": "Mon, 28 Dec 2026 23:14:06 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Data foundations",
+        "SQL",
+        "RDF",
+        "Semantic Structure",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Claude Code creator's AI-written CI checks caught 40% of past bugs overnight",
       "link": "https://thenewstack.io/claude-generated-ci-checks/",
@@ -84,131 +182,31 @@
       ]
     },
     {
-      "title": "WEX and AWS build a shared identity-aware MCP gateway for people and agents on Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "description": "AWS's Machine Learning Blog describes how WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol gateway on Amazon Bedrock AgentCore, giving nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "pubDate": "Mon, 28 Dec 2026 18:05:17 GMT",
+      "title": "LinkedIn post outlines how to build a business context layer AI agents can trust",
+      "link": "https://www.linkedin.com/posts/amitbagarwal_how-to-build-a-business-context-layer-for-activity-7543398538764767232-ppY5",
+      "description": "Amit Bagarwal's LinkedIn post presents part 2 of building a business context layer for AI agents, describing the how: building a context layer an agent can actually trust, starting with one decision, tracking two clocks for when something happened, and AI proposing.",
+      "pubDate": "Mon, 28 Dec 2026 19:32:41 GMT",
       "categories": [
         "Context & retrieval",
         "Models & agents",
         "Data foundations",
-        "Access Governance",
+        "Context Layer",
         "AI Agents",
-        "Model Context Protocol",
-        "Identity-Aware Access",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Nigerian data centre providers form coalition ahead of CBN data localisation deadline",
-      "link": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
-      "description": "TechCabal reports that fifteen of Nigeria's leading data centre and cloud providers formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria's January 1, 2027 deadline for localising payment data, aiming to reassure banks of domestic capacity, guide migration plans, and position Nigeria as a regional cloud and AI hub.",
-      "pubDate": "Mon, 28 Dec 2026 17:51:24 GMT",
-      "categories": [
-        "Data foundations",
-        "Cloud Computing",
-        "Data Localisation",
-        "Financial Regulation",
-        "Data Center",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "AWS previews Amazon Bedrock Managed Agents for OpenAI running Codex agent loops as a managed capability",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "description": "AWS announces (preview) Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent loop as a managed capability, keeping inference and session state on Bedrock while tool execution runs on customer-controlled compute. The post explains what an agent is and how to create a first agent and session.",
-      "pubDate": "Mon, 28 Dec 2026 17:08:11 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "AI Agents",
-        "AI Inference",
-        "Session State",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "AWS outlines designing for foundation model end-of-life on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "description": "AWS describes how foundation models on Bedrock follow an Active, Legacy, and End-of-Life lifecycle that teams often treat as permanent, and shows how to build model-lifecycle readiness at design time using a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-      "pubDate": "Mon, 28 Dec 2026 16:30:45 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud Regions",
-        "Model Lifecycle",
-        "Foundation Model",
-        "Model Evaluation",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "AI agents may outpace human code review by 2027",
-      "link": "https://thenewstack.io/human-code-review-2027/",
-      "description": "The New Stack reports that AI agents now write code faster than people can read it, and engineering leaders expect automated checks to take over review work, leaving humans to decide what is worth building.",
-      "pubDate": "Mon, 28 Dec 2026 16:01:00 GMT",
+      "title": "arXiv preprint proposes Reelvolve, recursively self-evolving code-video agents",
+      "link": "https://arxiv.org/abs/2612.45391",
+      "description": "The preprint describes code-video agents that stage scenes with 3D programs and render proxy videos guiding video foundation models, facing under-following and over-following challenges. Reelvolve lets the division of control between code and the video model evolve with experience within a hierarchical program evolution space.",
+      "pubDate": "Mon, 28 Dec 2026 18:59:43 GMT",
       "categories": [
         "Models & agents",
-        "Human-AI interaction",
-        "Automated Checks",
-        "AI Agents",
-        "Code Review",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Neuromorphic chips may reach consumers in 2027 via always-on devices",
-      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "description": "IEEE Spectrum reports that neuromorphic computing, long confined to research and niche uses, could reach consumers in 2027 through small always-on devices that process data and run AI locally rather than in the cloud; a smart baby monitor called BabyCry is cited as an example.",
-      "pubDate": "Mon, 28 Dec 2026 15:00:03 GMT",
-      "categories": [
-        "Models & agents",
-        "Edge Computing",
-        "Neuromorphic Computing",
-        "GPU",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post highlights growing ontology buzz and distinguishes ontology, knowledge graph, and graph database",
-      "link": "https://www.linkedin.com/posts/prukalpa_bubbling-this-back-up-because-ontologies-activity-7543326153042939905-h-Zc",
-      "description": "The post says ontologies are suddenly everywhere and addresses the difference between an ontology, a knowledge graph, and a graph database.",
-      "pubDate": "Mon, 28 Dec 2026 14:45:03 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Data foundations",
-        "Graph Databases",
-        "Ontology",
-        "Knowledge Graph",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "FalkorDB case study: Kroolo uses knowledge graph to give AI agents fast, governed enterprise context",
-      "link": "https://www.falkordb.com/case-studies/kroolo-falkordb-knowledge-graph/",
-      "description": "The FalkorDB case study describes how Kroolo uses a FalkorDB knowledge graph to give its AI agents fast, governed context across every enterprise data source, cutting graph query time to under 50 ms and saving significant time on each user request.",
-      "pubDate": "Mon, 28 Dec 2026 12:45:44 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Data foundations",
-        "Knowledge & semantics",
-        "Graph Databases",
-        "AI Agents",
-        "AI Agent Context",
-        "Knowledge Graph",
-        "FACT"
-      ]
-    },
-    {
-      "title": "LinkedIn post reports adding agents to a swarm raises cost without raising accuracy",
-      "link": "https://www.linkedin.com/posts/dgallitelli_adding-agents-to-a-swarm-raises-cost-without-activity-7543295197015789568-gtee",
-      "description": "The post reports that adding agents to a swarm raises cost without raising accuracy, citing solo accuracy rising from 50.5% to 54.2% while team accuracy dropped from 69.8% to 60.6%.",
-      "pubDate": "Mon, 28 Dec 2026 12:42:02 GMT",
-      "categories": [
-        "Models & agents",
-        "Model Accuracy",
-        "Agent Swarm",
-        "AI Agents",
-        "FACT"
+        "Code-Video Agent",
+        "Self-Evolving Agent",
+        "3D Scene Rendering",
+        "Video Foundation Model",
+        "SCIENTIFIC_DISCOVERY"
       ]
     }
   ]
