@@ -1,217 +1,214 @@
 {
-  "generatedAt": "2026-12-28T16:39:33Z",
+  "generatedAt": "2026-12-29T01:48:56Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "FineBI tutorial builds a semantic layer for AI agents from a real margin problem",
-      "link": "https://www.youtube.com/watch?v=FkL0oTnbvvM",
-      "description": "The video description presents a step-by-step FineBI walkthrough that models retail data, defines governed metrics, connects FineBI's AI assistant Dora to those definitions, and verifies the agent's answer against underlying detail rows. It is part 4 of a semantic layer series from the vendor.",
-      "pubDate": "Mon, 28 Dec 2026 12:00:26 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Data Modeling",
-        "Governed Metrics",
-        "Semantic Layer",
-        "AI Agents",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Short video claims AI automates knowledge graph construction via NLP and retrieval",
-      "link": "https://www.youtube.com/watch?v=9uGs_1uxVmI",
-      "description": "The uploader describes a short video explaining how AI automates knowledge graph creation by integrating natural language processing and dense retrieval into a unified pipeline, transforming raw data into structured insights while addressing scalability and efficiency challenges.",
-      "pubDate": "Mon, 28 Dec 2026 12:00:11 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Natural Language Processing",
-        "Knowledge Graph",
-        "Data Pipelines",
-        "Retrieval",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "AI forensics traces the inner workings of LLMs, says The Register",
-      "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "description": "The Register reports that researchers are learning to trace the inner workings of LLMs, while questioning whether the field should keep the name mechanistic interpretability.",
-      "pubDate": "Mon, 28 Dec 2026 08:24:00 GMT",
+      "title": "Claude Code creator's AI-written CI checks caught 40% of past bugs overnight",
+      "link": "https://thenewstack.io/claude-generated-ci-checks/",
+      "description": "The New Stack reports that Claude Code creator Boris Cherny prompted Claude to review a project's entire bug history and write CI checks, aiming to prevent 90% of past bugs and achieving 40% overnight.",
+      "pubDate": "Mon, 28 Dec 2026 22:18:29 GMT",
       "categories": [
         "Models & agents",
-        "Large Language Models",
-        "Mechanistic Interpretability",
+        "AI Agents",
+        "Software Bug Prevention",
+        "Continuous Integration",
+        "FACT"
+      ]
+    },
+    {
+      "title": "Roboflow tutorial: automatic sports highlights from live video with V-JEPA 2.1",
+      "link": "https://roboflow.com/blog/automatic-sports-highlights-from-live-video",
+      "description": "The Roboflow blog describes training a V-JEPA 2.1 action recognition model in Roboflow, running it on a live camera with Cloud Streaming, and using a Python script to cut and join clips into a highlight reel.",
+      "pubDate": "Mon, 28 Dec 2026 22:13:40 GMT",
+      "categories": [
+        "Models & agents",
+        "Cloud Streaming",
+        "Action Recognition",
+        "Live Video",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Roboflow tutorial: reading gym scoreboard values from a live stream with OCR",
+      "link": "https://roboflow.com/blog/read-scoreboard-from-live-stream",
+      "description": "The Roboflow blog describes using Roboflow Workflows and Cloud Streaming with a pretrained OCR model to read scores and game clocks from video, logging changes and displaying live scores on a web page.",
+      "pubDate": "Mon, 28 Dec 2026 22:08:17 GMT",
+      "categories": [
+        "Models & agents",
+        "Cloud Streaming",
+        "Computer Vision",
+        "Optical Character Recognition",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Roboflow tutorial: remote site monitoring with existing cameras and RF-DETR",
+      "link": "https://roboflow.com/blog/watch-remote-sites-without-on-site-hardware",
+      "description": "The Roboflow blog describes using Roboflow Cloud Streaming with existing cameras and RF-DETR to detect people and vehicles at well pads, solar fields, and compressor stations, logging visits and sending email alerts without on-site computers.",
+      "pubDate": "Mon, 28 Dec 2026 21:58:54 GMT",
+      "categories": [
+        "Models & agents",
+        "Cloud Streaming",
+        "Computer Vision",
+        "Object Detection",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "TechCrunch examines perplexity as a proposed measure of frontier AI model capabilities",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "description": "TechCrunch reports that OpenAI sees perplexity as a way to accurately measure the capabilities of frontier AI models, potentially helping put a speed limit on AI progress, while researchers see blind spots in the approach and note it is not as simple as it sounds.",
+      "pubDate": "Mon, 28 Dec 2026 21:27:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Analytics & metrics",
+        "Perplexity",
+        "Model Evaluation",
+        "Frontier Model",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "LinkedIn post describes a lightbulb moment reframing ontology as more than a layer on top of data.",
-      "link": "https://www.linkedin.com/posts/michael-greenshtein_companybrain-companybrain-ontology-activity-7543194148187852800-nv2C",
-      "description": "The LinkedIn post by Michael Greenshtein describes a recent realization about ontology, saying he had assumed it was mostly another layer on top of his gold data, in a post tagged with CompanyBrain and ontology topics.",
-      "pubDate": "Mon, 28 Dec 2026 06:00:30 GMT",
+      "title": "LinkedIn post argues agentic AI will collapse under tribal knowledge",
+      "link": "https://www.linkedin.com/posts/katsi_the-semantic-quicksand-why-agentic-ai-will-activity-7543411855826948096-kv_t",
+      "description": "The LinkedIn post by Katariina Kari is titled 'The Semantic Quicksand: Why Agentic AI Will Collapse Under Tribal Knowledge,' arguing agents fail without explicit shared knowledge.",
+      "pubDate": "Mon, 28 Dec 2026 20:25:36 GMT",
       "categories": [
         "Knowledge & semantics",
-        "Data foundations",
-        "Data Layer",
+        "Models & agents",
+        "Context & retrieval",
+        "Agentic AI",
         "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Atlas tool turns a Substack export into a knowledge graph",
-      "link": "https://www.linkedin.com/posts/jmtalisman_ive-built-atlas-your-substack-as-a-knowledge-activity-7543186348204290048-xCEO",
-      "description": "The LinkedIn post by Jessica Talisman announces Atlas, a tool that converts a Substack publication into a knowledge graph: users export their Substack zip file from account settings and upload it to Atlas.",
-      "pubDate": "Mon, 28 Dec 2026 05:29:31 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data Export",
-        "Knowledge Graph",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Amazon AI health assistant manipulated into listing its own bugs and errors",
-      "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
-      "description": "The FT reports that researchers manipulated Amazon's AI health assistant to identify vulnerabilities in its own code that could be tapped by hackers.",
-      "pubDate": "Mon, 28 Dec 2026 05:00:12 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Prompt Injection",
-        "Security Vulnerability",
-        "AI Agents",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Post outlines agent architecture with task graph, skills and memory",
-      "link": "https://www.linkedin.com/posts/sivasankar-natarajan_aiagents-claudecode-aiengineering-activity-7543171427756339200-E-Ag",
-      "description": "The LinkedIn post by Sivasankar Natarajan, tagged around AI agents and Claude Code, describes an agent architecture including context and memory, a task graph for dependencies, a skill registry injected on demand, and cross-session memory.",
-      "pubDate": "Mon, 28 Dec 2026 04:30:13 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Task Graph",
-        "AI Agents",
-        "Skill Registry",
-        "Agent Memory",
-        "Context",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Post describes multi-agent setup with analysts decomposing ideas",
-      "link": "https://www.linkedin.com/posts/mohammad-hossein-rohban-75567677_rl-post-training-of-llms-in-open-ended-domains-activity-7543151040901177344-x6V2",
-      "description": "The LinkedIn post by Mohammad Hossein Rohban, referencing RL post-training of LLMs in open-ended domains, describes a multi-agent setup with two analysts who decompose a generated idea into technical elements and compare them.",
-      "pubDate": "Mon, 28 Dec 2026 03:09:13 GMT",
-      "categories": [
-        "Models & agents",
-        "Reinforcement Learning",
-        "Multi-Agent Systems",
-        "Large Language Models",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Microsoft DP-600 episode covers preparing the Fabric semantic layer for AI",
-      "link": "https://www.youtube.com/watch?v=tV5RJfpiPbM",
-      "description": "The video description presents episode 17 of Microsoft's DP-600 series, in which Kristin explains what AI experiences need from a trusted analytics foundation in Microsoft Fabric: designing an AI-ready gold layer, preparing and enriching a semantic model for AI consumption, and validating business meaning and data quality for AI agents.",
-      "pubDate": "Mon, 28 Dec 2026 03:00:55 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Context & retrieval",
-        "Data foundations",
-        "Semantic Models",
-        "AI Agents",
-        "Semantic Layer",
-        "Data Quality",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "BBC asks whether AI tools like Adalat AI and Nyaay AI can help clear India's 50 million pending court cases.",
-      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC reports that Indian courts face more than 50 million pending cases and examines whether AI systems such as Adalat AI and Nyaay AI can help unclog the courts and deliver quicker justice.",
-      "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
-      "categories": [
-        "Models & agents",
-        "Artificial Intelligence",
-        "Court Case Backlog",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Kin Lane argues semantic caching trades cost against correctness, but is marketed as only a cost win",
-      "link": "https://www.linkedin.com/posts/kinlane_the-wrong-answer-served-fast-activity-7543088824382373888-3y7X",
-      "description": "In a LinkedIn post, Kin Lane characterizes semantic caching as a trade between cost and correctness that is mostly marketed as only one of those two, and urges readers to know who is paying the other half.",
-      "pubDate": "Sun, 27 Dec 2026 23:01:59 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Knowledge & semantics",
-        "Models & agents",
-        "Correctness",
-        "Cost Efficiency",
-        "Semantic Caching",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Rami Abi Habib calls semantic layer marketing snake oil and predicts open formats will prevail",
-      "link": "https://www.linkedin.com/posts/datarami_the-mission-of-querio-has-always-been-to-activity-7543083016366071808-XC0M",
-      "description": "In a LinkedIn post, Rami Abi Habib dismisses claims around a layer and the semantic layer as snake oil, arguing that open formats like YAML, SQL, Python and markdown will reign supreme and live in a neutral place like GitHub.",
-      "pubDate": "Sun, 27 Dec 2026 22:38:54 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Knowledge & semantics",
-        "Data foundations",
-        "Open Format",
-        "Semantic Layer",
+        "Tribal Knowledge",
         "HYPE"
       ]
     },
     {
-      "title": "John Cutler says context on how each organization uses a term is ontology's biggest challenge",
-      "link": "https://www.linkedin.com/posts/johnpcutler_a-lot-of-wow-look-i-can-extract-an-ontology-activity-7543066287640543232-WScN",
-      "description": "In a LinkedIn post reacting to automated ontology extraction, John Cutler argues the biggest challenge in ontology is capturing context on how every organization uses a word or term, referencing a Princess Bride line.",
-      "pubDate": "Sun, 27 Dec 2026 21:32:26 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Context",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Tatyana Mamut highlights context graphs using company norms as critical context for AI agents",
-      "link": "https://www.linkedin.com/posts/tmamut_so-many-people-posting-about-ai-and-stock-activity-7543057866862231552-pZC-",
-      "description": "A LinkedIn post by Tatyana Mamut references her earlier piece 'Context Graphs in the Real World: Company Norms as Critical Context for AI Agents', appearing alongside unrelated commentary on AI and stock postings.",
-      "pubDate": "Sun, 27 Dec 2026 20:58:58 GMT",
+      "title": "WEX and AWS build a shared identity-aware MCP gateway for people and agents on Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "description": "AWS's Machine Learning Blog describes how WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol gateway on Amazon Bedrock AgentCore, giving nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "pubDate": "Mon, 28 Dec 2026 18:05:17 GMT",
       "categories": [
         "Context & retrieval",
         "Models & agents",
-        "Knowledge & semantics",
-        "Context Graph",
+        "Data foundations",
+        "Access Governance",
         "AI Agents",
+        "Model Context Protocol",
+        "Identity-Aware Access",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Nigerian data centre providers form coalition ahead of CBN data localisation deadline",
+      "link": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+      "description": "TechCabal reports that fifteen of Nigeria's leading data centre and cloud providers formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria's January 1, 2027 deadline for localising payment data, aiming to reassure banks of domestic capacity, guide migration plans, and position Nigeria as a regional cloud and AI hub.",
+      "pubDate": "Mon, 28 Dec 2026 17:51:24 GMT",
+      "categories": [
+        "Data foundations",
+        "Cloud Computing",
+        "Data Localisation",
+        "Financial Regulation",
+        "Data Center",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "AWS previews Amazon Bedrock Managed Agents for OpenAI running Codex agent loops as a managed capability",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "description": "AWS announces (preview) Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent loop as a managed capability, keeping inference and session state on Bedrock while tool execution runs on customer-controlled compute. The post explains what an agent is and how to create a first agent and session.",
+      "pubDate": "Mon, 28 Dec 2026 17:08:11 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "AI Agents",
+        "AI Inference",
+        "Session State",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "AWS outlines designing for foundation model end-of-life on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "description": "AWS describes how foundation models on Bedrock follow an Active, Legacy, and End-of-Life lifecycle that teams often treat as permanent, and shows how to build model-lifecycle readiness at design time using a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "pubDate": "Mon, 28 Dec 2026 16:30:45 GMT",
+      "categories": [
+        "Models & agents",
+        "Cloud Regions",
+        "Model Lifecycle",
+        "Foundation Model",
+        "Model Evaluation",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "AI agents may outpace human code review by 2027",
+      "link": "https://thenewstack.io/human-code-review-2027/",
+      "description": "The New Stack reports that AI agents now write code faster than people can read it, and engineering leaders expect automated checks to take over review work, leaving humans to decide what is worth building.",
+      "pubDate": "Mon, 28 Dec 2026 16:01:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Automated Checks",
+        "AI Agents",
+        "Code Review",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Session turns agent markdown notes into a queryable knowledge graph with Relate",
-      "link": "https://www.youtube.com/watch?v=D3QUf0qBW_k",
-      "description": "The video description presents Adam Cowley's session on converting personal agents' markdown notes into a queryable knowledge graph using Relate, Neo4j's new embedded database for AI agents, editing the same memory from markdown and Cypher, and covering lifecycle questions of what gets written, trusted, merged, and forgotten.",
-      "pubDate": "Sun, 27 Dec 2026 18:00:08 GMT",
+      "title": "Neuromorphic chips may reach consumers in 2027 via always-on devices",
+      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "description": "IEEE Spectrum reports that neuromorphic computing, long confined to research and niche uses, could reach consumers in 2027 through small always-on devices that process data and run AI locally rather than in the cloud; a smart baby monitor called BabyCry is cited as an example.",
+      "pubDate": "Mon, 28 Dec 2026 15:00:03 GMT",
+      "categories": [
+        "Models & agents",
+        "Edge Computing",
+        "Neuromorphic Computing",
+        "GPU",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post highlights growing ontology buzz and distinguishes ontology, knowledge graph, and graph database",
+      "link": "https://www.linkedin.com/posts/prukalpa_bubbling-this-back-up-because-ontologies-activity-7543326153042939905-h-Zc",
+      "description": "The post says ontologies are suddenly everywhere and addresses the difference between an ontology, a knowledge graph, and a graph database.",
+      "pubDate": "Mon, 28 Dec 2026 14:45:03 GMT",
       "categories": [
         "Knowledge & semantics",
+        "Data foundations",
+        "Graph Databases",
+        "Ontology",
+        "Knowledge Graph",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "FalkorDB case study: Kroolo uses knowledge graph to give AI agents fast, governed enterprise context",
+      "link": "https://www.falkordb.com/case-studies/kroolo-falkordb-knowledge-graph/",
+      "description": "The FalkorDB case study describes how Kroolo uses a FalkorDB knowledge graph to give its AI agents fast, governed context across every enterprise data source, cutting graph query time to under 50 ms and saving significant time on each user request.",
+      "pubDate": "Mon, 28 Dec 2026 12:45:44 GMT",
+      "categories": [
         "Context & retrieval",
         "Data foundations",
-        "Embedded Database",
+        "Knowledge & semantics",
+        "Graph Databases",
         "AI Agents",
+        "AI Agent Context",
         "Knowledge Graph",
-        "Agent Memory",
-        "NEW_LEARNING"
+        "FACT"
+      ]
+    },
+    {
+      "title": "LinkedIn post reports adding agents to a swarm raises cost without raising accuracy",
+      "link": "https://www.linkedin.com/posts/dgallitelli_adding-agents-to-a-swarm-raises-cost-without-activity-7543295197015789568-gtee",
+      "description": "The post reports that adding agents to a swarm raises cost without raising accuracy, citing solo accuracy rising from 50.5% to 54.2% while team accuracy dropped from 69.8% to 60.6%.",
+      "pubDate": "Mon, 28 Dec 2026 12:42:02 GMT",
+      "categories": [
+        "Models & agents",
+        "Model Accuracy",
+        "Agent Swarm",
+        "AI Agents",
+        "FACT"
       ]
     }
   ]
