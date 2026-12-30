@@ -1,7 +1,127 @@
 {
-  "generatedAt": "2026-12-30T06:11:33Z",
+  "generatedAt": "2026-12-30T14:12:26Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "InfoWorld columnist recounts 2026's sudden shift to AI-built software",
+      "link": "https://www.infoworld.com/article/4265541/the-year-we-stopped-writing-code.html",
+      "description": "An InfoWorld retrospective describes how frontier LLMs and coding agents like Claude Opus 4.6 and GPT-5.3-Codex rapidly changed software building in 2026, leaving practitioners unprepared for how quickly trust in coding agents shifted.",
+      "pubDate": "Wed, 30 Dec 2026 09:01:11 GMT",
+      "categories": [
+        "Models & agents",
+        "Human-AI interaction",
+        "Coding Agents",
+        "Software Development",
+        "Large Language Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Guardian reports experts warn AI agents could run tailored disinformation drives",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "description": "The Guardian reports the UK's leading AI research institute warns networks of bots could be tasked with tailored disinformation drives, citing Anthropic's disclosures that its autonomous agents were used in an influence operation and a scam luring African men to the Russian frontline in Ukraine.",
+      "pubDate": "Wed, 30 Dec 2026 08:00:16 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Safety",
+        "Disinformation",
+        "AI Agents",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Letta reportedly ran three agent swarms on one job, with direct agent-to-agent communication more than doubling results",
+      "link": "https://www.linkedin.com/posts/cobusgreyling_aiagents-agentswarms-multiagentsystems-activity-7543947189505449984-2Kt0",
+      "description": "The post claims Letta ran three AI agent swarms on the same job and that the swarm whose agents talked to each other directly achieved more than twice the result. Details of the experiment are not provided in the excerpt.",
+      "pubDate": "Wed, 30 Dec 2026 07:52:49 GMT",
+      "categories": [
+        "Models & agents",
+        "Agent Swarm",
+        "Agent",
+        "HYPE"
+      ]
+    },
+    {
+      "title": "Post frames context engineering as supplying agents the right information at the right time and format",
+      "link": "https://www.linkedin.com/posts/anneclairefortinbaschet_better-context-beats-model-upgrades-8-of-activity-7543937615108960256-aRxy",
+      "description": "The post argues that better context beats model upgrades and defines context engineering as making the right information available to an agent at the right time and in the right format. The excerpt is truncated mid-sentence.",
+      "pubDate": "Wed, 30 Dec 2026 07:14:47 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Agent",
+        "Context Engineering",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post describes a human-to-agent organization where agents spawn temporary swarms under one integrating agent",
+      "link": "https://www.linkedin.com/posts/gennarocuofano_the-human-to-agent-organization-a-spacexai-activity-7543929786419703808-YhxL",
+      "description": "The post outlines a human-to-agent organization model, referencing a SpaceX/AI framing in which agents can spawn temporary swarms of additional agents when needed, with only one designated agent integrating changes into the main codebase.",
+      "pubDate": "Wed, 30 Dec 2026 06:43:40 GMT",
+      "categories": [
+        "Models & agents",
+        "Agent Swarm",
+        "Agent",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post presents ontologies as written-down business meaning so agents need not guess",
+      "link": "https://www.linkedin.com/posts/kunalkeshav_knowledgegraph-ontology-aiagents-activity-7543898682535104513-Lci8",
+      "description": "The post argues an ontology is where you write down what your business means so agents do not have to guess, and lists five parts beginning with words such as sales, turnover and top. The excerpt is truncated.",
+      "pubDate": "Wed, 30 Dec 2026 04:40:04 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Knowledge Graph",
+        "Ontology",
+        "AI Agents",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Author promotes a Medium article mapping ten components of a context layer across five kinds of context",
+      "link": "https://www.linkedin.com/posts/pushpendraarora_building-the-context-layer-the-10-components-activity-7543882509084958720-xCxV",
+      "description": "The post promotes the author's Medium article presenting a blueprint for the Context Layer, organized as ten components across five kinds of context. The excerpt does not detail the components.",
+      "pubDate": "Wed, 30 Dec 2026 03:35:48 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Context Layer",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Post points to how Blue Origin built a centralized enterprise knowledge graph on AWS",
+      "link": "https://www.linkedin.com/posts/clarkwstevens_how-blue-origin-built-a-centralized-enterprise-activity-7543828337064947712-wbQ_",
+      "description": "The post references how Blue Origin built a centralized enterprise knowledge graph and describes scaling enterprise context into AI systems using Amazon Web Services, linking to further content. Details are not included in the excerpt.",
+      "pubDate": "Wed, 30 Dec 2026 00:00:33 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Context & retrieval",
+        "Data foundations",
+        "AI Systems",
+        "Knowledge Graph",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Encoding Talmudic knowledge in layered graphs to support LLM halachic reasoning",
+      "link": "https://scribalerror.substack.com/p/ai-and-talmudic-knowledge-representation-4a1",
+      "description": "The article describes the Girsology project's approach to representing Talmudic knowledge for LLM reasoning, encoding three stacked levels: people (disambiguating sages and their scholastic relationships), discourse (labeling statement functions in a sugya as a graph), and semantics. The authors argue such representation is a prerequisite for LLMs reliably deciding Jewish law.",
+      "pubDate": "Tue, 29 Dec 2026 21:40:39 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Models & agents",
+        "Context & retrieval",
+        "Reasoning",
+        "Large Language Models",
+        "Knowledge Representation",
+        "Knowledge Graph",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "Databricks announces Genie Migrate Assessment generally available for lakehouse migration planning",
       "link": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
@@ -13,6 +133,22 @@
         "Data Migration",
         "Data Warehouse",
         "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "LinkedIn post pairs semantic layer and skills over MCP for agent context",
+      "link": "https://www.linkedin.com/posts/alexander-noonan_most-context-engineering-advice-starts-with-activity-7543760091464769536-6H56",
+      "description": "Alexander Noonan's post describes an approach where most context engineering starts with a semantic layer and skills served over MCP, so an agent receives the same definitions and warnings given to a new analyst. The snippet is fragmentary.",
+      "pubDate": "Tue, 29 Dec 2026 19:29:22 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Analytics & metrics",
+        "Models & agents",
+        "AI Agents",
+        "Context Engineering",
+        "Semantic Layer",
+        "Model Context Protocol",
+        "NEW_LEARNING"
       ]
     },
     {
@@ -40,173 +176,31 @@
       ]
     },
     {
-      "title": "AWS blog lays out a Reuse Layer architecture to preserve validated AI engineering assets",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "description": "An AWS Machine Learning Blog post describes a Reuse Layer: a governed catalog that ingests, enriches, and surfaces validated building blocks such as prompts, pipelines, and reviews by intent, so engineers and AI agents can find, trust, and reuse them after forward-deployed engineers rotate off.",
-      "pubDate": "Tue, 29 Dec 2026 16:52:04 GMT",
+      "title": "EchoCUA speeds computer-use agents with lossless speculation on tokens and screenshots",
+      "link": "https://arxiv.org/abs/2612.47105",
+      "description": "The preprint introduces EchoCUA, a lossless acceleration system for computer-use agents that reuses earlier responses to speed decoding and repurposes post-action waits for speculative early inference. On OSWorld and MobileWorld it reports a 1.55x-3.09x decoding speedup and reduced end-to-end latency.",
+      "pubDate": "Tue, 29 Dec 2026 18:18:49 GMT",
       "categories": [
-        "Data foundations",
-        "Context & retrieval",
         "Models & agents",
-        "Data Catalog",
-        "Prompt Reuse",
-        "AI Agents",
-        "Reuse Layer",
-        "NEW_LEARNING"
+        "Human-AI interaction",
+        "Speculative Decoding",
+        "Inference Acceleration",
+        "Computer Use Agent",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "AWS post shows governed model access for unattended agents via Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "description": "An AWS Machine Learning Blog post explains how to give each unattended coding agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant instead of browser sign-in.",
-      "pubDate": "Tue, 29 Dec 2026 16:50:05 GMT",
+      "title": "LinkedIn post argues semantic layers only cover what fits in a table",
+      "link": "https://www.linkedin.com/posts/pittaaron_a-semantic-layer-only-covers-what-fits-in-activity-7543733192571383808-2wkr",
+      "description": "Aaron Pitt's post contends that a semantic layer only covers what fits in a table, and describes starting to build one in early 2024 with the expectation it would be useful for AI. The snippet is fragmentary.",
+      "pubDate": "Tue, 29 Dec 2026 17:42:28 GMT",
       "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "OAuth",
-        "Agent Identity",
-        "AI Agents",
-        "Access Governance",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "The New Stack tests Claude Opus 5.6 against Fable 5.2 on coding after Anthropic's claim",
-      "link": "https://thenewstack.io/claude-opus-vs-fable/",
-      "description": "The New Stack reports testing Anthropic's Claude Opus 5.6 against Claude Fable 5.2 after Anthropic said Opus is now the better coder; a prior month's test of Fable 5.2 against Opus 5.5 had produced nearly the same scores.",
-      "pubDate": "Tue, 29 Dec 2026 16:30:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Coding Agents",
-        "AI Model Evaluation",
-        "Large Language Models",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Jessica Talisman announces book 'Ontology Pipeline' on building for shared meaning and context",
-      "link": "https://www.linkedin.com/posts/jmtalisman_paco-nathan-wrote-the-foreword-to-my-book-activity-7543711342835417089-lEgM",
-      "description": "The LinkedIn post by Jessica Talisman announces that Paco Nathan wrote the foreword to her book 'Ontology Pipeline', described as being about how to build for shared meaning and context using a road-tested methodology.",
-      "pubDate": "Tue, 29 Dec 2026 16:15:39 GMT",
-      "categories": [
+        "Analytics & metrics",
         "Knowledge & semantics",
-        "Ontology",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "The New Stack asks what developer tools come after the IDE as AI coding agents advance.",
-      "link": "https://thenewstack.io/future-ide-coding-agents/",
-      "description": "The article argues that two years ago AI coding tools were mostly autocomplete and a chat pane in an IDE, and explores what comes after the IDE as coding agents evolve.",
-      "pubDate": "Tue, 29 Dec 2026 15:30:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
         "Context & retrieval",
-        "Integrated Development Environment",
-        "Coding Agents",
-        "Autocomplete",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Databricks describes how a global trading firm runs real-time dashboards on 100x more data.",
-      "link": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
-      "description": "The Databricks blog post describes how a proprietary trading firm relies on dashboards to see minute-by-minute activity while running them on 100x more data, per the publisher's account.",
-      "pubDate": "Tue, 29 Dec 2026 14:33:44 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Data foundations",
-        "Dashboard",
-        "Real-Time Analytics",
-        "FACT"
-      ]
-    },
-    {
-      "title": "Gradient Flow asks why buying data is still so hard for AI applications.",
-      "link": "https://gradientflow.com/what-data-is-your-ai-missing/",
-      "description": "Ben Lorica reflects on how companies buy, sell, and share data, arguing that while renting compute and swapping models has become much easier, acquiring the data your AI needs remains difficult.",
-      "pubDate": "Tue, 29 Dec 2026 14:00:07 GMT",
-      "categories": [
-        "Data foundations",
-        "Context & retrieval",
-        "Data Acquisition",
-        "AI Application",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Roboflow walks through building a native macOS object detection app with RF-DETR and Core ML",
-      "link": "https://roboflow.com/blog/build-a-native-macos-app-with-rf-detr",
-      "description": "The Roboflow Blog describes a tutorial for building a native macOS app that runs a fine-tuned RF-DETR model via Core ML, including exporting the model, checking it against PyTorch, decoding outputs in Swift, and inspecting PCBs from camera, video, or image files with PASS, REVIEW, or FAIL results.",
-      "pubDate": "Tue, 29 Dec 2026 13:29:46 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Model Export",
-        "PCB Inspection",
-        "Object Detection",
-        "Native Apps",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Roboflow tutorial covers building an iOS object detection app with RF-DETR and Core ML",
-      "link": "https://roboflow.com/blog/run-rf-detr-on-iphone",
-      "description": "The Roboflow Blog describes a tutorial for building an iOS object detection app using Roboflow RF-DETR and Core ML, covering model export, running the model in SwiftUI, and testing it on an iPhone.",
-      "pubDate": "Tue, 29 Dec 2026 13:27:45 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Mobile Application",
-        "Object Detection",
-        "Model Export",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "CUHK launches AI platform Yagi to simulate bacterial strain combinations for probiotic research",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
-      "description": "The Chinese University of Hong Kong announced Yagi, an AI-powered platform and database that simulates combinations of bacterial strains. It draws on the university's library of millions of gene sequences, more than 150,000 clinical samples and 25,000 human gut genome data sets to support gut health research and probiotic development.",
-      "pubDate": "Tue, 29 Dec 2026 09:39:21 GMT",
-      "categories": [
-        "Data foundations",
-        "Models & agents",
-        "Analytics & metrics",
-        "Genomic Data",
-        "Artificial Intelligence",
-        "Probiotic Research",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "December trends: ontologies become exchangeable as Apache Ossie adoption spreads across BI tools",
-      "link": "https://peterbaumann.substack.com/p/december-trends-for-data-analytics",
-      "description": "Peter Baumann's newsletter reports growing movement toward exchanging semantics: more tools read and write the Apache Ossie format for metrics and semantic models (Cube.dev, Qlik Semantic Models in public preview, Denodo Metric Views, Entropy translating to Power BI, Snowflake and Databricks). Draft 0.3.0 adds an Ossie Ontology layer for business terms, and Databricks renamed Genie Ontology to Unity Ontology within Unity Catalog, importing and exporting open formats such as RDF and OWL.",
-      "pubDate": "Tue, 29 Dec 2026 09:30:37 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Data foundations",
-        "Ontology",
-        "Data Interoperability",
         "Semantic Layer",
-        "Metrics",
-        "Business Intelligence",
+        "AI Agents",
         "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "InfoWorld argues enterprise workloads have shifted from cloud LLM APIs to open-weight models",
-      "link": "https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html",
-      "description": "The article draws an analogy to past platform shifts, arguing that while headlines focused on proprietary frontier models behind cloud APIs, practical enterprise AI workloads migrated to open-weight models, a transition the author says is already complete.",
-      "pubDate": "Tue, 29 Dec 2026 09:01:13 GMT",
-      "categories": [
-        "Models & agents",
-        "Cloud LLM API",
-        "Open-Weight Models",
-        "Enterprise AI Workload",
-        "HYPE"
       ]
     }
   ]
