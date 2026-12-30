@@ -1,205 +1,226 @@
 {
-  "generatedAt": "2026-12-30T14:12:26Z",
+  "generatedAt": "2026-12-30T23:34:38Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "InfoWorld columnist recounts 2026's sudden shift to AI-built software",
-      "link": "https://www.infoworld.com/article/4265541/the-year-we-stopped-writing-code.html",
-      "description": "An InfoWorld retrospective describes how frontier LLMs and coding agents like Claude Opus 4.6 and GPT-5.3-Codex rapidly changed software building in 2026, leaving practitioners unprepared for how quickly trust in coding agents shifted.",
-      "pubDate": "Wed, 30 Dec 2026 09:01:11 GMT",
+      "title": "Microsoft AI chief Suleyman predicts a major rogue AI incident and medical breakthroughs in 2027.",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
+      "description": "Mustafa Suleyman predicted a serious loss-of-control incident involving AI next year alongside medical breakthroughs, urging labs and governments to prioritize safety, per the excerpt. The piece notes coming congressional AI oversight testimony.",
+      "pubDate": "Wed, 30 Dec 2026 21:38:10 GMT",
       "categories": [
         "Models & agents",
-        "Human-AI interaction",
-        "Coding Agents",
-        "Software Development",
-        "Large Language Models",
+        "AI Safety",
+        "AI Risk",
+        "AI Governance",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Guardian reports experts warn AI agents could run tailored disinformation drives",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-      "description": "The Guardian reports the UK's leading AI research institute warns networks of bots could be tasked with tailored disinformation drives, citing Anthropic's disclosures that its autonomous agents were used in an influence operation and a scam luring African men to the Russian frontline in Ukraine.",
-      "pubDate": "Wed, 30 Dec 2026 08:00:16 GMT",
+      "title": "Roboflow describes a workflow combining RF-DETR detection with a VLM on video.",
+      "link": "https://roboflow.com/blog/vlm-object-detection",
+      "description": "The uploader describes building a Roboflow Workflow where RF-DETR finds each object and a vision language model describes it, run on recorded or live video, with cost per stream calculated.",
+      "pubDate": "Wed, 30 Dec 2026 20:45:39 GMT",
       "categories": [
         "Models & agents",
-        "AI Safety",
-        "Disinformation",
+        "Data foundations",
+        "Workflow",
+        "Vision-Language Model",
+        "Object Detection",
+        "Video Analysis",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "ByteDance's AI agent security fix reportedly never reached npm.",
+      "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "description": "The New Stack reports that nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with its agent remained affected.",
+      "pubDate": "Wed, 30 Dec 2026 20:16:11 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
         "AI Agents",
+        "Security Fix",
+        "MCP",
+        "Software Supply Chain",
         "SECURITY_INCIDENT"
       ]
     },
     {
-      "title": "Letta reportedly ran three agent swarms on one job, with direct agent-to-agent communication more than doubling results",
-      "link": "https://www.linkedin.com/posts/cobusgreyling_aiagents-agentswarms-multiagentsystems-activity-7543947189505449984-2Kt0",
-      "description": "The post claims Letta ran three AI agent swarms on the same job and that the swarm whose agents talked to each other directly achieved more than twice the result. Details of the experiment are not provided in the excerpt.",
-      "pubDate": "Wed, 30 Dec 2026 07:52:49 GMT",
+      "title": "Senpex built a self-serve logistics agent and MCP server on Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "description": "According to the AWS post, Senpex, a last-mile delivery platform, built a self-serve logistics agent on Amazon Bedrock AgentCore, with New Math Data building the MCP server. The post says dispatchers query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically.",
+      "pubDate": "Wed, 30 Dec 2026 19:26:23 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "Data foundations",
+        "Logistics",
+        "Operational Data",
+        "Agent Platform",
+        "MCP Server",
+        "AI Agents",
+        "EVENT"
+      ]
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "description": "Engadget reports that SpaceX reportedly used Anthropic's AI models to train Grok, and notes Anthropic has yet to publicly comment on the allegations.",
+      "pubDate": "Wed, 30 Dec 2026 18:56:55 GMT",
       "categories": [
         "Models & agents",
-        "Agent Swarm",
-        "Agent",
+        "AI Model",
+        "AI Model Training",
         "HYPE"
       ]
     },
     {
-      "title": "Post frames context engineering as supplying agents the right information at the right time and format",
-      "link": "https://www.linkedin.com/posts/anneclairefortinbaschet_better-context-beats-model-upgrades-8-of-activity-7543937615108960256-aRxy",
-      "description": "The post argues that better context beats model upgrades and defines context engineering as making the right information available to an agent at the right time and in the right format. The excerpt is truncated mid-sentence.",
-      "pubDate": "Wed, 30 Dec 2026 07:14:47 GMT",
+      "title": "LinkedIn post describes swarm pattern with shared message board and verifier agent",
+      "link": "https://www.linkedin.com/posts/christopherbrox_how-swarm-works-in-google-antigravity-activity-7544111948884463616-njrG",
+      "description": "A LinkedIn post by Christopher Brox describes how swarm works in Google Antigravity, with worker agents talking via a shared message board and a verifier agent, with a selectable model, checking all the work.",
+      "pubDate": "Wed, 30 Dec 2026 18:47:31 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Agent Swarm",
+        "Worker Agent",
+        "Verifier",
+        "Shared Message Board",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "NYT reports SpaceX engineers used Anthropic models to train Grok before access was cut.",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "description": "The New York Times reports that engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to train its Grok chatbot, and that Anthropic caught on and cut off access.",
+      "pubDate": "Wed, 30 Dec 2026 18:35:08 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Model",
+        "AI Model Training",
+        "Access Control",
+        "AI Chatbots",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "Google deems Gemini-related hack material, discloses via SEC without explaining why.",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "description": "CNBC reports that in disclosing a hack related to its Gemini models, Alphabet chose the SEC disclosure route, and that it has not said why the incident was material.",
+      "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "categories": [
+        "Models & agents",
+        "Security Incident",
+        "AI Model",
+        "Regulatory Disclosure",
+        "SECURITY_INCIDENT"
+      ]
+    },
+    {
+      "title": "LinkedIn post notes growing talk of self-organizing agent swarms without supervisors",
+      "link": "https://www.linkedin.com/posts/cobusgreyling_aiagents-agentengineering-multiagentsystems-activity-7544100023035416576-wZh3",
+      "description": "A LinkedIn post by Cobus Greyling observes much recent discussion of agent swarms with no supervisor and no fixed structure, where agents organize themselves.",
+      "pubDate": "Wed, 30 Dec 2026 18:00:08 GMT",
+      "categories": [
+        "Models & agents",
+        "Multi-Agent Systems",
+        "Agent Swarm",
+        "Self-Organization",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Dropbox automates product launch readiness with an AWS Quick pipeline",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "description": "AWS states Dropbox used AWS Quick to build a Launch Readiness Content Orchestration Platform that replaces a 40-hour manual process of compiling release notes, FAQs and support guides from more than 20 systems, using AWS Quick Flows and Knowledge Bases owned by non-technical teams.",
+      "pubDate": "Wed, 30 Dec 2026 16:32:47 GMT",
       "categories": [
         "Context & retrieval",
+        "Data foundations",
         "Models & agents",
-        "Agent",
-        "Context Engineering",
-        "OPINION_ANALYSIS"
+        "AI Pipeline",
+        "Process Automation",
+        "Content Orchestration",
+        "Knowledge Base",
+        "NEW_TOOL"
       ]
     },
     {
-      "title": "Post describes a human-to-agent organization where agents spawn temporary swarms under one integrating agent",
-      "link": "https://www.linkedin.com/posts/gennarocuofano_the-human-to-agent-organization-a-spacexai-activity-7543929786419703808-YhxL",
-      "description": "The post outlines a human-to-agent organization model, referencing a SpaceX/AI framing in which agents can spawn temporary swarms of additional agents when needed, with only one designated agent integrating changes into the main codebase.",
-      "pubDate": "Wed, 30 Dec 2026 06:43:40 GMT",
+      "title": "Amazon Neptune re:Invent 2026 recap covers context and ontology launches",
+      "link": "https://aws.amazon.com/blogs/database/amazon-neptune-reinvent-2026-recap/",
+      "description": "The recap covers Neptune sessions and customer stories from Lockheed Martin and Blue Origin on using Amazon Neptune to give AI agents governed, enterprise-wide context, plus 2026 launches including AWS Context, Neptune Graph Sessions and the Context Ontology Accelerator.",
+      "pubDate": "Wed, 30 Dec 2026 16:09:44 GMT",
       "categories": [
-        "Models & agents",
-        "Agent Swarm",
-        "Agent",
-        "OPINION_ANALYSIS"
+        "Data foundations",
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Knowledge Graph",
+        "Ontology",
+        "AI Agent Context",
+        "Graph Databases",
+        "Data Governance",
+        "EVENT"
       ]
     },
     {
-      "title": "Post presents ontologies as written-down business meaning so agents need not guess",
-      "link": "https://www.linkedin.com/posts/kunalkeshav_knowledgegraph-ontology-aiagents-activity-7543898682535104513-Lci8",
-      "description": "The post argues an ontology is where you write down what your business means so agents do not have to guess, and lists five parts beginning with words such as sales, turnover and top. The excerpt is truncated.",
-      "pubDate": "Wed, 30 Dec 2026 04:40:04 GMT",
+      "title": "LinkedIn post shares Databricks Unity Ontology demo on giving AI agents business context",
+      "link": "https://www.linkedin.com/posts/josuebogran_databricks-unity-ontology-giving-ai-agents-activity-7544071284243116032-mD-Y",
+      "description": "A LinkedIn post by Josue Bogran shares a demo by Ken Wong of Databricks titled Unity Ontology: Giving AI Agents Business Context.",
+      "pubDate": "Wed, 30 Dec 2026 16:05:56 GMT",
       "categories": [
         "Knowledge & semantics",
         "Context & retrieval",
-        "Knowledge Graph",
+        "Data foundations",
+        "Business Context",
         "Ontology",
         "AI Agents",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Author promotes a Medium article mapping ten components of a context layer across five kinds of context",
-      "link": "https://www.linkedin.com/posts/pushpendraarora_building-the-context-layer-the-10-components-activity-7543882509084958720-xCxV",
-      "description": "The post promotes the author's Medium article presenting a blueprint for the Context Layer, organized as ten components across five kinds of context. The excerpt does not detail the components.",
-      "pubDate": "Wed, 30 Dec 2026 03:35:48 GMT",
+      "title": "LinkedIn post advises adding a semantic layer with shared metric definitions for trust",
+      "link": "https://www.linkedin.com/posts/saibysani18_how-to-build-your-own-ai-data-analyst-using-activity-7544061708793769984-VI9T",
+      "description": "A LinkedIn post by Venkata Naga Sai Kumar Bysani, on building your own AI data analyst, recommends introducing a semantic layer and shared metric definitions so everyone gets consistent answers, as a step toward trustworthiness.",
+      "pubDate": "Wed, 30 Dec 2026 15:27:53 GMT",
       "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Context Layer",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Post points to how Blue Origin built a centralized enterprise knowledge graph on AWS",
-      "link": "https://www.linkedin.com/posts/clarkwstevens_how-blue-origin-built-a-centralized-enterprise-activity-7543828337064947712-wbQ_",
-      "description": "The post references how Blue Origin built a centralized enterprise knowledge graph and describes scaling enterprise context into AI systems using Amazon Web Services, linking to further content. Details are not included in the excerpt.",
-      "pubDate": "Wed, 30 Dec 2026 00:00:33 GMT",
-      "categories": [
+        "Analytics & metrics",
         "Knowledge & semantics",
-        "Context & retrieval",
         "Data foundations",
-        "AI Systems",
-        "Knowledge Graph",
+        "AI Data Analyst",
+        "Semantic Layer",
+        "Trustworthiness",
+        "Metric Definitions",
         "NEW_LEARNING"
       ]
     },
     {
-      "title": "Encoding Talmudic knowledge in layered graphs to support LLM halachic reasoning",
-      "link": "https://scribalerror.substack.com/p/ai-and-talmudic-knowledge-representation-4a1",
-      "description": "The article describes the Girsology project's approach to representing Talmudic knowledge for LLM reasoning, encoding three stacked levels: people (disambiguating sages and their scholastic relationships), discourse (labeling statement functions in a sugya as a graph), and semantics. The authors argue such representation is a prerequisite for LLMs reliably deciding Jewish law.",
-      "pubDate": "Tue, 29 Dec 2026 21:40:39 GMT",
+      "title": "Gradient Flow argues AI needs external data that companies don't have",
+      "link": "https://gradientflow.com/your-ai-needs-data-you-dont-have/",
+      "description": "Ben Lorica writes that while renting compute and swapping models has become easier, acquiring external data remains surprisingly cumbersome. He ties this to his long interest in how companies buy, sell and share data.",
+      "pubDate": "Wed, 30 Dec 2026 13:21:42 GMT",
       "categories": [
-        "Knowledge & semantics",
-        "Models & agents",
+        "Data foundations",
         "Context & retrieval",
-        "Reasoning",
-        "Large Language Models",
-        "Knowledge Representation",
-        "Knowledge Graph",
+        "Model Swapping",
+        "Data Sharing",
+        "External Data Acquisition",
+        "Compute Renting",
         "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Databricks announces Genie Migrate Assessment generally available for lakehouse migration planning",
-      "link": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
-      "description": "Databricks announces that Genie Migrate Assessment is now generally available, helping teams plan migration from legacy data warehouses that carry years of accumulated tables, views and stored procedures.",
-      "pubDate": "Tue, 29 Dec 2026 20:22:38 GMT",
-      "categories": [
-        "Data foundations",
-        "Data Lakehouse",
-        "Data Migration",
-        "Data Warehouse",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "LinkedIn post pairs semantic layer and skills over MCP for agent context",
-      "link": "https://www.linkedin.com/posts/alexander-noonan_most-context-engineering-advice-starts-with-activity-7543760091464769536-6H56",
-      "description": "Alexander Noonan's post describes an approach where most context engineering starts with a semantic layer and skills served over MCP, so an agent receives the same definitions and warnings given to a new analyst. The snippet is fragmentary.",
-      "pubDate": "Tue, 29 Dec 2026 19:29:22 GMT",
+      "title": "Post argues semantic models suit BI but agents need broader context to plan and act",
+      "link": "https://www.linkedin.com/posts/tranngoctrang_ai-in-analytics-what-it-takes-to-win-the-activity-7544029329543057408-uhfr",
+      "description": "A LinkedIn post by Trang N. Tran states that semantic models are great for BI but agents need more, and that agents should be given context rather than just a semantic layer so they can plan and act.",
+      "pubDate": "Wed, 30 Dec 2026 13:19:13 GMT",
       "categories": [
         "Context & retrieval",
-        "Analytics & metrics",
-        "Models & agents",
-        "AI Agents",
-        "Context Engineering",
-        "Semantic Layer",
-        "Model Context Protocol",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Google says an attacker stole code from two Gemini AI models",
-      "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "description": "Google says an attacker stole code from two Gemini AI models. According to the New York Times, it was the first time a major AI developer confirmed that its proprietary code had been stolen by an outsider.",
-      "pubDate": "Tue, 29 Dec 2026 19:17:00 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Model Security",
-        "Code Theft",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "FBI investigates theft of code from Google's state-of-the-art Gemini AI model",
-      "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-      "description": "The Financial Times reports the FBI is investigating a hacker's theft of code from the Gemini 4 Carbon model, which it describes as having advanced capabilities in cyber security, coding and scientific reasoning.",
-      "pubDate": "Tue, 29 Dec 2026 19:11:29 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Model Security",
-        "Code Theft",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "EchoCUA speeds computer-use agents with lossless speculation on tokens and screenshots",
-      "link": "https://arxiv.org/abs/2612.47105",
-      "description": "The preprint introduces EchoCUA, a lossless acceleration system for computer-use agents that reuses earlier responses to speed decoding and repurposes post-action waits for speculative early inference. On OSWorld and MobileWorld it reports a 1.55x-3.09x decoding speedup and reduced end-to-end latency.",
-      "pubDate": "Tue, 29 Dec 2026 18:18:49 GMT",
-      "categories": [
-        "Models & agents",
-        "Human-AI interaction",
-        "Speculative Decoding",
-        "Inference Acceleration",
-        "Computer Use Agent",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "LinkedIn post argues semantic layers only cover what fits in a table",
-      "link": "https://www.linkedin.com/posts/pittaaron_a-semantic-layer-only-covers-what-fits-in-activity-7543733192571383808-2wkr",
-      "description": "Aaron Pitt's post contends that a semantic layer only covers what fits in a table, and describes starting to build one in early 2024 with the expectation it would be useful for AI. The snippet is fragmentary.",
-      "pubDate": "Tue, 29 Dec 2026 17:42:28 GMT",
-      "categories": [
         "Analytics & metrics",
         "Knowledge & semantics",
-        "Context & retrieval",
-        "Semantic Layer",
-        "AI Agents",
+        "Semantic Models",
+        "Agent Planning",
+        "Business Intelligence",
+        "AI Agent Context",
         "OPINION_ANALYSIS"
       ]
     }
