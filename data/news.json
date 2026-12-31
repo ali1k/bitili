@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-31T14:25:27Z",
+  "generatedAt": "2026-12-31T23:30:34Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
+    {
+      "title": "AWS bills EBS Adaptive Volumes on stored data, not provisioned capacity",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "description": "AWS announces EBS Adaptive Volumes (gp3a and io2a) that bill on data actually stored rather than provisioned capacity, letting migrated volumes keep on-premises sizes without paying for empty space. AWS Transform recommends volume types during migration assessments and migrates onto adaptive volumes.",
+      "pubDate": "Thu, 31 Dec 2026 17:56:15 GMT",
+      "categories": [
+        "Data foundations",
+        "Cost Optimization",
+        "Cloud Storage",
+        "Data Migration",
+        "NEW_TOOL"
+      ]
+    },
+    {
+      "title": "Aaron Levie's LinkedIn post outlines enterprise AI agent diffusion, security work and swarm leverage",
+      "link": "https://www.linkedin.com/posts/boxaaron_here-are-a-few-thoughts-on-what-the-diffusion-activity-7544450579859718144-Skkj",
+      "description": "The LinkedIn post by Aaron Levie argues enterprises must divert significant IT and engineering energy to safely give agents tools and data at scale, and claims agentic automation in startups shows early leverage, mostly in coding, with projected 10-100X gains from agents running in parallel.",
+      "pubDate": "Thu, 31 Dec 2026 17:13:07 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Data foundations",
+        "Agent Swarm",
+        "Agentic Automation",
+        "AI Agent Security",
+        "AI Agents",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "LinkedIn post lists AI agent trends for 2027, highlighting a shift to coordinating agent swarms",
+      "link": "https://www.linkedin.com/posts/karanbharadwaj_im-all-in-on-five-ai-agent-trends-for-2027-activity-7544383492198047744-orxJ",
+      "description": "The LinkedIn post by Karan Bharadwaj says he is all in on five AI agent trends for 2027, describing a mesh of agents, also called a swarm, as a shift from single agents to groups of agents that coordinate and collaborate.",
+      "pubDate": "Thu, 31 Dec 2026 12:46:32 GMT",
+      "categories": [
+        "Models & agents",
+        "AI Agents",
+        "Agent Swarm",
+        "Agent Coordination",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Sebastian Raschka recaps 2026's LLM highlights and predicts what's next for 2027",
+      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "description": "Sebastian Raschka's Ahead of AI publishes a mostly technical recap of 2026's AI highlights, covering what changed and what worked in LLMs, plus his predictions for 2027.",
+      "pubDate": "Thu, 31 Dec 2026 12:06:14 GMT",
+      "categories": [
+        "Models & agents",
+        "Large Language Models",
+        "OPINION_ANALYSIS"
+      ]
+    },
     {
       "title": "LinkedIn post frames knowledge architecture and context graphs as durable moat",
       "link": "https://www.linkedin.com/posts/gianlucafiorelli_beyond-the-bonfire-what-writing-40-articles-activity-7544326315647164416-LFPB",
@@ -115,6 +168,19 @@
       ]
     },
     {
+      "title": "Murray Fife's LinkedIn post shares a nine-minute explanation of the semantic layer",
+      "link": "https://www.linkedin.com/posts/murrayfife_finally-semantic-layer-explained-in-9-minutes-activity-7544133667212660736-mm3-",
+      "description": "The LinkedIn post by Murray Fife shares a nine-minute explanation of the semantic layer, noting that researching AI ontologies led him on a journey to discovering semantic layers.",
+      "pubDate": "Wed, 30 Dec 2026 20:13:49 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Analytics & metrics",
+        "Semantic Layer",
+        "Ontology",
+        "NEW_LEARNING"
+      ]
+    },
+    {
       "title": "Senpex built a self-serve logistics agent and MCP server on Amazon Bedrock AgentCore",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
       "description": "According to the AWS post, Senpex, a last-mile delivery platform, built a self-serve logistics agent on Amazon Bedrock AgentCore, with New Math Data building the MCP server. The post says dispatchers query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically.",
@@ -132,87 +198,19 @@
       ]
     },
     {
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "description": "Engadget reports that SpaceX reportedly used Anthropic's AI models to train Grok, and notes Anthropic has yet to publicly comment on the allegations.",
-      "pubDate": "Wed, 30 Dec 2026 18:56:55 GMT",
+      "title": "Essay argues AI diffusion blurs what counts as data, complicating semantic boundaries",
+      "link": "https://wrongbutuseful.substack.com/p/life-in-negative-space",
+      "description": "The author argues that AI makes it hard to draw boundaries around 'data' because text, images, websites and source code are now trivially manipulable. Semantic models and ontologies are still discussed, but a nebulous notion of 'context' is emerging alongside them.",
+      "pubDate": "Wed, 30 Dec 2026 19:14:58 GMT",
       "categories": [
-        "Models & agents",
-        "AI Model",
-        "AI Model Training",
-        "HYPE"
-      ]
-    },
-    {
-      "title": "LinkedIn post describes swarm pattern with shared message board and verifier agent",
-      "link": "https://www.linkedin.com/posts/christopherbrox_how-swarm-works-in-google-antigravity-activity-7544111948884463616-njrG",
-      "description": "A LinkedIn post by Christopher Brox describes how swarm works in Google Antigravity, with worker agents talking via a shared message board and a verifier agent, with a selectable model, checking all the work.",
-      "pubDate": "Wed, 30 Dec 2026 18:47:31 GMT",
-      "categories": [
-        "Models & agents",
+        "Knowledge & semantics",
         "Context & retrieval",
-        "Agent Swarm",
-        "Worker Agent",
-        "Verifier",
-        "Shared Message Board",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "arXiv preprint probes hidden-state structure for latent communication in multi-agent LLMs",
-      "link": "https://arxiv.org/abs/2612.49102",
-      "description": "The preprint studies how internal representations differ across same-model agents and how shared context reshapes them, comparing final-layer last-token states on GSM8K and MATH. It finds that reading all three answers brings agent states substantially closer and sharply reduces variance outside a shared linear subspace.",
-      "pubDate": "Wed, 30 Dec 2026 18:47:00 GMT",
-      "categories": [
-        "Models & agents",
-        "Context & retrieval",
-        "Multi-Agent LLM",
-        "Latent Communication",
-        "Shared Context",
-        "Linear Subspace",
-        "Internal Representations",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "NYT reports SpaceX engineers used Anthropic models to train Grok before access was cut.",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "description": "The New York Times reports that engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to train its Grok chatbot, and that Anthropic caught on and cut off access.",
-      "pubDate": "Wed, 30 Dec 2026 18:35:08 GMT",
-      "categories": [
-        "Models & agents",
-        "AI Model",
-        "AI Model Training",
-        "Access Control",
-        "AI Chatbots",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Study of 21,289 agent clarifying questions shows users often ignore multiple-choice menus",
-      "link": "https://arxiv.org/abs/2612.49042",
-      "description": "The preprint analyzes how people answer agents' multiple-choice clarifying questions in two public logs, finding developers take the agent's first option 59% of the time while general users do so only 33%. LLM-based user simulators rarely leave the menu, unlike humans, especially general users.",
-      "pubDate": "Wed, 30 Dec 2026 18:24:34 GMT",
-      "categories": [
-        "Human-AI interaction",
-        "Models & agents",
-        "Human-AI Interaction",
-        "Agent",
-        "User Simulator",
-        "SCIENTIFIC_DISCOVERY"
-      ]
-    },
-    {
-      "title": "Google deems Gemini-related hack material, discloses via SEC without explaining why.",
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "description": "CNBC reports that in disclosing a hack related to its Gemini models, Alphabet chose the SEC disclosure route, and that it has not said why the incident was material.",
-      "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT",
-      "categories": [
-        "Models & agents",
-        "Security Incident",
-        "AI Model",
-        "Regulatory Disclosure",
-        "SECURITY_INCIDENT"
+        "Data foundations",
+        "Context",
+        "Semantic Modeling",
+        "Generative AI",
+        "Ontology",
+        "OPINION_ANALYSIS"
       ]
     }
   ]
