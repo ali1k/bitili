@@ -1,216 +1,212 @@
 {
-  "generatedAt": "2027-01-02T05:59:51Z",
+  "generatedAt": "2027-01-02T13:35:15Z",
   "source": "https://platform.bitili.com/api/v1/news-intelligence/rss.xml?period=7&minRelevance=50",
   "items": [
     {
-      "title": "AWS bills EBS Adaptive Volumes on stored data, not provisioned capacity",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
-      "description": "AWS announces EBS Adaptive Volumes (gp3a and io2a) that bill on data actually stored rather than provisioned capacity, letting migrated volumes keep on-premises sizes without paying for empty space. AWS Transform recommends volume types during migration assessments and migrates onto adaptive volumes.",
-      "pubDate": "Thu, 31 Dec 2026 17:56:15 GMT",
+      "title": "Willison: coding agents make almost every programming problem 'trivial' by his old definition",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "description": "The author revisits his joke that 'trivial' meant a programmer knew how to build something, arguing that imagination-class models now make almost everything trivial by that definition. The post is tagged programming and coding-agents.",
+      "pubDate": "Sat, 02 Jan 2027 09:01:52 GMT",
       "categories": [
-        "Data foundations",
-        "Cost Optimization",
-        "Cloud Storage",
-        "Data Migration",
-        "NEW_TOOL"
+        "Models & agents",
+        "Programming",
+        "Coding Agents",
+        "OPINION_ANALYSIS"
       ]
     },
     {
-      "title": "Aaron Levie's LinkedIn post outlines enterprise AI agent diffusion, security work and swarm leverage",
-      "link": "https://www.linkedin.com/posts/boxaaron_here-are-a-few-thoughts-on-what-the-diffusion-activity-7544450579859718144-Skkj",
-      "description": "The LinkedIn post by Aaron Levie argues enterprises must divert significant IT and engineering energy to safely give agents tools and data at scale, and claims agentic automation in startups shows early leverage, mostly in coding, with projected 10-100X gains from agents running in parallel.",
-      "pubDate": "Thu, 31 Dec 2026 17:13:07 GMT",
+      "title": "Study evaluates whether language model self-reports reflect internal representations or prompt expectations",
+      "link": "https://arxiv.org/abs/2612.49305",
+      "description": "The preprint tests the validity of language model introspective reports using contrastive activation interventions and expectation manipulations across thousands of trials, finding that expectation cues can produce large probability contrasts without activation interventions.",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Language Model Introspection",
+        "Prompt Expectation",
+        "Contrastive Activation Intervention",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Akili formalizes prior exposure recognition in language models separate from exact recall",
+      "link": "https://arxiv.org/abs/2612.49257",
+      "description": "The preprint distinguishes whether a language model was previously exposed to a fact from whether it can exactly recall it, using linear probes on synthetic data across Qwen and Mamba models with varying context lengths.",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
       "categories": [
         "Models & agents",
         "Context & retrieval",
-        "Data foundations",
-        "Agent Swarm",
-        "Agentic Automation",
-        "AI Agent Security",
-        "AI Agents",
-        "OPINION_ANALYSIS"
+        "Model Evaluation",
+        "Language Models",
+        "Linear Probing",
+        "SCIENTIFIC_DISCOVERY"
       ]
     },
     {
-      "title": "LinkedIn post lists AI agent trends for 2027, highlighting a shift to coordinating agent swarms",
-      "link": "https://www.linkedin.com/posts/karanbharadwaj_im-all-in-on-five-ai-agent-trends-for-2027-activity-7544383492198047744-orxJ",
-      "description": "The LinkedIn post by Karan Bharadwaj says he is all in on five AI agent trends for 2027, describing a mesh of agents, also called a swarm, as a shift from single agents to groups of agents that coordinate and collaborate.",
-      "pubDate": "Thu, 31 Dec 2026 12:46:32 GMT",
+      "title": "SLMCoach introduces cross-turn LM-head caching for efficient small language model inference on edge devices",
+      "link": "https://arxiv.org/abs/2612.49216",
+      "description": "The preprint proposes a context-adaptive framework that exploits temporal locality across dialogue turns to selectively cache LM-head rows with high reuse potential, reducing memory footprint and data-movement overhead in multi-turn SLM inference.",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
       "categories": [
         "Models & agents",
-        "AI Agents",
-        "Agent Swarm",
-        "Agent Coordination",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Sebastian Raschka recaps 2026's LLM highlights and predicts what's next for 2027",
-      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-      "description": "Sebastian Raschka's Ahead of AI publishes a mostly technical recap of 2026's AI highlights, covering what changed and what worked in LLMs, plus his predictions for 2027.",
-      "pubDate": "Thu, 31 Dec 2026 12:06:14 GMT",
-      "categories": [
-        "Models & agents",
-        "Large Language Models",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post frames knowledge architecture and context graphs as durable moat",
-      "link": "https://www.linkedin.com/posts/gianlucafiorelli_beyond-the-bonfire-what-writing-40-articles-activity-7544326315647164416-LFPB",
-      "description": "The LinkedIn post by Gianluca Fiorelli asserts that knowledge architecture, linked data and context graphs are the durable moat, alongside information gain, brand amplification and personal context. It is a short search snippet of social commentary, not a detailed analysis.",
-      "pubDate": "Thu, 31 Dec 2026 08:59:20 GMT",
-      "categories": [
         "Context & retrieval",
+        "Edge Computing",
+        "Caching",
+        "AI Inference",
+        "Memory Footprint",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "ZizkaDB evaluated as an agent-native compliance database for EU AI Act, DORA and GDPR obligations",
+      "link": "https://arxiv.org/abs/2612.49247",
+      "description": "The preprint evaluates an agent-native compliance database against regulatory requirements for record-keeping, tamper protection, erasure, human oversight and incident reporting, with eleven experiments quantifying verification coverage and erasure completeness.",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "categories": [
+        "Data foundations",
+        "Models & agents",
+        "AI Agents",
+        "Compliance",
+        "Data Governance",
+        "Human Oversight Of AI Agents",
+        "Data Erasure",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "arXiv preprint tests how LLM agents gather evidence under scientific versus ordinary protocols",
+      "link": "https://arxiv.org/abs/2612.49295",
+      "description": "The preprint uses ambiguous fungal mycelium electrical waveforms to test how language model agents gather evidence before concluding. Across 4,140 runs with ten open-weight models, a Scientific protocol requiring explicit hypotheses, predictions, and updates raised rubric agreement by 14.0 points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B.",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Scientific Protocol",
+        "Evidence Gathering",
+        "LLM Agents",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Converting JSON and YAML to RDF and back for SHACL validation without Turtle syntax",
+      "link": "https://ontologist.substack.com/p/shacl-without-the-turtle",
+      "description": "The article discusses turning JSON and YAML into RDF and back, in the context of SHACL validation, offering a path for practitioners who work with JSON or YAML to use RDF-based constraint checking.",
+      "pubDate": "Sat, 02 Jan 2027 03:24:38 GMT",
+      "categories": [
         "Knowledge & semantics",
-        "Context Graph",
-        "Knowledge Architecture",
-        "Linked Data",
+        "Data foundations",
+        "SHACL",
+        "JSON",
+        "RDF",
+        "Data Validation",
+        "YAML",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Simon Willison's annual review identifies 2026 as the year of tools in a loop for LLMs",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "description": "The year-in-review post describes 2026 trends including agents as tools in a loop, imagination-class models, transformation of software engineering, AI labs finding their business model in code, and first glimpses of recursive self-improvement.",
+      "pubDate": "Fri, 01 Jan 2027 23:58:18 GMT",
+      "categories": [
+        "Models & agents",
+        "Context & retrieval",
+        "Human-AI interaction",
+        "Recursive Self-Improvement",
+        "Software Engineering",
+        "Agent",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Essay argues ontologies must be expressed semantically without language determining thought",
+      "link": "https://johnwilkins.substack.com/p/50-words-for-snow-2dc",
+      "description": "The Substack excerpt from John Wilkins' 'Evolving Thoughts' argues that ontologies in a field of science are not merely semantic objects, and that semantic expression does not entail a determinism of language over thought.",
+      "pubDate": "Fri, 01 Jan 2027 22:57:47 GMT",
+      "categories": [
+        "Knowledge & semantics",
+        "Ontology",
+        "Language",
+        "Semantics",
+        "OPINION_ANALYSIS"
+      ]
+    },
+    {
+      "title": "Post outlines context rules for agents: scoped context, attached sources, action records",
+      "link": "https://www.linkedin.com/posts/edwinjosechittilappilly_open-source-across-the-stack-2026-activity-7544894778941853696-mA_Z",
+      "description": "The LinkedIn snippet from Edwin Jose's 'Open Source Across the Stack: 2026' post states that an agent should receive only the context it is allowed to use, with its source attached, and that every action should leave a record another agent can use.",
+      "pubDate": "Fri, 01 Jan 2027 22:38:12 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Models & agents",
+        "AI Agent Context",
+        "Provenance",
+        "Agent",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Post says agent swarms parallelize reasoning and execution for building functions",
+      "link": "https://www.linkedin.com/posts/justinnorris_you-can-already-find-plenty-of-predictions-activity-7544866558028922880-sgye",
+      "description": "The LinkedIn snippet from Justin Norris' post states that functions that build things benefit from agent swarms, where reasoning and execution can be parallelized to solve big problems faster.",
+      "pubDate": "Fri, 01 Jan 2027 20:46:04 GMT",
+      "categories": [
+        "Models & agents",
+        "Parallelization",
+        "Agent Swarm",
         "HYPE"
       ]
     },
     {
-      "title": "LinkedIn post discusses ontology and semantic layers with Joshua Shinavier",
-      "link": "https://www.linkedin.com/posts/jmtalisman_my-conversation-with-joshua-shinavier-on-activity-7544236942289321985-vShv",
-      "description": "Jessica Talisman's LinkedIn post describes a conversation with Joshua Shinavier covering ontology, semantic layers, context and context graphs, and notes the book 'Ontology Pipeline' works well as a framework for AI-generated work. The snippet is brief search metadata without further detail.",
-      "pubDate": "Thu, 31 Dec 2026 03:04:12 GMT",
+      "title": "Post reports simulations where multi-agent swarms fail globally despite local checks",
+      "link": "https://www.linkedin.com/posts/daily-ai-wire_multi-agent-swarms-expose-vulnerability-in-activity-7544855004667338752-GXLM",
+      "description": "The LinkedIn snippet from Daily AI Wire News reports that recent simulations reveal multi-agent swarms can fail globally even when every individual agent passes local validation checks.",
+      "pubDate": "Fri, 01 Jan 2027 20:00:09 GMT",
+      "categories": [
+        "Models & agents",
+        "Validation",
+        "Agent Swarm",
+        "SCIENTIFIC_DISCOVERY"
+      ]
+    },
+    {
+      "title": "Post describes vector retrieval and cross-domain synthesis in digital libraries",
+      "link": "https://tdhawkes.substack.com/p/digital-and-physical-libraries",
+      "description": "The Substack excerpt from Teresa D. Hawkes' 'Digital and Physical Libraries' describes vector retrieval identifying mathematical proximity between a query and concepts across millions of texts, and cross-domain synthesis connecting disparate fields into a structured summary.",
+      "pubDate": "Fri, 01 Jan 2027 17:58:53 GMT",
+      "categories": [
+        "Context & retrieval",
+        "Knowledge & semantics",
+        "Vector Retrieval",
+        "Digital Library",
+        "Knowledge Graph",
+        "NEW_LEARNING"
+      ]
+    },
+    {
+      "title": "Substack recap describes building a personal knowledge environment with a CentralHub ontology and agent-ready website",
+      "link": "https://ruimanuelalmeidapinheiro.substack.com/p/llm-2026-recap",
+      "description": "The excerpt describes a year-long project including a 'CentralHub and Wave Only Ontology (WOO)' framework and a personal website of roughly 700 HTML pages built from Substack publications. The author recounts making the site accessible to AI agents, structuring knowledge into atomic units, creating skills.md files, and building specialist agents.",
+      "pubDate": "Fri, 01 Jan 2027 17:24:19 GMT",
       "categories": [
         "Knowledge & semantics",
         "Context & retrieval",
-        "Analytics & metrics",
-        "Context Graph",
-        "Semantic Layer",
-        "Ontology",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "GitHub's hottest 2026 projects are all about AI agents, The New Stack reports",
-      "link": "https://thenewstack.io/github-stars-ai-agents/",
-      "description": "The New Stack characterizes 2026 as a momentous year for open source, saying the rise of AI agents fundamentally changed how software is built, and highlights GitHub's ten hottest projects of the year.",
-      "pubDate": "Thu, 31 Dec 2026 00:16:29 GMT",
-      "categories": [
         "Models & agents",
-        "Context & retrieval",
         "AI Agents",
-        "Open Source",
-        "OPINION_ANALYSIS"
+        "Knowledge Structuring",
+        "Ontology",
+        "NEW_LEARNING"
       ]
     },
     {
-      "title": "AWS brings SageMaker generative AI inference recommendations to HyperPod clusters",
-      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "description": "AWS announces that Amazon SageMaker AI inference recommendations now run on SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node added to the cluster, against the customer's own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each.",
-      "pubDate": "Wed, 30 Dec 2026 23:30:18 GMT",
+      "title": "New York's RAISE Act takes effect, imposing AI safety incident reporting on major AI labs.",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "description": "CNBC reports that the RAISE Act, an AI safety law passed in 2025, went into effect, subjecting six major AI labs including OpenAI, Anthropic, Google and Meta to stricter safety incident reporting requirements.",
+      "pubDate": "Fri, 01 Jan 2027 17:22:10 GMT",
       "categories": [
         "Models & agents",
-        "Kubernetes",
-        "AI Inference",
-        "Benchmarks",
-        "NEW_TOOL"
-      ]
-    },
-    {
-      "title": "Microsoft AI chief Suleyman predicts a major rogue AI incident and medical breakthroughs in 2027.",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
-      "description": "Mustafa Suleyman predicted a serious loss-of-control incident involving AI next year alongside medical breakthroughs, urging labs and governments to prioritize safety, per the excerpt. The piece notes coming congressional AI oversight testimony.",
-      "pubDate": "Wed, 30 Dec 2026 21:38:10 GMT",
-      "categories": [
-        "Models & agents",
+        "AI Regulation",
         "AI Safety",
-        "AI Risk",
-        "AI Governance",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "LinkedIn post links semantic layer modeling to AI agent accuracy",
-      "link": "https://www.linkedin.com/posts/schottmadison_we-see-so-much-fear-mongering-that-ai-is-activity-7544145318183956480-6NpL",
-      "description": "Madison Schott's LinkedIn post pushes back on fear-mongering that AI will replace data work, arguing for modeling data in ways that make semantic layers easy to build and for building semantic layers that optimize AI agent accuracy. The snippet is brief search metadata.",
-      "pubDate": "Wed, 30 Dec 2026 21:00:07 GMT",
-      "categories": [
-        "Analytics & metrics",
-        "Data foundations",
-        "Semantic Layer",
-        "Data Modeling",
-        "AI Agents",
-        "OPINION_ANALYSIS"
-      ]
-    },
-    {
-      "title": "Roboflow describes a workflow combining RF-DETR detection with a VLM on video.",
-      "link": "https://roboflow.com/blog/vlm-object-detection",
-      "description": "The uploader describes building a Roboflow Workflow where RF-DETR finds each object and a vision language model describes it, run on recorded or live video, with cost per stream calculated.",
-      "pubDate": "Wed, 30 Dec 2026 20:45:39 GMT",
-      "categories": [
-        "Models & agents",
-        "Data foundations",
-        "Workflow",
-        "Vision-Language Model",
-        "Object Detection",
-        "Video Analysis",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "ByteDance's AI agent security fix reportedly never reached npm.",
-      "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
-      "description": "The New Stack reports that nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with its agent remained affected.",
-      "pubDate": "Wed, 30 Dec 2026 20:16:11 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "AI Agents",
-        "Security Fix",
-        "MCP",
-        "Software Supply Chain",
-        "SECURITY_INCIDENT"
-      ]
-    },
-    {
-      "title": "Murray Fife's LinkedIn post shares a nine-minute explanation of the semantic layer",
-      "link": "https://www.linkedin.com/posts/murrayfife_finally-semantic-layer-explained-in-9-minutes-activity-7544133667212660736-mm3-",
-      "description": "The LinkedIn post by Murray Fife shares a nine-minute explanation of the semantic layer, noting that researching AI ontologies led him on a journey to discovering semantic layers.",
-      "pubDate": "Wed, 30 Dec 2026 20:13:49 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Analytics & metrics",
-        "Semantic Layer",
-        "Ontology",
-        "NEW_LEARNING"
-      ]
-    },
-    {
-      "title": "Senpex built a self-serve logistics agent and MCP server on Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-      "description": "According to the AWS post, Senpex, a last-mile delivery platform, built a self-serve logistics agent on Amazon Bedrock AgentCore, with New Math Data building the MCP server. The post says dispatchers query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically.",
-      "pubDate": "Wed, 30 Dec 2026 19:26:23 GMT",
-      "categories": [
-        "Context & retrieval",
-        "Models & agents",
-        "Data foundations",
-        "Logistics",
-        "Operational Data",
-        "Agent Platform",
-        "MCP Server",
-        "AI Agents",
-        "EVENT"
-      ]
-    },
-    {
-      "title": "Essay argues AI diffusion blurs what counts as data, complicating semantic boundaries",
-      "link": "https://wrongbutuseful.substack.com/p/life-in-negative-space",
-      "description": "The author argues that AI makes it hard to draw boundaries around 'data' because text, images, websites and source code are now trivially manipulable. Semantic models and ontologies are still discussed, but a nebulous notion of 'context' is emerging alongside them.",
-      "pubDate": "Wed, 30 Dec 2026 19:14:58 GMT",
-      "categories": [
-        "Knowledge & semantics",
-        "Context & retrieval",
-        "Data foundations",
-        "Context",
-        "Semantic Modeling",
-        "Generative AI",
-        "Ontology",
-        "OPINION_ANALYSIS"
+        "POLICY_REGULATION"
       ]
     }
   ]
